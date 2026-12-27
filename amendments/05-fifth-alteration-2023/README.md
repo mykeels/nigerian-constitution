@@ -18,5 +18,6 @@ The Fifth Alteration is a set of 18 separate Acts, each with its own number. The
 | [No. 16](./no-16-railways.md) | 3 March 2023 | Railways opened to States | Second Schedule |
 | [No. 17](./no-17-electricity.md) | 3 March 2023 | Electricity in national grid areas opened to States | Second Schedule |
 | [No. 23](./no-23-ministers-and-commissioners.md) | 3 March 2023 | 60 days to nominate ministers and commissioners | 147, 192 |
+| [No. 32](./no-32-federal-capital-territory-boundary.md) | 3 March 2023 | Corrects the Federal Capital Territory boundary | First Schedule |
 
 President Buhari signed Nos. 1 to 34. The gazetted Acts give 3 March 2023 as both the signing date and the date they took effect. The [PLAC factsheet](https://placng.org/i/wp-content/uploads/2024/03/Outcome-of-the-Constitution-Review-Process-in-the-9th-National-Assembly-2019-2023-1.pdf) says 17 March 2023; this repository follows the Acts. President Tinubu signed Nos. 37 and 38.
