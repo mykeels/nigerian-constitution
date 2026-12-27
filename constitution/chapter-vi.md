@@ -1140,15 +1140,15 @@ The Independent National Electoral Commission shall have power to de-register a 
 
 - (b) failure to win at least twenty-five percent of votes cast in -
 
-  - (i) one State of the Federation in a Presidential election, or
+  - (i) one State of the Federation in a Presidential election; or
 
-  - (ii) one Local Government of the State in a Governorship election;
+  - (ii) one Local Government of the State in a Governorship election.
 
 - (c) failure to win at least -
 
-  - (i) one ward in the Chairmanship election,
+  - (i) one ward in the Chairmanship election;
 
-  - (ii) one seat in the National or State House of Assembly election, or
+  - (ii) one seat in the National or State House of Assembly election; or
 
   - (iii) one seat in the Councillorship election.
 
