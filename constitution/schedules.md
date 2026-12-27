@@ -24,7 +24,7 @@
 | Imo | Aboh-Mbaise, Ahiazu-Mbaise, Ehime-Mbano, Ezinihitte, Ideato North, Ideato South, Ihitte/Uboma, Ikeduru, Isiala Mbano, Isu, Mbaitoli, Ngor-Okpala, Njaba, Nwangele, Nkwerre, Obowo, Oguta, Ohaji/Egbema, Okigwe, Orlu, Orsu, Oru East, Oru West, Owerri-Municipal, Owerri North, Owerri West, Onuimo. | Owerri |
 | Jigawa | Auyo, Babura, Birnin Kudu, Biriniwa, Buji, Dutse, Gagarawa, Garki, Gumel, Guri, Gwaram, Gwiwa, Hadejia, Jahun, Kafin Hausa, Kaugama Kazaure, Kiri Kasamma, Kiyawa, Maigatari, Malam Madori, Miga, Ringim, Roni, Sule-Tankarkar, Taura, Yankwashi. | Dutse |
 | Kaduna | Birnin-Gwari, Chikun, Giwa, Igabi, Ikara, Jaba, Jema'a, Kachia, Kaduna North, kaduna South, Kagarko, Kajuru, Kaura, Kauru, Kubau, kudan, Lere, Markafi, Sabon-Gari, Sanga, Soba, Zango-Kataf, Zaria | Kaduna |
-| Kano | Ajingi, Albasu, Bagwai, Bebeji, Bichi, Bunkure, Dala, Dambatta, Dawakin Kudu, Dawakin Tofa, Doguwa, Fagge, Gabasawa, Garko, Garum Mallam, Gaya, Gezawa,Gwale, Gwarzo, Kabo, Kano Municipal, Karaye, Kibiya, Kiru, kumbotso, Kunchi, Kura, Madobi, Makoda, Minjibir, Nasarawa, Rano, Rimin Gado, Rogo, Shanono, Sumaila, Takai, Tarauni, Tofa, Tsanyawa, Tudun Wada, Ungogo, Warawa, Wudil. | Kano |
+| Kano | Ajingi, Albasu, Bagwai, Bebeji, Bichi, Bunkure, Dala, Dambatta, Dawakin Kudu, Dawakin Tofa, Doguwa, Fagge, Gabasawa, Garko, Garum Mallam, Gaya, Gezawa,Gwale, Gwarzo, Kabo, Kano Municipal, Karaye, Kibiya, Kiru, kumbotso, Ghari, Kura, Madobi, Makoda, Minjibir, Nasarawa, Rano, Rimin Gado, Rogo, Shanono, Sumaila, Takai, Tarauni, Tofa, Tsanyawa, Tudun Wada, Ungogo, Warawa, Wudil. | Kano |
 | Katsina | Bakori, Batagarawa, Batsari, Baure, Bindawa, Charanchi, Dandume, Danja, Dan Musa, Daura, Dutsi, Dutsin-Ma, Faskari, Funtua, Ingawa, Jibia, Kafur, Kaita, Kankara, Kankia, Katsina, Kurfi, Kusada, Mai’Adua, Malumfashi, Mani, Mashi, Matazu, Musawa, Rimi, Sabuwa, Safana, Sandamu, Zango. | Katsina |
 | Kebbi | Aleiro, Arewa-Dandi, Argungu, Augie, Bagudo, Birnin Kebbi, Bunza, Dandi, Fakai, Gwandu, Jega, Kalgo, Koko/Besse, Maiyama, Ngaski, Sakaba, Shanga, Suru, Wasagu/Danko, Yauri, Zuru. | Birnin Kebbi |
 | Kogi | Adavi, Ajaokuta, Ankpa, Bassa, Dekina, Ibaji, Idah, Igalamela-Odolu, Ijumu, Kabba/Bunu, Kogi, Lokoja, Mopa-Muro, Ofu, Ogori/Magongo, Okehi, Okene, Olamabolo, Omala, Yagba East, Yagba West. | Lokoja |
@@ -43,7 +43,7 @@
 | Yobe | Bade, Bursari, Damaturu, Fika, Fune, Geidam, Gujba, Gulani, Jakusko, Karasuwa, Karawa, Machina, Nangere, Nguru Potiskum, Tarmua, Yunusari, Yusufari. | Damaturu |
 | Zamfara | Anka, Bakura, Birnin Magaji, Bukkuyum, Bungudu, Gummi, Gusau, Kaura, Namoda, Maradun, Maru, Shinkafi, Talata Mafara. Tsafe, Zurmi. | Gusau |
 
-> **Altered by:** [Fifth Alteration (No. 1), 2023](../amendments/05-fifth-alteration-2023/no-01-afikpo-and-edda.md)
+> **Altered by:** [Fifth Alteration (No. 1), 2023](../amendments/05-fifth-alteration-2023/no-01-afikpo-and-edda.md), [Fifth Alteration (No. 2), 2023](../amendments/05-fifth-alteration-2023/no-02-ghari.md)
 
 ### Part II
 
