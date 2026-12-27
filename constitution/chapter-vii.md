@@ -724,11 +724,31 @@ Subject to the provisions of any law made by the House of Assembly of the State,
 
 7. An appeal from a decision of an election tribunal or Court of Appeal in an election matter shall be heard and disposed of within 60 days from the date of the delivery of judgment of the tribunal or Court of Appeal.
 
-8. The court, in all final appeals from an election tribunal or court may adopt the practice of first giving its decision and reserving the reasons therefore to a later date.
+8. Where a preliminary objection or any other interlocutory issue touching on the jurisdiction of the tribunal or court in any pre-election matter or on the competence of the petition itself is raised by a party, the tribunal or court shall suspend its ruling and deliver it at the stage of final judgment.
+
+9. Notwithstanding anything to the contrary in this Constitution, every pre-election matter shall be filed not later than 14 days from the date of the occurrence of the event, decision or action complained of in the suit.
+
+10. A Court in every pre-election matter shall deliver its judgment in writing within 180 days from the date of filing of the suit.
+
+11. An appeal from a decision in a pre-election matter shall be filed within 14 days from the date of delivery of the judgment appealed against.
+
+12. An appeal from a decision of a Court in a pre-election matter shall be heard and disposed of within 60 days from the date of filing of the appeal.
+
+13. An election tribunal or court shall not declare any person a winner at an election in which such a person has not fully participated in all stages of the election.
+
+14. For the purpose of this section, "pre-election matter" means any suit by -
+
+- (a) an aspirant who complains that any of the provisions of the Electoral Act or any Act of the National Assembly regulating the conduct of primaries of political parties and the provisions of the guidelines of a political party for conduct of party primaries has not been complied with by a political party in respect of the selection or nomination of candidates for an election;
+
+- (b) an aspirant challenging the actions, decisions or activities of the Independent National Electoral Commission in respect of his participation in an election or who complains that the provisions of the Electoral Act or any Act of the National Assembly regulating elections in Nigeria has not been complied with by the Independent National Electoral Commission in respect of the selection or nomination of candidates and participation in an election; and
+
+- (c) a political party challenging the actions, decisions or activities of the Independent National Electoral Commission disqualifying its candidate from participating in an election or a complaint that the provisions of the Electoral Act or any other applicable law has not been complied with by the Independent National Electoral Commission in respect of the nomination of candidates of political parties for an election, timetable for an election, registration of voters and other activities of the Commission in respect of preparation for an election.
 
 > **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 >
 > **Substituted by:** [Second Alteration, 2010](../amendments/02-second-alteration-2010.md)
+>
+> **Altered by:** [Fourth Alteration (No. 21), 2017](../amendments/04-fourth-alteration-2017/no-21-pre-election-cases.md)
 
 ### Part IV - Supplemental
 

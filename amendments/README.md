@@ -14,6 +14,7 @@ To see the exact wording that changed, open the commit for that Act.
 | After the First Alteration, 2010 | [first-alteration](https://github.com/mykeels/nigerian-constitution/tree/first-alteration/constitution) | [Compare](https://github.com/mykeels/nigerian-constitution/compare/1999-original...first-alteration) |
 | After the Second Alteration, 2010 | [second-alteration](https://github.com/mykeels/nigerian-constitution/tree/second-alteration/constitution) | [Compare](https://github.com/mykeels/nigerian-constitution/compare/first-alteration...second-alteration) |
 | After the Third Alteration, 2010 | [third-alteration](https://github.com/mykeels/nigerian-constitution/tree/third-alteration/constitution) | [Compare](https://github.com/mykeels/nigerian-constitution/compare/second-alteration...third-alteration) |
+| After the Fourth Alteration, 2017 | [fourth-alteration](https://github.com/mykeels/nigerian-constitution/tree/fourth-alteration/constitution) | [Compare](https://github.com/mykeels/nigerian-constitution/compare/third-alteration...fourth-alteration) |
 
 The original has copying errors corrected. See [how it was checked](./00-original-1999.md).
 
@@ -31,7 +32,7 @@ The original has copying errors corrected. See [how it was checked](./00-origina
 | [Fourth Alteration, No. 4](./04-fourth-alteration-2017/no-04-state-assembly-funding.md) | 7 June 2018 | Direct funding of State Houses of Assembly | 121 | [National Assembly, signed Act](https://nass.gov.ng/documents/download/10053) | Applied |
 | [Fourth Alteration, No. 9](./04-fourth-alteration-2017/no-09-elections-and-party-deregistration.md) | 7 June 2018 | More time for run-off elections; deregistration of parties | 134, 179, 225A | [PLAC, bill as passed](https://placng.org/i/wp-content/uploads/2019/12/CONSTITUTION-AMENDMENT-BILLS-PASSED.pdf) | Applied |
 | [Fourth Alteration, No. 16](./04-fourth-alteration-2017/no-16-completing-another-term.md) | 7 June 2018 | Term limit for a successor who completes another person's term | 137, 182 | [PLAC, bill as passed](https://placng.org/i/wp-content/uploads/2019/12/CONSTITUTION-AMENDMENT-BILLS-PASSED.pdf) | Applied |
-| Fourth Alteration, No. 21 | 7 June 2018 | Deadlines for pre-election cases | 285 | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
+| [Fourth Alteration, No. 21](./04-fourth-alteration-2017/no-21-pre-election-cases.md) | 7 June 2018 | Deadlines for pre-election cases | 285 | [PLAC, bill as passed](https://placng.org/i/wp-content/uploads/2019/12/CONSTITUTION-AMENDMENT-BILLS-PASSED.pdf) | Applied |
 | Fifth Alteration, No. 1 | 17 March 2023 (signed) | Renames Afikpo North and Afikpo South | First Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-1-act-2023/) | Pending |
 | Fifth Alteration, No. 2 | 17 March 2023 (signed) | Renames Kunchi | First Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-2-act-2023/) | Pending |
 | Fifth Alteration, No. 3 | 17 March 2023 (signed) | Renames Egbado North and Egbado South | First Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-3-act-2023/) | Pending |
@@ -103,7 +104,7 @@ Lists the Acts applied so far, oldest first.
 | [Section 254E](../constitution/chapter-vii.md#section-254e) | [Third](./03-third-alteration-2010.md) |
 | [Section 254F](../constitution/chapter-vii.md#section-254f) | [Third](./03-third-alteration-2010.md) |
 | [Section 272](../constitution/chapter-vii.md#section-272) | [First](./01-first-alteration-2010.md) |
-| [Section 285](../constitution/chapter-vii.md#section-285) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
+| [Section 285](../constitution/chapter-vii.md#section-285) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md), [Fourth (No. 21)](./04-fourth-alteration-2017/no-21-pre-election-cases.md) |
 | [Section 287](../constitution/chapter-vii.md#section-287) | [Third](./03-third-alteration-2010.md) |
 | [Section 289](../constitution/chapter-vii.md#section-289) | [Third](./03-third-alteration-2010.md) |
 | [Section 292](../constitution/chapter-vii.md#section-292) | [Third](./03-third-alteration-2010.md) |

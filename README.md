@@ -696,7 +696,7 @@ The Judicature
 
 ### Part III - Election Tribunals
 
-285. [Establishment of election tribunals and time for determination of election petitions](./constitution/chapter-vii.md#section-285)
+285. [Time for determination of pre-election matters, establishment of election tribunals and time for determination of election petitions](./constitution/chapter-vii.md#section-285)
 
 ### Part IV - Supplemental
 
