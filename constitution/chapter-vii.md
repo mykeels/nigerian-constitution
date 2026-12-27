@@ -280,7 +280,9 @@ Subject to the provisions of any Act of the National Assembly, the president of 
 
 - (i) citizenship, naturalisation and aliens, deportation of persons who are not citizens of Nigeria, extradition, immigration into and emigration from Nigeria, passports and visas;
 
-- (j) bankruptcy and insolvency; (k) aviation and safety of aircraft
+- (j) bankruptcy and insolvency;
+
+- (k) aviation and safety of aircraft
 
 - (l) arms, ammunition and explosives;
 
@@ -308,7 +310,7 @@ Subject to the provisions of any Act of the National Assembly, the president of 
 
 #### Section 252
 
-1.For the purpose of exercising any jurisdiction conferred upon it by this Constitution or as may be conferred by an Act of the National Assembly, the Federal High Court shall have all the powers of the High Court of a state
+1. For the purpose of exercising any jurisdiction conferred upon it by this Constitution or as may be conferred by an Act of the National Assembly, the Federal High Court shall have all the powers of the High Court of a state
 
 2. Notwithstanding subsection (1) of this section, the National Assembly may by law make provisions conferring upon the Federal high Court powers additional to those conferred by this section as may appear necessary or desirable for enabling the Court more effectively to exercise its jurisdiction
 
@@ -444,7 +446,7 @@ Provided that nothing in this subsection shall preclude the National Industrial 
 
 #### Section 255
 
-1.There shall be a High Court of the Federal Capital Territory, Abuja
+1. There shall be a High Court of the Federal Capital Territory, Abuja
 
 2. The High Court of the Federal Capital Territory, Abuja shall consist of -
 
@@ -654,7 +656,9 @@ Subject to the provisions of any law made by the House of Assembly of a State, t
 
 - (c) any question of Islamic personal Law regarding a wakf, gift, will or succession where the endower, donor, testator or deceased person is a muslim;
 
-- (d) any question of Islamic personal Law regarding an infant, prodigal or person of unsound mind who is a muslim or the maintenance or the guardianship of a muslim who is physically or mentally infirm; or (e) where all the parties to the proceedings, being muslims, have requested the court that hears the case in the first instance to determine that case in accordance with Islamic personal law, any other question
+- (d) any question of Islamic personal Law regarding an infant, prodigal or person of unsound mind who is a muslim or the maintenance or the guardianship of a muslim who is physically or mentally infirm; or
+
+- (e) where all the parties to the proceedings, being muslims, have requested the court that hears the case in the first instance to determine that case in accordance with Islamic personal law, any other question
 
 #### Section 278
 

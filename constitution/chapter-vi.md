@@ -86,7 +86,9 @@ but where the only candidate fails to be elected in accordance with this section
 
 - (b) he dies whilst holding such office; or
 
-- (c) the date when his resignation from office takes effect; or (d) he otherwise ceases to hold office in accordance with the provisions of this Constitution
+- (c) the date when his resignation from office takes effect; or
+
+- (d) he otherwise ceases to hold office in accordance with the provisions of this Constitution
 
 2. Subject to the provisions of subsection (1) of this section, the President shall vacate his office at the expiration of a period of four years commencing from the date, when -
 
@@ -120,7 +122,9 @@ but where the only candidate fails to be elected in accordance with this section
 
 - (e) within a period of less than ten years before the date of the election to the office of President he has been convicted and sentenced for an offence involving dishonesty or he has been found guilty of the contravention of the Code of Conduct; or
 
-- (f) he is an undischarged bankrupt, having been adjudged or otherwise declared bankrupt under any law in force in Nigeria or any other country; or (g) being a person employed in the civil or public service of the Federation or of any State, he has not resigned, withdrawn or retired from the employment at least thirty days before the date of the election; or
+- (f) he is an undischarged bankrupt, having been adjudged or otherwise declared bankrupt under any law in force in Nigeria or any other country; or
+
+- (g) being a person employed in the civil or public service of the Federation or of any State, he has not resigned, withdrawn or retired from the employment at least thirty days before the date of the election; or
 
 - (h) he is a member of any secret society; or
 
@@ -514,7 +518,17 @@ Subject to the provisions of this Constitution, the Federal Civil Service Commis
 
 1. Power to appoint persons to hold or act in the offices to which this section applies and to remove persons so appointed from any such office shall vest in the President
 
-2. The offices to which this section applies are, namely - (a) Secretary to the Government of the Federation; (b) Head of the Civil Service of the Federation; (c) Ambassador, High Commissioner or other Principal Representative of Nigeria abroad; (d) Permanent Secretary in any Ministry or Head of any Extra-Ministerial Department of the Government of the Federation howsoever designated; and (e) any office on the personal staff of the President
+2. The offices to which this section applies are, namely -
+
+- (a) Secretary to the Government of the Federation;
+
+- (b) Head of the Civil Service of the Federation;
+
+- (c) Ambassador, High Commissioner or other Principal Representative of Nigeria abroad;
+
+- (d) Permanent Secretary in any Ministry or Head of any Extra-Ministerial Department of the Government of the Federation howsoever designated; and
+
+- (e) any office on the personal staff of the President
 
 3. An appointment to the office of the Head of the Civil Service of the Federation shall not be made except from among Permanent Secretaries or equivalent rank in the civil service of the Federation or of a State
 
@@ -756,7 +770,11 @@ the speaker of the House of Assembly shall, within seven days of the receipt of 
 
 6. The holder of an office whose conduct is being investigated under this section shall have the right to defend himself in person or be represented before the panel by a legal practitioner of his own choice
 
-7. A Panel appointed under this section shall - (a) have such powers and exercise its functions in accordance with such procedure as may be prescribed by the House of Assembly; and (b) within three months of its appointment, report its findings to the House of Assembly
+7. A Panel appointed under this section shall -
+
+- (a) have such powers and exercise its functions in accordance with such procedure as may be prescribed by the House of Assembly; and
+
+- (b) within three months of its appointment, report its findings to the House of Assembly
 
 8. Where the Panel reports to the House of Assembly that the allegation has not been proved, no further proceedings shall be taken in respect of the matter
 
@@ -778,7 +796,11 @@ the speaker of the House of Assembly shall, within seven days of the receipt of 
 
 3. The Governor or Deputy Governor shall cease to hold office as from the date of publication of the notice of the medical report pursuant to subsection (2) of this section
 
-4. The medical panel to which this section relates shall be appointed by the Speaker of the House of Assembly of the State, and shall comprise five medical practitioners in Nigeria - (a) one of whom shall be the personal physician of the holder of the office concerned; and (b) four other medical practitioners who have, in the opinion of the Speaker of the House of Assembly, attained a high degree of eminence in the field of medicine relative to the nature of the examination to be conducted in accordance with the foregoing provisions of this section
+4. The medical panel to which this section relates shall be appointed by the Speaker of the House of Assembly of the State, and shall comprise five medical practitioners in Nigeria -
+
+- (a) one of whom shall be the personal physician of the holder of the office concerned; and
+
+- (b) four other medical practitioners who have, in the opinion of the Speaker of the House of Assembly, attained a high degree of eminence in the field of medicine relative to the nature of the examination to be conducted in accordance with the foregoing provisions of this section
 
 5. In this section, the reference to "executive council of the State" is a reference to the body of Commissioners of the Government of the State, howsoever called, established by the Governor and charged with such responsibilities for the functions of Government as the Governor may direct
 
@@ -1178,7 +1200,11 @@ No association by whatever name called shall function as a party, unless -
 
 - (c) a copy of its constitution is registered in the principal office of the Independent National Electoral Commission in such form as may be prescribed by the Independent National Electoral Commission;
 
-- (d) any alteration in its registered constitution is also registered in the principal office of the Independent National Electoral Commission within thirty days of the making of such alteration (e) the name of the association, its symbol or logo does not contain any ethnic or religious connotation or give the appearance that the activities of the association are confined to a part only of the geographical area of Nigeria; and (f) the headquarters of the association is situated in the Federal Capital Territory, Abuja
+- (d) any alteration in its registered constitution is also registered in the principal office of the Independent National Electoral Commission within thirty days of the making of such alteration
+
+- (e) the name of the association, its symbol or logo does not contain any ethnic or religious connotation or give the appearance that the activities of the association are confined to a part only of the geographical area of Nigeria; and
+
+- (f) the headquarters of the association is situated in the Federal Capital Territory, Abuja
 
 #### Section 223
 

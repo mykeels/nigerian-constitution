@@ -182,7 +182,9 @@ Any debt of the Federation or of a State which immediately before the date when 
 
 - (b) a Law of a House of Assembly;
 
-- (c) an Act of the National Assembly; or (d) any provision of this Constitution
+- (c) an Act of the National Assembly; or
+
+- (d) any provision of this Constitution
 
 4. In this section, the following expressions have the meanings assigned to them, respectively -
 

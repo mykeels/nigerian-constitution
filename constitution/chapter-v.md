@@ -112,7 +112,11 @@ Any person who sits or votes in the Senate or the House of Representatives knowi
 
 #### Section 59
 
-1. The provisions of this section shall apply to: (a) an appropriation bill or a supplementary appropriation bill, including any other bill for the payment, issue or withdrawal from the Consolidated Revenue Fund or any other public fund of the Federation of any money charged thereon or any alteration in the amount of such a payment, issue or withdrawal; and (b) a bill for the imposition of or increase in any tax, duty or fee or any reduction, withdrawal or cancellation thereof
+1. The provisions of this section shall apply to:
+
+- (a) an appropriation bill or a supplementary appropriation bill, including any other bill for the payment, issue or withdrawal from the Consolidated Revenue Fund or any other public fund of the Federation of any money charged thereon or any alteration in the amount of such a payment, issue or withdrawal; and
+
+- (b) a bill for the imposition of or increase in any tax, duty or fee or any reduction, withdrawal or cancellation thereof
 
 2. Where a bill to which this section applies is passed by one of the Houses of the National Assembly but is not passed by the other House within a period of two months from the commencement of a financial year, the President of the Senate shall within fourteen days thereafter arrange for and convene a meeting of the joint finance committee to examine the bill with a view to resolving the differences between the two Houses
 
@@ -304,7 +308,9 @@ The National Assembly shall make provisions as respects -
 
   - (i) any person has been validly elected as a member of the Senate or of the House of Representatives,
 
-  - (ii) the term of office of any person has ceased, or (iii) the seat in the Senate or in the House of Representatives of a member of that House has become vacant;
+  - (ii) the term of office of any person has ceased, or
+
+  - (iii) the seat in the Senate or in the House of Representatives of a member of that House has become vacant;
 
 - (b) circumstances and manner in which, and the conditions upon which, such application may be made; and
 
@@ -380,7 +386,15 @@ If the Appropriation Bill in respect of any financial year has not been passed i
 
 2. The public accounts of the Federation and of all offices and courts of the Federation shall be audited and reported on by the Auditor-General who shall submit his reports to the National Assembly; and for that purpose, the Auditor-General or any person authorised by him in that behalf shall have access to all the books, records, returns and other documents relating to those accounts
 
-3. Nothing in subsection (2) of this section shall be construed as authorising the Auditor-General to audit the accounts of or appoint auditors for government statutory corporations, commissions, authorities, agencies, including all persons and bodies established by an Act of the National Assembly, but the Auditor-General shall - (a) provide such bodies with - (i) a list of auditors qualified to be appointed by them as external auditors and from which the bodies shall appoint their external auditors, and (ii) guidelines on the level of fees to be paid to external auditors; and (b) comment on their annual accounts and auditor's reports thereon
+3. Nothing in subsection (2) of this section shall be construed as authorising the Auditor-General to audit the accounts of or appoint auditors for government statutory corporations, commissions, authorities, agencies, including all persons and bodies established by an Act of the National Assembly, but the Auditor-General shall -
+
+- (a) provide such bodies with -
+
+  - (i) a list of auditors qualified to be appointed by them as external auditors and from which the bodies shall appoint their external auditors, and
+
+  - (ii) guidelines on the level of fees to be paid to external auditors; and
+
+- (b) comment on their annual accounts and auditor's reports thereon
 
 4. The Auditor-General shall have power to conduct periodic checks of all government statutory corporations, commissions, authorities, agencies, including all persons and bodies established by an Act of the National Assembly
 
@@ -454,7 +468,9 @@ Subject to the provisions of this Constitution, a House of Assembly of a State s
 
 - (a) if he ceases to be a member of the House of Assembly otherwise than by reason of the dissolution of the House;
 
-- (b) When the House first sits after any dissolution of House; or (c) if he is removed from office by a resolution of House of Assembly by the votes of not less than two-third majority of the members of the House
+- (b) When the House first sits after any dissolution of House; or
+
+- (c) if he is removed from office by a resolution of House of Assembly by the votes of not less than two-third majority of the members of the House
 
 #### Section 93
 
@@ -494,7 +510,15 @@ The business of a House of Assembly shall be conducted in English, but the House
 
 2. Except as otherwise provided by this Constitution, the required majority for the purpose of determining any question shall be a simple majority
 
-3. A House of Assembly shall by its rules provide - (a) that a member of the House shall declare any direct pecuniary interest he may have in any matter coming before the House for deliberation; (b) that the House may by resolution decide whether or not such member may vote or participate in its deliberations, on such matter; (c) the penalty, if any, which the House may impose for failure to declare any direct pecuniary interest such member may have; and (d) for such other matters pertaining to the foregoing as the House may think necessary, but nothing in this subsection shall enable any rules to be made to require any member, who signifies his intention not to vote on or participate in such matter, and who does not so vote or participate, to declare any such interest
+3. A House of Assembly shall by its rules provide -
+
+- (a) that a member of the House shall declare any direct pecuniary interest he may have in any matter coming before the House for deliberation;
+
+- (b) that the House may by resolution decide whether or not such member may vote or participate in its deliberations, on such matter;
+
+- (c) the penalty, if any, which the House may impose for failure to declare any direct pecuniary interest such member may have; and
+
+- (d) for such other matters pertaining to the foregoing as the House may think necessary, but nothing in this subsection shall enable any rules to be made to require any member, who signifies his intention not to vote on or participate in such matter, and who does not so vote or participate, to declare any such interest
 
 #### Section 99
 
@@ -542,7 +566,15 @@ A House of Assembly shall sit for a period of not less than one hundred and eigh
 
 #### Section 106
 
- Subject to the provisions of [section 107](#section-107) of this Constitution, a person shall be qualified for election as a member of a House of Assembly if - (a) he is a citizen of Nigeria; (b) he has attained the age of twenty-five years; (c) he has been educated up to at least the School Certificate level or its equivalent; and (d) he is a member of a political party and is sponsored by that party
+Subject to the provisions of [section 107](#section-107) of this Constitution, a person shall be qualified for election as a member of a House of Assembly if -
+
+- (a) he is a citizen of Nigeria;
+
+- (b) he has attained the age of twenty-five years;
+
+- (c) he has been educated up to at least the School Certificate level or its equivalent; and
+
+- (d) he is a member of a political party and is sponsored by that party
 
 > **Altered by:** [Fourth Alteration (No. 27), 2017](../amendments/04-fourth-alteration-2017/no-27-minimum-ages.md)
 

@@ -42,7 +42,11 @@
 
 3. The power of the National Assembly to make laws for the peace, order and good government of the Federation with respect to any matter included in the Exclusive Legislative List shall, save as otherwise provided in this Constitution, be to the exclusion of the Houses of Assembly of States
 
-4. In addition and without prejudice to the powers conferred by subsection (2) of this section, the National Assembly shall have power to make laws with respect to the following matters, that is to say:- (a) any matter in the Concurrent Legislative List set out in the first column of Part II of the Second Schedule to this Constitution to the extent prescribed in the second column opposite thereto; and (b) any other matter with respect to which it is empowered to make laws in accordance with the provisions of this Constitution
+4. In addition and without prejudice to the powers conferred by subsection (2) of this section, the National Assembly shall have power to make laws with respect to the following matters, that is to say:-
+
+- (a) any matter in the Concurrent Legislative List set out in the first column of Part II of the Second Schedule to this Constitution to the extent prescribed in the second column opposite thereto; and
+
+- (b) any other matter with respect to which it is empowered to make laws in accordance with the provisions of this Constitution
 
 5. If any Law enacted by the House of Assembly of a State is inconsistent with any law validly made by the National Assembly, the law made by the National Assembly shall prevail, and that other Law shall, to the extent of the inconsistency, be void
 
@@ -154,7 +158,9 @@
 
   - (i) the common interest of the community in the area;
 
-  - (ii) traditional association of the community; and (iii) administrative convenience
+  - (ii) traditional association of the community; and
+
+  - (iii) administrative convenience
 
 3. it shall be the duty of a local government council within the State to participate in economic planning and development of the area referred to in subsection (2) of this section and to this end an economic planning board shall be established by a Law enacted by the House of Assembly of the State
 
@@ -162,7 +168,11 @@
 
 5. The functions to be conferred by Law upon local government council shall include those set out in the Fourth Schedule to this Constitution
 
-6. Subject to the provisions of this Constitution - (a) the National Assembly shall make provisions for statutory allocation of public revenue to local government councils in the Federation; and (b) the House of Assembly of a State shall make provisions for statutory allocation of public revenue to local government councils within the State
+6. Subject to the provisions of this Constitution -
+
+- (a) the National Assembly shall make provisions for statutory allocation of public revenue to local government councils in the Federation; and
+
+- (b) the House of Assembly of a State shall make provisions for statutory allocation of public revenue to local government councils within the State
 
 #### Section 8
 
@@ -218,7 +228,9 @@
 
   - (i) the House of Assembly in respect of the area, and
 
-  - (ii) the local government council in respect of the area, is received by the House of Assembly; and (b) a proposal for the boundary adjustment is approved by a simple majority of members of the House of Assembly in respect of the area concerned
+  - (ii) the local government council in respect of the area, is received by the House of Assembly; and
+
+- (b) a proposal for the boundary adjustment is approved by a simple majority of members of the House of Assembly in respect of the area concerned
 
 5. An Act of the National Assembly passed in accordance with this section shall make consequential provisions with respect to the names and headquarters of State or Local government areas as provided in [section 3](#section-3) of this Constitution and in Parts I and II of the First Schedule to this Constitution
 

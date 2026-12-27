@@ -46,7 +46,9 @@
 
 - (e) he is a person who has made or is capable of making useful contribution to the advancement; progress and well-being of Nigeria;
 
-- (f) he has taken the Oath of Allegiance prescribed in the Seventh Schedule to this Constitution; and (g) he has, immediately preceding the date of his application, either-
+- (f) he has taken the Oath of Allegiance prescribed in the Seventh Schedule to this Constitution; and
+
+- (g) he has, immediately preceding the date of his application, either-
 
     (i) resided in Nigeria for a continuous period of fifteen years; or
 
