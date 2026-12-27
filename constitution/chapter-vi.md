@@ -750,10 +750,6 @@ the speaker of the House of Assembly shall, within seven days of the receipt of 
 
 #### Section 189
 
-1. Where any payment falls to be made under this Part of this Chapter, the amount payable shall be certified by the Auditor-General for the Federation; Provided that a provisional payment may be made before the Auditor-General has given his certificate
-
-2. The National Assembly may prescribe the time at and manner in which any payment falling to be made under this Part of this Chapter shall be effected and provide for the making of adjustments and provisional payment.
-
 1. The Governor or Deputy Governor of a State shall cease to hold office if
 
 - (a) by a resolution passed by two-thirds majority of all members of the executive council of the State, it is declared that the Governor or Deputy Governor is incapable of discharging the functions of his office; and

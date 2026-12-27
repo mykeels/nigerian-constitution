@@ -20,7 +20,7 @@ PLAC's copy includes later amendments. Wording added by an alteration Act was le
 
 ## Corrections
 
-All corrections follow the PLAC copy.
+All corrections follow the PLAC copy. The two in section 16, "House of s" in section 74 and the one in section 189 were found later, so the tags up to `fourth-alteration` do not have them.
 
 | Where | Before | After |
 | --- | --- | --- |
@@ -41,6 +41,8 @@ All corrections follow the PLAC copy.
 | [Section 12](../constitution/chapter-i.md#section-12) | (missing) | except |
 | [Section 12](../constitution/chapter-i.md#section-12) | in the he Exclusive | in the Exclusive |
 | [Section 15](../constitution/chapter-ii.md#section-15) | throughtout | throughout |
+| [Section 16](../constitution/chapter-ii.md#section-16) | sector | sectors |
+| [Section 16](../constitution/chapter-ii.md#section-16) | weather | wealth |
 | [Section 40](../constitution/chapter-iv.md#section-40) | section 39 repeated after section 40 | (removed) |
 | [Section 45](../constitution/chapter-iv.md#section-45) | subsection (1) repeated after subsection (3) | (removed) |
 | [Section 51](../constitution/chapter-v.md#section-51) | by that tab | by that Act |
@@ -51,6 +53,7 @@ All corrections follow the PLAC copy.
 | [Section 67](../constitution/chapter-v.md#section-67) | express | explain |
 | [Section 67](../constitution/chapter-v.md#section-67) | (missing) | shall |
 | [Section 74](../constitution/chapter-v.md#section-74) | (missing) | of |
+| [Section 74](../constitution/chapter-v.md#section-74) | House of s | House of Representatives |
 | [Section 76](../constitution/chapter-v.md#section-76) | (missing) | is |
 | [Section 78](../constitution/chapter-v.md#section-78) | (missing) | the |
 | [Section 79](../constitution/chapter-v.md#section-79) | in | as |
@@ -82,6 +85,7 @@ All corrections follow the PLAC copy.
 | [Section 182](../constitution/chapter-vi.md#section-182) | - (c) sentenced or declared bankrupt, | - (c) sentenced to death or imprisonment; or |
 | [Section 188](../constitution/chapter-vi.md#section-188) | form | from |
 | [Section 188](../constitution/chapter-vi.md#section-188) | (missing) | (a) is presented to the Speaker of the House of Assembly of the State; |
+| [Section 189](../constitution/chapter-vi.md#section-189) | the text of section 168 repeated before subsection (1) | (removed) |
 | [Section 201](../constitution/chapter-vi.md#section-201) | Chairman | Chairmen |
 | [Section 203](../constitution/chapter-vi.md#section-203) | bodies | body |
 | [Section 211](../constitution/chapter-vi.md#section-211) | b | by |

@@ -52,7 +52,7 @@
 
 - (c) without prejudice to its right to operate or participate in areas of the economy, other than the major sectors of the economy, manage and operate the major sectors of the economy;
 
-- (d) without prejudice to the right of any person to participate in areas of the economy within the major sector of the economy, protect the right of every citizen to engage in any economic activities outside the major sectors of the economy
+- (d) without prejudice to the right of any person to participate in areas of the economy within the major sectors of the economy, protect the right of every citizen to engage in any economic activities outside the major sectors of the economy
 
 2. The State shall direct its policy towards ensuring:
 
@@ -74,7 +74,7 @@
 
 - (a) the reference to the "major sectors of the economy" shall be construed as a reference to such economic activities as may, from time to time, be declared by a resolution of each House of the National Assembly to be managed and operated exclusively by the Government of the Federation, and until a resolution to the contrary is made by the National Assembly, economic activities being operated exclusively by the Government of the Federation on the date immediately preceding the day when this section comes into force, whether directly or through the agencies of a statutory or other corporation or company, shall be deemed to be major sectors of the economy;
 
-- (b) "economic activities" includes activities directly concerned with the production, distribution and exchange of weather or of goods and services; and
+- (b) "economic activities" includes activities directly concerned with the production, distribution and exchange of wealth or of goods and services; and
 
 - (c) "participate" includes the rendering of services and supplying of goods
 

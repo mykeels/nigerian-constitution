@@ -266,7 +266,7 @@ No Senatorial district or Federal constituency shall fall within more than one S
 
 #### Section 74
 
-Where the boundaries of any Senatorial district or Federal constituency established under [section 71](#section-71) of this Constitution are altered in accordance with the provisions of [section 73](#section-73) hereof, the alteration shall come into effect after it has been approved by each House of the National Assembly and after the current life of the Senate (in the case of an alteration to the boundaries of a Senatorial district) or the House of s (in the case of an alteration to the boundaries of a Federal constituency)
+Where the boundaries of any Senatorial district or Federal constituency established under [section 71](#section-71) of this Constitution are altered in accordance with the provisions of [section 73](#section-73) hereof, the alteration shall come into effect after it has been approved by each House of the National Assembly and after the current life of the Senate (in the case of an alteration to the boundaries of a Senatorial district) or the House of Representatives (in the case of an alteration to the boundaries of a Federal constituency)
 
 #### Section 75
 
