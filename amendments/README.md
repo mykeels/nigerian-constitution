@@ -39,7 +39,7 @@ The original has copying errors corrected. See [how it was checked](./00-origina
 | [Fifth Alteration, No. 4](./05-fifth-alteration-2023/no-04-atisbo.md) | 3 March 2023 | Corrects the name of Atisbo | First Schedule | [PLAC, gazetted Act](https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-4-Act-2023.pdf) | Applied |
 | [Fifth Alteration, No. 5](./05-fifth-alteration-2023/no-05-obio-akpor.md) | 3 March 2023 | Corrects the name of Obio/Akpor | First Schedule | [PLAC, gazetted Act](https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-5-Act-2023.pdf) | Applied |
 | [Fifth Alteration, No. 6](./05-fifth-alteration-2023/no-06-state-legislature-and-judiciary-funds.md) | 3 March 2023 | Financial independence of State legislatures and judiciaries | 121; Third Schedule | [PLAC, gazetted Act](https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-6-Act-2023.pdf) | Applied |
-| Fifth Alteration, No. 8 | 3 March 2023 | First sitting of newly elected legislatures | 54, 96, 311 | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-8-act-2023/) | Pending |
+| [Fifth Alteration, No. 8](./05-fifth-alteration-2023/no-08-first-sitting-of-legislatures.md) | 3 March 2023 | First sitting of newly elected legislatures | 54, 96, 311 | [PLAC, gazetted Act](https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-8-Act-2023.pdf) | Applied |
 | Fifth Alteration, No. 9 | 3 March 2023 | Removes the reference to criminal codes for the National Industrial Court | 254F | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-9-act-2023/) | Pending |
 | Fifth Alteration, No. 10 | 3 March 2023 | Time lost to emergencies in election cases | 285 | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-10-act-2023/) | Pending |
 | Fifth Alteration, No. 12 | 3 March 2023 | Secretary of the National Judicial Council | Third Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-12-act-2023/) | Pending |
@@ -62,6 +62,7 @@ Lists the Acts applied so far, oldest first.
 | Where | Altered by |
 | --- | --- |
 | [Section 6](../constitution/chapter-i.md#section-6) | [Third](./03-third-alteration-2010.md) |
+| [Section 54](../constitution/chapter-v.md#section-54) | [Fifth (No. 8)](./05-fifth-alteration-2023/no-08-first-sitting-of-legislatures.md) |
 | [Section 65](../constitution/chapter-v.md#section-65) | [Fourth (No. 27)](./04-fourth-alteration-2017/no-27-minimum-ages.md) |
 | [Section 66](../constitution/chapter-v.md#section-66) | [First](./01-first-alteration-2010.md) |
 | [Section 69](../constitution/chapter-v.md#section-69) | [First](./01-first-alteration-2010.md) |
@@ -69,6 +70,7 @@ Lists the Acts applied so far, oldest first.
 | [Section 76](../constitution/chapter-v.md#section-76) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
 | [Section 81](../constitution/chapter-v.md#section-81) | [First](./01-first-alteration-2010.md) |
 | [Section 84](../constitution/chapter-v.md#section-84) | [First](./01-first-alteration-2010.md), [Third](./03-third-alteration-2010.md) |
+| [Section 96](../constitution/chapter-v.md#section-96) | [Fifth (No. 8)](./05-fifth-alteration-2023/no-08-first-sitting-of-legislatures.md) |
 | [Section 106](../constitution/chapter-v.md#section-106) | [Fourth (No. 27)](./04-fourth-alteration-2017/no-27-minimum-ages.md) |
 | [Section 107](../constitution/chapter-v.md#section-107) | [First](./01-first-alteration-2010.md) |
 | [Section 110](../constitution/chapter-v.md#section-110) | [First](./01-first-alteration-2010.md) |
@@ -110,6 +112,7 @@ Lists the Acts applied so far, oldest first.
 | [Section 292](../constitution/chapter-vii.md#section-292) | [Third](./03-third-alteration-2010.md) |
 | [Section 294](../constitution/chapter-vii.md#section-294) | [Third](./03-third-alteration-2010.md) |
 | [Section 295](../constitution/chapter-vii.md#section-295) | [Third](./03-third-alteration-2010.md) |
+| [Section 311](../constitution/chapter-viii.md#section-311) | [Fifth (No. 8)](./05-fifth-alteration-2023/no-08-first-sitting-of-legislatures.md) |
 | [Section 316](../constitution/chapter-viii.md#section-316) | [Third](./03-third-alteration-2010.md) |
 | [Section 318](../constitution/chapter-viii.md#section-318) | [Third](./03-third-alteration-2010.md) |
 | [First Schedule](../constitution/schedules.md#first-schedule) | [Fifth (No. 1)](./05-fifth-alteration-2023/no-01-afikpo-and-edda.md), [Fifth (No. 2)](./05-fifth-alteration-2023/no-02-ghari.md), [Fifth (No. 3)](./05-fifth-alteration-2023/no-03-yewa-north-and-south.md), [Fifth (No. 4)](./05-fifth-alteration-2023/no-04-atisbo.md), [Fifth (No. 5)](./05-fifth-alteration-2023/no-05-obio-akpor.md) |

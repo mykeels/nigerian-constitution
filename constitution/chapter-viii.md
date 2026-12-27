@@ -140,15 +140,17 @@ Notwithstanding the provisions of Chapter III of this Constitution but subject t
 
 1. The provisions of this section shall have effect until the National Assembly or a House of Assembly exercises the powers conferred upon it by [section 60](./chapter-v.md#section-60) or [101](./chapter-v.md#section-101) of this Constitution as appropriate
 
-2. The Standing Orders of the Senate established under the former Constitution shall apply in relation to the proceedings in the Senate established under this Constitution
+2. The Standing Orders of the Senate in existence before its dissolution under [section 64](./chapter-v.md#section-64) of this Constitution shall apply in relation to the proceedings of the first session of the Senate convened by the President under [section 64](./chapter-v.md#section-64) of this Constitution.
 
-3. The Standing Orders of the House of Representatives established under the former Constitution shall apply in relation to the proceedings in the House of Representatives established under this Constitution
+3. The Standing Orders of the House of Representatives in existence before its dissolution under [section 64](./chapter-v.md#section-64) of this Constitution shall apply in relation to the proceedings of the first session of the House of Representatives convened by the President under [section 64](./chapter-v.md#section-64) of this Constitution.
 
-4. The Standing Orders of a House of Assembly established under the former Constitution shall apply in relation to a House of Assembly of a State established under this Constitution
+4. The Standing Orders of the State House of Assembly in existence before its dissolution under [section 105](./chapter-v.md#section-105) of the Constitution shall apply in relation to the proceedings of the first session of the State House of Assembly convened by the Governor under [section 105](./chapter-v.md#section-105) of this Constitution.
 
-5. The Standing Orders of the former legislative houses referred to in subsections (2), (3) and (4) of this section, shall apply in relation to a legislative house with such modifications as may be necessary to bring them into conformity with the provisions of this Constitution
+5. The Standing Orders of a legislative house before its dissolution under [section 64](./chapter-v.md#section-64) or [105](./chapter-v.md#section-105) of this Constitution may be modified within such a reasonable time after the inauguration and first session of the legislative house to bring them in conformity with the proceedings of the newly inaugurated legislative house.
 
-6. In this section, the `"former Constitution"` refers to the Constitution of the Federal Republic of Nigeria 1979
+6. *(deleted)*
+
+> **Altered by:** [Fifth Alteration (No. 8), 2023](../amendments/05-fifth-alteration-2023/no-08-first-sitting-of-legislatures.md)
 
 #### Section 312
 

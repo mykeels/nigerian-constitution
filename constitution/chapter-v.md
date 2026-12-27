@@ -64,11 +64,15 @@ There shall be a Clerk to the National Assembly and such other staff as may be p
 
 1. The quorum of the Senate or of the House of Representatives shall be one-third of all the members of the Legislative House concerned
 
+1A. For the purpose of the inaugural and first sitting of the Senate or the House of Representatives, the quorum shall be at least two-thirds of all the members-elect of either the Senate or the House of Representatives.
+
 2. The quorum of a joint sitting of both the Senate or of the House of Representatives shall be one-third of all the members of both Houses
 
 3. If objection is taken by any member of the Senate or the House of Representatives present that there are present in the House of which he is a member (besides the person presiding fewer than one-third of all the members of that House and that it is not competent for the House to transact business, and after such interval as may be prescribed in the rules of procedure of the House, the person presiding ascertains that the number of members present is still less than one-third of all the members of the House he shall adjourn the House
 
 4. The foregoing provisions of this section shall apply in relation to a joint sitting of both Houses of the National Assembly as they apply in relation to a House of the National Assembly as if references to the Senate or the House of Representatives and a member of either Houses are references to both Houses and to any member of the National Assembly, respectively
+
+> **Altered by:** [Fifth Alteration (No. 8), 2023](../amendments/05-fifth-alteration-2023/no-08-first-sitting-of-legislatures.md)
 
 #### Section 55
 
@@ -472,7 +476,11 @@ There shall be a Clerk to a House of Assembly and such other staff as may be pre
 
 1. The quorum of a House of Assembly shall be one-third of all the members of the House
 
+1A. For the purpose of the inaugural and first sitting of the House of Assembly of a State, the quorum shall be at least two-thirds of all the members-elect of the House of Assembly of the State.
+
 2. If objection is taken by any member of a House of Assembly present that there are present in that House (besides the person presiding) fewer than one-third of all the members of that House and that it is not competent for the House to transact business, and after such interval as may be prescribed in the rules of procedure of the House, the person presiding ascertains that the number of members present is still less than one-third of all the members of the House, he shall adjourn the House
+
+> **Altered by:** [Fifth Alteration (No. 8), 2023](../amendments/05-fifth-alteration-2023/no-08-first-sitting-of-legislatures.md)
 
 #### Section 97
 
