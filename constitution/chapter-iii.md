@@ -60,6 +60,8 @@
 
 2. Any registration of a person as a citizen of Nigeria or the grant of a certificate of naturalisation to a person who is a citizen of a country other than Nigeria at the time of such registration or grant shall, if he is not a citizen by birth of that other country, be conditional upon effective renunciation of the citizenship or nationality of that other country within a period of not more than five months from the date of such registration or grant
 
+> **Unclear:** copies disagree on the period in subsection (2). [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/details/5412) says five months, and [PLAC](https://faolex.fao.org/docs/pdf/nig164561.pdf) says twelve. See [differences not resolved](../amendments/00-original-1999.md#differences-not-resolved).
+
 ### Section 29
 
 1. Any citizen of Nigeria of full age who wishes to renounce his Nigerian citizenship shall make a declaration in the prescribed manner for the renunciation
