@@ -22,8 +22,6 @@ A person shall be qualified for election to the office of the President if -
 
  (d) he has been educated up to at least School Certificate level or its equivalent
 
- A person shall be qualified for election to the office of the President if -
-
 #### Section 132
 
 1. An election to the office of President shall be held on a date to be appointed by the Independent National Electoral Commission
@@ -42,11 +40,13 @@ A candidate for an election to the office of President shall be deemed to have b
 
 - (a) he has a majority of YES votes over NO votes cast at the election; and
 
-- (b) he has not less than one-quarter of the votes cast at the election in each of at least two-thirds of all the States in the Federation and the Federal Capital Territory, Abuja.
+- (b) he has not less than one-quarter of the votes cast at the election in each of at least two-thirds of all the States in the Federation and the Federal Capital Territory, Abuja;
+
+but where the only candidate fails to be elected in accordance with this section, then there shall be fresh nominations.
 
 #### Section 134
 
-1. A candidate for an election to the office of President shall be deemed to have be been duly elected, where, there being only two candidates for the election -
+1. A candidate for an election to the office of President shall be deemed to have been duly elected, where, there being only two candidates for the election -
 
 - (a) he has the majority of votes cast at the election; and
 
@@ -58,13 +58,13 @@ A candidate for an election to the office of President shall be deemed to have b
 
 - (b) he has not less than one-quarter of the votes cast at the election each of at least two-thirds of all the States in the Federation and the Federal Capital Territory, Abuja
 
-3. In a default of a candidate duly elected in accordance with subsection (2) of this section their shall be a second election in accordance with subsection (4) of this section at which the only candidate shall be -
+3. In a default of a candidate duly elected in accordance with subsection (2) of this section there shall be a second election in accordance with subsection (4) of this section at which the only candidate shall be -
 
 - (a) the candidate who scored the highest number of votes at any election held in accordance with the said subsection (2) of this section; and
 
 - (b) one among the remaining candidates who has a majority of votes in the highest number of States, so however that where there are more than one candidate with majority of votes in the highest number of States, the candidate among them with the highest total of votes cast at the election shall be the second candidate for the election
 
-4. In default of a candidate duly elected under the foregoing subsections, the Independent National Electoral Commission shall within seven days of the result of the election held under the said subsections, arrange for an election between the two candidates and a candidate at such election shall be deemed elected to the office of President if -
+4. In default of a candidate duly elected under the foregoing subsections, the Independent National Electoral Commission shall within seven days of the result of the election held under the said subsections, arrange for an election between the two candidates and a candidate at such election shall be deemed to have been duly elected to the office of President if -
 
 - (a) he has a majority of votes cast at the election; and
 
@@ -126,9 +126,7 @@ A candidate for an election to the office of President shall be deemed to have b
 
 - (c) sentenced to death or imprisonment; or
 
-- (d) adjudged or declared bankrupt
-
-- (e) any appeal against the decision is pending in any court of law in accordance with any law in force in Nigeria, subsection (1) of this section shall not apply during a period beginning from the date when such appeal is lodged and ending on the date when the appeal is finally determined or, as the case may be, the appeal lapses or is abandoned, whichever is earlier
+- (d) adjudged or declared bankrupt, any appeal against the decision is pending in any court of law in accordance with any law in force in Nigeria, subsection (1) of this section shall not apply during a period beginning from the date when such appeal is lodged and ending on the date when the appeal is finally determined or, as the case may be, the appeal lapses or is abandoned, whichever is earlier
 
 #### Section 138
 
@@ -142,7 +140,7 @@ The National Assembly shall by an Act make provisions as respects -
 
   - (i) any person has been validly elected to the office of President or Vice-President
 
-  - (ii) the term of office of the President or Vice President has cease, or
+  - (ii) the term of office of the President or Vice President has ceased, or
 
   - (iii) the office of the President or Vice-President has become vacant
 
@@ -180,7 +178,7 @@ There shall be for the Federation a Vice-President
 
 4. A motion of the National Assembly that the allegation be investigated shall not be declared as having been passed, unless it is supported by the votes of not less than two-thirds majority of all the members of each House of the National Assembly
 
-5. Within seven days of the passing of a motion under the foregoing provisions, the Chief Justice of Nigeria shall at the request of the President of the Senate appoint a Panel of seven persons who in his opinion are of unquestionable integrity, not being members of any public service, legislative house or political party, to investigate the allegation as provide in this section
+5. Within seven days of the passing of a motion under the foregoing provisions, the Chief Justice of Nigeria shall at the request of the President of the Senate appoint a Panel of seven persons who in his opinion are of unquestionable integrity, not being members of any public service, legislative house or political party, to investigate the allegation as provided in this section
 
 6. The holder of an office whose conduct is being investigated under this section shall have the right to defend himself in person and be represented before the Panel by legal practitioners of his own choice
 
@@ -192,7 +190,7 @@ There shall be for the Federation a Vice-President
 
 8. Where the Panel reports to each House of the National Assembly that the allegation has not been proved, no further proceedings shall be taken in respect of the matter
 
-9. Where the report of the Panel is that the allegation against the holder of the office has been proved, then within fourteen days of the receipt of the report at the House the National Assembly shall consider the report, and if by a resolution of each House of the National Assembly supported by not less than two-thirds majority of all its members, the report of the Panel is adopted, then the holder of the office shall stand removed from office as from the date of the adoption of the report
+9. Where the report of the Panel is that the allegation against the holder of the office has been proved, then within fourteen days of the receipt of the report each House of the National Assembly shall consider the report, and if by a resolution of each House of the National Assembly supported by not less than two-thirds majority of all its members, the report of the Panel is adopted, then the holder of the office shall stand removed from office as from the date of the adoption of the report
 
 (10) No proceedings or determination of the Panel or of the National Assembly or any matter relating thereto shall be entertained or questioned in any court
 
@@ -348,7 +346,7 @@ A person appointed as Special Adviser under [section 151](#section-151) of this 
 
 - (b) within the preceding ten years, he has been removed as a member of any of the bodies or as the holder of any other office on the ground of misconduct
 
-2. any person employed in the public service of the Federation shall not be disqualified for appointment as Chairman or member of any of such bodies: Provided that where such person has been duly appointed he shall, on his appointment, be deemed to have resign his former office as from the date of the appointment
+2. any person employed in the public service of the Federation shall not be disqualified for appointment as Chairman or member of any of such bodies: Provided that where such person has been duly appointed he shall, on his appointment, be deemed to have resigned his former office as from the date of the appointment
 
 3. No person shall be qualified for appointment to any of the bodies aforesaid if, having previously been appointed as a member otherwise than as an ex officio member of that body, he has been re-appointed for a further term as a member of the same body
 
@@ -390,8 +388,6 @@ A person appointed as Special Adviser under [section 151](#section-151) of this 
 
 2. In the exercise of any powers under subsection (1) of this section, any such body shall not confer powers or impose duties on any officer or authorities of a State except with the approval of the Governor of the State
 
-The President, upon the receipt of advice from the Revenue Mobilisation Allocation and Fiscal Commission, shall table before the National Assembly proposals for revenue allocation from the Federation Account, and in determining the formula, the National Assembly shall take into account, the allocation principles especially those of population, equality of States, internal revenue generation, land mass, terrain as well as population density.
-
 #### Section 161
 
 In this Part of this Chapter, unless the context otherwise requires -
@@ -414,7 +410,7 @@ In this Part of this Chapter, unless the context otherwise requires -
 
 4. Any amount standing to the credit of the States in the Federation Account shall be distributed among the States on such terms and in such manner as may be prescribed by the National Assembly
 
-5. The amount standing to the credit of Local Government Councils in the Federation Account shall also be allocated to the State for the benefit of their Local Government Councils on such terms and in such manner as may be prescribed by the National Assembly
+5. The amount standing to the credit of Local Government Councils in the Federation Account shall also be allocated to the States for the benefit of their Local Government Councils on such terms and in such manner as may be prescribed by the National Assembly
 
 6. Each State shall maintain a special account to be called `"State Joint Local Government Account"` into which shall be paid all allocations to the Local Government Councils of the State from the Federation Account and from the Government of the State
 
@@ -422,7 +418,7 @@ In this Part of this Chapter, unless the context otherwise requires -
 
 8. The amount standing to the credit of Local Government Councils of a State shall be distributed among the Local Government Councils of that State on such terms and in such manner as may be prescribed by the House of Assembly of the State
 
-9. Any amount standing to the credit of the judiciary in the Federation Account shall be paid directly to the National Judicial Councils for disbursement to the heads of courts established for the Federation and the States under [section 6](#section-6) of this Constitution
+9. Any amount standing to the credit of the judiciary in the Federation Account shall be paid directly to the National Judicial Council for disbursement to the heads of courts established for the Federation and the States under [section 6](#section-6) of this Constitution
 
 (10) For the purpose of subsection (1) of this section, "revenue" means any income or return accruing to or derived by the Government of the Federation from any source and includes -
 
@@ -459,6 +455,12 @@ Each State shall, in respect of each financial year, pay to the Federation an am
 #### Section 167
 
 Any payment that is required by this Part of this Chapter to be made by the Federation to a State shall be a charge upon the Consolidated Revenue Fund of the Federation and any payment that is so required to be made by a State to the Federation shall be a charge upon the Consolidated Revenue Fund of that State
+
+#### Section 168
+
+1. Where any payment falls to be made under this Part of this Chapter, the amount payable shall be certified by the Auditor-General for the Federation: Provided that a provisional payment may be made before the Auditor-General has given his certificate
+
+2. The National Assembly may prescribe the time at and manner in which any payment falling to be made under this Part of this Chapter shall be effected and provide for the making of adjustments and provisional payment
 
 #### Section 169
 
@@ -532,7 +534,7 @@ A person in the public service of the Federation shall observe and conform to th
 
 1. There shall be for each State of the Federation a Governor
 
-2. The governor of a shall be the Chief Executive of that state
+2. The governor of a State shall be the Chief Executive of that state
 
 #### Section 177
 
@@ -598,13 +600,13 @@ A person shall be qualified for election to the office of Governor of a State if
 
 - (d) he otherwise ceases to hold office in accordance with the provisions of this constitution
 
-2. Subject to the provisions of subsection (1) of this section, the Governor shall vacate his office at the expiration of period of four years commencing from the date when -
+2. Subject to the provisions of subsection (1) of this section, the Governor shall vacate his office at the expiration of a period of four years commencing from the date when -
 
 - (a) in the case of a person first elected as Governor under this Constitution, he took the Oath of Allegiance and oath of office; and
 
 - (b) the person last elected to that office took the Oath of Allegiance and oath of office or would, but for his death, have taken such oaths
 
-3. If the Federation is at war in which the territory of Nigeria is physically involved and the President considers that it is not practicable to hold elections, the National Assembly may be resolution extend the period of four years mentioned in subsection (2) of this section from time to time, but no such extension shall exceed a period of six months at any one time
+3. If the Federation is at war in which the territory of Nigeria is physically involved and the President considers that it is not practicable to hold elections, the National Assembly may by resolution extend the period of four years mentioned in subsection (2) of this section from time to time, but no such extension shall exceed a period of six months at any one time
 
 #### Section 181
 
@@ -642,7 +644,7 @@ A person shall be qualified for election to the office of Governor of a State if
 
 - (b) declared to be of unsound mind;
 
-- (c) sentenced or declared bankrupt,
+- (c) sentenced to death or imprisonment; or
 
 - (d) adjudged or declared bankrupt, an appeal against the decision is pending in any court of law in accordance with any law in force in Nigeria, subsection (1) of this section shall not apply during a period beginning from the date when such appeal is lodged and ending on the date when the appeal is finally determined or, as the case may be, the appeal lapses or is abandoned, whichever is earlier
 
@@ -686,7 +688,9 @@ The National Assembly shall make provisions in respect of -
 
 1. The Governor or Deputy Governor of a state may be removed from office in accordance with the provisions of this section
 
-2. Whenever a notice of any allegation in writing signed by not less than one-third of the members of the House of Assembly
+2. Whenever a notice of any allegation in writing signed by not less than one-third of the members of the House of Assembly -
+
+- (a) is presented to the Speaker of the House of Assembly of the State;
 
 - (b) stating that the holder of such office is guilty of gross misconduct in the performance of the functions of his office, detailed particulars of which shall be specified
 
@@ -704,7 +708,7 @@ the speaker of the House of Assembly shall, within seven days of the receipt of 
 
 8. Where the Panel reports to the House of Assembly that the allegation has not been proved, no further proceedings shall be taken in respect of the matter
 
-9. Where the report of the Panel is that the allegation against the holder of the office has been proved, then within fourteen days of the receipt of the report, the house of Assembly shall consider the report, and if by a resolution of the House of Assembly supported by not less than two-thirds majority of all its members, the report of the Panel is adopted, then the holder of the office shall stand removed form office as from the date of the adoption of the report
+9. Where the report of the Panel is that the allegation against the holder of the office has been proved, then within fourteen days of the receipt of the report, the house of Assembly shall consider the report, and if by a resolution of the House of Assembly supported by not less than two-thirds majority of all its members, the report of the Panel is adopted, then the holder of the office shall stand removed from office as from the date of the adoption of the report
 
 (10) No proceedings or determination of the Panel or of the House of Assembly or any matter relating to such proceedings or determination shall be entertained or questioned in any court
 
@@ -836,7 +840,7 @@ Except in the case of ex-officio members or where other provisions are made in t
 
 1. Any person holding any of the offices to which this section applies shall only be removed from that office by the Governor of that State acting on an address supported by two-thirds majority of the House of Assembly of the State praying that he be so removed for inability to discharge the functions of the office (whether arising from infirmity of mind or body or any other cause) or for misconduct
 
-2. This section applies to the Offices of the Chairman and members of the State Civil Service Commission, the State Independent Electoral Commission and the State Judicial Service Commission
+2. This section applies to the Offices of the Chairmen and members of the State Civil Service Commission, the State Independent Electoral Commission and the State Judicial Service Commission
 
 #### Section 202
 
@@ -848,7 +852,7 @@ In exercising its power to make appointments or to exercise disciplinary control
 
 2. A member of such a body shall be entitled to one vote and a decision of the meeting may be taken and any act or thing may be done in the name of that body by a majority of the members present at a meeting
 
-3. Whenever such bodies is assembled for a meeting, the Chairman or other person presiding shall, in all matters in which a decision is taken by vote (by whatever name such vote may be called) have a casting as well as a deliberative vote
+3. Whenever such body is assembled for a meeting, the Chairman or other person presiding shall, in all matters in which a decision is taken by vote (by whatever name such vote may be called) have a casting as well as a deliberative vote
 
 4. Subject to its rules of procedure, any such body may act or take any decision notwithstanding any vacancy in its membership or the absence of any member
 
@@ -922,7 +926,7 @@ A person in the public service of a State shall observe and conform to the Code 
 
 - (c) to discontinue at any stage before judgement is delivered any such criminal proceedings instituted or undertaken by him or any other authority or person
 
-2. The powers conferred upon the Attorney-General of a state under subsection 1 of this section may be exercised b him in person or through officers of his department
+2. The powers conferred upon the Attorney-General of a state under subsection 1 of this section may be exercised by him in person or through officers of his department
 
 3. In exercising his powers under this section, the attorney-General of a state shall have regard to the public interest, the interest of justice and the need to prevent abuse of legal process
 
@@ -932,11 +936,11 @@ A person in the public service of a State shall observe and conform to the Code 
 
 - (a) Grant any person concerned with or convicted of any offence created by any law of a state a pardon, either free or subject to lawful conditions;
 
-- (b) grant to any person a respite, of the execution of any punishment imposed on that person for such an offence;
+- (b) grant to any person a respite either for an indefinite or for a specified period, of the execution of any punishment imposed on that person for such an offence;
 
-- (c) substitute a less severe form of punishment for any person for such an offence; or
+- (c) substitute a less severe form of punishment for any punishment imposed on that person for such an offence; or
 
-- (d) remit the whole or any part of punishment for any punishment imposed on that person for such any offence or of any penalty forfeiture otherwise due to the state on account of such an offence
+- (d) remit the whole or any part of any punishment imposed on that person for such any offence or of any penalty forfeiture otherwise due to the state on account of such an offence
 
 2. The powers of the governor under subsection (1) of this section shall be exercised by him after consultation with such advisory council of the state on prerogative of mercy as may be established by law of the State.
 
@@ -946,17 +950,17 @@ A person in the public service of a State shall observe and conform to the Code 
 
 1. Any report of the National Population Commission containing the population census after every census shall be delivered to the President by the Chairman of the commission
 
-2. The President shall within a period of thirty days after receipts of the report lay copies of the report before the Council of State, which shall consider the report and advise the President whether to accept it or reject it
+2. The President shall within a period of thirty days after receipt of the report lay copies of the report before the Council of State, which shall consider the report and advise the President whether to accept it or reject it
 
 3. Where the Council of State advises the President to accept the report, the President shall accept the same and shall then lay the report on the table of each House of the National Assembly
 
-4. Where the President accept such report and has laid it on the table of each House of the National Assembly he shall publish it in the official Gazette of the Government of the Federation for public information
+4. Where the President accepts such report and has laid it on the table of each House of the National Assembly he shall publish it in the official Gazette of the Government of the Federation for public information
 
-5. Where the Council of State advises the president to reject upon the ground-
+5. Where the Council of State advises the president to reject the report upon the ground-
 
 - (a) that the population census contained in the report is inaccurate; or
 
-- (b) that the report is perverse, the President shall reject the report accordingly and no reliance shall be placed upon any such report by any authority or person or for any purpose what so ever.
+- (b) that the report is perverse, the President shall reject the report accordingly and no reliance shall be placed upon any such report by any authority or person or for any purpose whatsoever.
 
 #### Section 214
 
@@ -966,7 +970,7 @@ A person in the public service of a State shall observe and conform to the Code 
 
 - (a) the Nigeria Police Force shall be organised and administered in accordance with such provisions as may be prescribed by an act of the National Assembly;
 
-- (b) the members of the Nigeria Police shall have such powers and duties as maybe conferred upon them by law;
+- (b) the members of the Nigeria Police Force shall have such powers and duties as maybe conferred upon them by law;
 
 - (c) the National Assembly may make provisions for branches of the Nigeria Police Force forming part of the armed forces of the Federation or for the protection of harbours, waterways, railways and air fields
 
@@ -982,7 +986,7 @@ A person in the public service of a State shall observe and conform to the Code 
 
 3. The President or such other Minister of the Government of the Federation as he may authorise in that behalf may give to the Inspector-General of Police such lawful directions with respect to the maintenance and securing of public safety and public order as he may consider necessary, and the Inspector-General of Police shall comply with those direction or cause them to be compiled with
 
-4. Subject to the provisions of this section, the Governor of a state or such Commissioner of the Government state as he may authorise in that behalf, may give to the Commissioner of Police of that state such lawful directions with respect to the maintenance and securing of public safety and public order within the state as he may consider necessary, and the Commissioner of Police shall comply with those directions or cause them to be complied with: Provided that before carrying out any such directions under the foregoing provisions of this subsection the Commissioner of Police may request that the matter be referred to the President or such minister of the Government of the Federation as may be authorised in that behalf by the President for his directions
+4. Subject to the provisions of this section, the Governor of a state or such Commissioner of the Government of the state as he may authorise in that behalf, may give to the Commissioner of Police of that state such lawful directions with respect to the maintenance and securing of public safety and public order within the state as he may consider necessary, and the Commissioner of Police shall comply with those directions or cause them to be complied with: Provided that before carrying out any such directions under the foregoing provisions of this subsection the Commissioner of Police may request that the matter be referred to the President or such minister of the Government of the Federation as may be authorised in that behalf by the President for his directions
 
 5. The question whether any, and if so what, directions have been given under this section shall not be inquired into in any court
 
@@ -1006,15 +1010,15 @@ A person in the public service of a State shall observe and conform to the Code 
 
 - (d) performance such other functions as may be prescribed by an Act of the National Assembly
 
-3. The composition of the officer corps an other ranks of the armed forces of the Federation shall reflect the federal character of Nigeria
+3. The composition of the officer corps and other ranks of the armed forces of the Federation shall reflect the federal character of Nigeria
 
 #### Section 218
 
-1. The powers of the President as the Commissioner-in-Chief of the Armed Forces of the Federation shall include power to determine the operational use of the armed forces of the Federation
+1. The powers of the President as the Commander-in-Chief of the Armed Forces of the Federation shall include power to determine the operational use of the armed forces of the Federation
 
 2. The powers conferred on the President by subsection (1) of this section shall include power to appoint the Chief of Defence staff, the Chief of Army Staff, the Chief of Naval Staff, the Chief of Air Staff and heads of any other branches of the armed forces of the Federation as may be established by an Act of the National Assembly
 
-3. The President may, by directions in writing and subject to such conditions as he think fit, delegate to any member of the armed forces of the Federation his powers relating to the operational use of the Armed Forces of the Federation
+3. The President may, by directions in writing and subject to such conditions as he may think fit, delegate to any member of the armed forces of the Federation his powers relating to the operational use of the Armed Forces of the Federation
 
 4. The National Assembly shall have power to make laws for the regulation of -
 
@@ -1028,7 +1032,7 @@ The National Assembly shall -
 
 - (a) in giving effect to the functions specified in [section 217](#section-217) of thisConstitution; and
 
-- (b) with respect to the powers exercisable by the President under [section 218](#section-218) of this Constitution, by an Act, established a body which shall comprise such members as theNational Assembly may determine, and which shall have power to ensure that the composition of the armed forces of the Federation shall reflect the federal character of Nigeria in the manner prescribed in the [section 217](#section-217) of this Constitution
+- (b) with respect to the powers exercisable by the President under [section 218](#section-218) of this Constitution, by an Act, establish a body which shall comprise such members as theNational Assembly may determine, and which shall have power to ensure that the composition of the armed forces of the Federation shall reflect the federal character of Nigeria in the manner prescribed in the [section 217](#section-217) of this Constitution
 
 #### Section 220
 
@@ -1064,7 +1068,7 @@ No association by whatever name called shall function as a party, unless -
 
 - (a) the election of the officers or members of the executive committee of a political party shall be deemed to be periodical only if it is made at regular intervals not exceeding four years; and
 
-- (b) the members of the executive committee or other governing body of the political character of Nigeria only if the members thereof belong to different states not being less in number than two-thirds of all the states of the Federation and the Federal Capital Territory, Abuja
+- (b) the members of the executive committee or other governing body of the political party shall be deemed to reflect the federal character of Nigeria only if the members thereof belong to different states not being less in number than two-thirds of all the states of the Federation and the Federal Capital Territory, Abuja
 
 #### Section 224
 
@@ -1072,7 +1076,7 @@ The programme as well as the aims and objects of a political party shall conform
 
 #### Section 225
 
-1. Every political party shall, at such times and in such manner as the independent National Electoral Commission and publish a statement of its assets and liabilities
+1. Every political party shall, at such times and in such manner as the Independent National Electoral Commission may require, submit to the independent National Electoral Commission and publish a statement of its assets and liabilities
 
 2. Every political party shall submit to the Independent National Electoral Commission a detailed annual statement and analysis of its sources of funds and other assets together with a similar statement of its expenditure in such form as the Commission may require
 
@@ -1098,11 +1102,11 @@ The programme as well as the aims and objects of a political party shall conform
 
 - (a) have a right of access at all times to the books and accounts and vouchers of all political parties; and
 
-- (b) be entitled to require from the officers of the political party such information and explanation which to the best of his knowledge and belief are necessary for the purposes of the investigation, the Commission shall state that fact in its report
+- (b) be entitled to require from the officers of the political parties such information and explanation as he thinks necessary for the performance of his duties under this Constitution, and if the member of the Commission or such agent fails or is unable to obtain all the information and explanation which to the best of his knowledge and belief are necessary for the purposes of the investigation, the Commission shall state that fact in its report
 
 #### Section 227
 
-No association shall retain, organise, train or equip any person or group of persons for the purpose of enabling them to be employed for the use or display of physical force or coercion in promoting any political objective or interest or in such manner as to arouse reasonable apprehension that they are organised and trained or equipped for that purpose
+No person or association shall retain, organise, train or equip any person or group of persons for the purpose of enabling them to be employed for the use or display of physical force or coercion in promoting any political objective or interest or in such manner as to arouse reasonable apprehension that they are organised and trained or equipped for that purpose
 
 #### Section 228
 
@@ -1118,4 +1122,4 @@ The National Assembly may by law provide -
 
 #### Section 229
 
-In this Part of this chapter, unless the context otherwise requires - `"association"` means any body of persons corporate or unincorporate who agree to act together for any commission purpose, and includes an association formed for any ethnic, social, cultural, occupational religious purpose; and `"political party"` includes any association whose activities include canvassing for votes in support of a candidate for election to the office of President, Vice-President, Governor, Deputy Governor or membership of a legislative house or of a local government council.
+In this Part of this chapter, unless the context otherwise requires - `"association"` means any body of persons corporate or unincorporate who agree to act together for any common purpose, and includes an association formed for any ethnic, social, cultural, occupational or religious purpose; and `"political party"` includes any association whose activities include canvassing for votes in support of a candidate for election to the office of President, Vice-President, Governor, Deputy Governor or membership of a legislative house or of a local government council.

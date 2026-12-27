@@ -30,7 +30,7 @@
 
 3. For the purpose of promoting national integration, it shall be the duty of the State to:
 
-- (a) provide adequate facilities for and encourage free mobility of people, goods and services throughtout the Federation
+- (a) provide adequate facilities for and encourage free mobility of people, goods and services throughout the Federation
 
 - (b) secure full residence rights for every citizen in all parts of the Federation
 

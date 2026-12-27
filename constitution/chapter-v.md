@@ -34,7 +34,7 @@ Subject to the provisions of this Constitution, the House of Representatives sha
 
 #### Section 51
 
-There shall be a Clerk to the National Assembly and such other staff as may be prescribed by an Act of the National Assembly, and the method of appointment of the Clerk and other staff of the National Assembly shall be as prescribed by that tab
+There shall be a Clerk to the National Assembly and such other staff as may be prescribed by an Act of the National Assembly, and the method of appointment of the Clerk and other staff of the National Assembly shall be as prescribed by that Act
 
 ## B - Procedure for Summoning and Dissolution of National Assembly
 
@@ -62,7 +62,7 @@ There shall be a Clerk to the National Assembly and such other staff as may be p
 
 #### Section 54
 
-1. The quorum of the Senate or of the House of Representatives shall be one-third of all the members on of the Legislative House concerned
+1. The quorum of the Senate or of the House of Representatives shall be one-third of all the members of the Legislative House concerned
 
 2. The quorum of a joint sitting of both the Senate or of the House of Representatives shall be one-third of all the members of both Houses
 
@@ -76,7 +76,7 @@ The business of the National Assembly shall be conducted in English, and in Haus
 
 #### Section 56
 
-1. Except as otherwise provided by this Constitution any question proposed for decision in the Senate or the House of Representatives shall be determined by the required majority or the members present and voting; and the person presiding shall cast a vote whenever necessary y to avoid an equality of votes but shall not vote in any other case
+1. Except as otherwise provided by this Constitution any question proposed for decision in the Senate or the House of Representatives shall be determined by the required majority or the members present and voting; and the person presiding shall cast a vote whenever necessary to avoid an equality of votes but shall not vote in any other case
 
 2. Except as otherwise provided by this Constitution, the required majority for the purpose of determining any question shall be a simple majority
 
@@ -180,9 +180,9 @@ The Senate and the House of Representatives shall each sit for a period of not l
 
 - (g) he is a member of a secret society;
 
-- (h) he has been indicted for embezzlement or fraud by Judicial Commission of Inquiry or an Administrative Panel of Inquiry or a Tribunal set up under the Tribunals of Inquiry Act, a Tribunals of Inquiry Law or any other law by the Federal or State Government which indictment has been accepted by the Federal or State Governments respectively; or
+- (h) he has been indicted for embezzlement or fraud by a Judicial Commission of Inquiry or an Administrative Panel of Inquiry or a Tribunal set up under the Tribunals of Inquiry Act, a Tribunals of Inquiry Law or any other law by the Federal or State Government which indictment has been accepted by the Federal or State Governments respectively; or
 
-- (i) he has presented a forged certificate to the Independence National Electoral Commission
+- (i) he has presented a forged certificate to the Independent National Electoral Commission
 
 2. Where in respect of any person who has been-
 
@@ -200,7 +200,7 @@ The Senate and the House of Representatives shall each sit for a period of not l
 
 1. The President may attend any joint meeting of the National Assembly or any meeting of either House of the National Assembly, either to deliver an address on national affairs including fiscal measures, or to make such statement on the policy of government as he considers to be of national importance
 
-2. A Minister of the Government of the Federation attend either House of the National Assembly if invited to express to the House the conduct of his Ministry, and in particular when the affairs of that Ministry are under discussion
+2. A Minister of the Government of the Federation shall attend either House of the National Assembly if invited to explain to the House the conduct of his Ministry, and in particular when the affairs of that Ministry are under discussion
 
 3. Nothing in this section shall enable any person who is not a member of the Senate or of the House of Representatives to vote in that House or in any of its committees
 
@@ -260,7 +260,7 @@ No Senatorial district or Federal constituency shall fall within more than one S
 
 #### Section 74
 
-Where the boundaries of any Senatorial district or Federal constituency established under [section 71](#section-71) of this Constitution are altered in accordance with the provisions [section 73](#section-73) hereof, the alteration shall come into effect after it has been approved by each House of the National Assembly and after the current life of the Senate (in the case of an alteration to the boundaries of a Senatorial district) or the House of s (in the case of an alteration to the boundaries of a Federal constituency)
+Where the boundaries of any Senatorial district or Federal constituency established under [section 71](#section-71) of this Constitution are altered in accordance with the provisions of [section 73](#section-73) hereof, the alteration shall come into effect after it has been approved by each House of the National Assembly and after the current life of the Senate (in the case of an alteration to the boundaries of a Senatorial district) or the House of s (in the case of an alteration to the boundaries of a Federal constituency)
 
 #### Section 75
 
@@ -270,7 +270,7 @@ For the purposes of [section 72](#section-72) of this Constitution, the number o
 
 1. Elections to each House of the National Assembly shall be held on a date to be appointed by the Independent National Electoral Commission
 
-2. The date mentioned in subsection (1) of this section shall not be earlier than sixty days before and not later than the date on which the House stands dissolved, or where the election to fill a vacancy occurring more than three months before such date; not later than one month after the vacancy occurred
+2. The date mentioned in subsection (1) of this section shall not be earlier than sixty days before and not later than the date on which the House stands dissolved, or where the election is to fill a vacancy occurring more than three months before such date; not later than one month after the vacancy occurred
 
 #### Section 77
 
@@ -280,11 +280,11 @@ For the purposes of [section 72](#section-72) of this Constitution, the number o
 
 #### Section 78
 
-The registration of voters and the conduct of elections shall be subject to the direction and supervision of Independent National Electoral Commission
+The registration of voters and the conduct of elections shall be subject to the direction and supervision of the Independent National Electoral Commission
 
 #### Section 79
 
-The National Assembly shall make provisions in respects -
+The National Assembly shall make provisions as respects -
 
 - (a) persons who may apply to an election tribunal for determination of any question as to whether -
 
@@ -312,7 +312,7 @@ The National Assembly shall make provisions in respects -
 
 2. The heads of expenditure contained in the estimates (other than expenditure charged upon the Consolidated Revenue Fund of the Federation by this Constitution) shall be included in a bill, to be known as an Appropriation Bill, providing for the issue from the Consolidated Revenue Fund of the sums necessary to meet that expenditure and the appropriation of those sums for the purposes specified therein
 
-3. Any amount standing to the credit of the judiciary in the Consolidated Revenue Fund of the Federation shall be paid directly to the National Judicial Council for disbursement to the heads of the courts established for the Federation and the State under [section 6](./chapter-i.md#section-6) of this Constitution
+3. Any amount standing to the credit of the judiciary in the Consolidated Revenue Fund of the Federation shall be paid directly to the National Judicial Council for disbursement to the heads of the courts established for the Federation and the States under [section 6](./chapter-i.md#section-6) of this Constitution
 
 4. If in respect of any financial year it is found that -
 
@@ -322,7 +322,7 @@ The National Assembly shall make provisions in respects -
 
 #### Section 82
 
-If the Appropriation Bill in respect of any financial year has not been passed into law by the beginning of the financial year, the President may authorise the withdrawal of moneys in the Consolidated Revenue Fund of the Federation for the purpose of meeting expenditure necessary to carry on the services of the Government of the Federation for a period not exceeding months or until the coming into operation of the Appropriate Act, whichever is the earlier: Provided that the withdrawal in respect of any such period shall not exceed the amount authorised to be withdrawn from the Consolidated Revenue Fund of the Federation under the provisions of the Appropriation Act passed by the National Assembly for the corresponding period in the immediately preceding financial year, being an amount proportionate to the total amount so authorised for the immediately preceding financial year
+If the Appropriation Bill in respect of any financial year has not been passed into law by the beginning of the financial year, the President may authorise the withdrawal of moneys in the Consolidated Revenue Fund of the Federation for the purpose of meeting expenditure necessary to carry on the services of the Government of the Federation for a period not exceeding six months or until the coming into operation of the Appropriation Act, whichever is the earlier: Provided that the withdrawal in respect of any such period shall not exceed the amount authorised to be withdrawn from the Consolidated Revenue Fund of the Federation under the provisions of the Appropriation Act passed by the National Assembly for the corresponding period in the immediately preceding financial year, being an amount proportionate to the total amount so authorised for the immediately preceding financial year
 
 #### Section 83
 
@@ -350,11 +350,11 @@ If the Appropriation Bill in respect of any financial year has not been passed i
 
 1. There shall be an Auditor-General for the Federation who shall be appointed in accordance with the provisions of [section 86](#section-86) of this Constitution
 
-2. The public accounts of the Federation and of all offices and courts of the Federation shall be audited and reported on to the Auditor-General who shall submit his reports to the National Assembly; and for that purpose, the Auditor-General or any person authorised by him in that behalf shall have access to all the books, records, returns and other documents relating to those accounts
+2. The public accounts of the Federation and of all offices and courts of the Federation shall be audited and reported on by the Auditor-General who shall submit his reports to the National Assembly; and for that purpose, the Auditor-General or any person authorised by him in that behalf shall have access to all the books, records, returns and other documents relating to those accounts
 
 3. Nothing in subsection (2) of this section shall be construed as authorising the Auditor-General to audit the accounts of or appoint auditors for government statutory corporations, commissions, authorities, agencies, including all persons and bodies established by an Act of the National Assembly, but the Auditor-General shall - (a) provide such bodies with - (i) a list of auditors qualified to be appointed by them as external auditors and from which the bodies shall appoint their external auditors, and (ii) guidelines on the level of fees to be paid to external auditors; and (b) comment on their annual accounts and auditor's reports thereon
 
-4. The Auditor-General shall have power to conduct checks of all government statutory corporations, commissions, authorities, agencies, including all persons and bodies established by an Act of the National Assembly
+4. The Auditor-General shall have power to conduct periodic checks of all government statutory corporations, commissions, authorities, agencies, including all persons and bodies established by an Act of the National Assembly
 
 5. The Auditor-General shall, within ninety days of receipt of the Accountant-General's financial statement, submit his reports under this section to each House of the National Assembly and each House shall cause the reports to be considered by a committee of the House of the National Assembly responsible for public accounts
 
@@ -402,7 +402,7 @@ If the Appropriation Bill in respect of any financial year has not been passed i
 
 - (c) summon any person in Nigeria to give evidence at any place or produce any document or other thing in his possession or under his control, and examine him as a witness and require him to produce any document or other thing in his possession or under his control, subject to all just exceptions; and
 
-- (d) issue a warrant to compel the attendance of any person who, after having been summoned to attend, fails, refuses or neglects to do so and does not excuse such failure, refusal or neglect to the satisfaction of the House or the committee in question, and order him to pay all costs which may have been occasioned in compelling his attendance or by reason of his failure, refusal or neglect to obey the summons, and also to impose such fine as may be prescribed for any such failure, refused or neglect; and any fine so imposed shall be recoverable in the same manner as a fine imposed by a court of law
+- (d) issue a warrant to compel the attendance of any person who, after having been summoned to attend, fails, refuses or neglects to do so and does not excuse such failure, refusal or neglect to the satisfaction of the House or the committee in question, and order him to pay all costs which may have been occasioned in compelling his attendance or by reason of his failure, refusal or neglect to obey the summons, and also to impose such fine as may be prescribed for any such failure, refusal or neglect; and any fine so imposed shall be recoverable in the same manner as a fine imposed by a court of law
 
 2. A summons or warrant issued under this section may be served or executed by any member of the Nigeria Police Force or by any person authorised in that behalf by the President of the Senate or the Speaker of the House of Representatives, as the case may require.
 
@@ -580,7 +580,7 @@ A House of Assembly shall sit for a period of not less than one hundred and eigh
 
 A member of the House of Assembly may be recalled as such a member if -
 
-- (a) there is presented to the Chairman of the Independent National Electoral Commission a petition in that behalf signed by more than one-half of the persons registered to vote in that members's constituency alleging their loss of confidence in that member; and
+- (a) there is presented to the Chairman of the Independent National Electoral Commission a petition in that behalf signed by more than one-half of the persons registered to vote in that member's constituency alleging their loss of confidence in that member; and
 
 - (b) the petition is thereafter, in a referendum conducted by the Independent National Electoral Commission within ninety days of the date of the receipt of the petition, approved by a simple majority of the votes of the persons registered to vote in that member's constituency
 

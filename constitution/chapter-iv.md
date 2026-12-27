@@ -156,16 +156,6 @@ The privacy of citizens, their homes, correspondence, telephone conversations an
 
 Every person shall be entitled to assemble freely and associate with other persons, and in particular he may form or belong to any political party, trade union or any other association for the protection of his interests:   Provided that the provisions of this section shall not derogate from the powers conferred by this Constitution on the Independent National Electoral Commission with respect to political parties to which that Commission does not accord recognition
 
-1. Every person shall be entitled to freedom of expression, including freedom to hold opinions and to receive and impart ideas and information without interference.
-
-2. Without prejudice to the generality of subsection (1) of this section, every person shall be entitled to own, establish and operate any medium for the dissemination of information, ideas and opinions: Provided that no person, other than the Government of the Federation or of a State or any other person or body authorised by the President on the fulfilment of conditions laid down by an Act of the National Assembly, shall own, establish or operate a television or wireless broadcasting station for, any purpose whatsoever.
-
-3. Nothing in this section shall invalidate any law that is reasonably justifiable in a democratic society -
-
-- (a) for the purpose of preventing the disclosure. of information received in confidence, maintaining the authority and independence of courts or regulating telephony, wireless broadcasting, television or the exhibition of cinematograph films; or
-
-- (b) imposing restrictions upon persons holding office under the Government of the Federation or of a State, members of the armed forces of the Federation or members of the Nigeria Police Force or other Government security services or agencies established by law.
-
 ### Section 41
 
 1. Every citizen of Nigeria is entitled to move freely throughout Nigeria and to reside in any part thereof, and no citizen of Nigeria shall be expelled from Nigeria or refused entry thereby or exit therefrom
@@ -245,8 +235,6 @@ Subject to the provisions of this Constitution, every citizen of Nigeria shall h
 2. An act of the National Assembly shall not be invalidated by reason only that it provides for the taking, during periods of emergency, of measures that derogate from the provisions of [section 33](#section-33) or [35](#section-35) of this Constitution; but no such measures shall be taken in pursuance of any such act during any period of emergency save to the extent that those measures are reasonably justifiable for the purpose of dealing with the situation that exists during that period of emergency: Provided that nothing in this section shall authorise any derogation from the provisions of [section 33](#section-33) of this Constitution, except in respect of death resulting from acts of war or authorise any derogation from the provisions of [section 36(8)](#section-36) of this Constitution
 
 3. In this section, a `"period of emergency"` means any period during which there is in force a Proclamation of a state of emergency declared by the President in exercise of the powers conferred on him under [section 305](./chapter-viii#section-305) of this Constitution
-
-1. Nothing in [sections 37](#section-37), [38](#section-38), [39](#section-39), [40](#section-40) and [41](#section-41) of this Constitution shall invalidate any law that is reasonably justifiable in a democratic society
 
 ### Section 46
 

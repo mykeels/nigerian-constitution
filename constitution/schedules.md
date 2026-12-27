@@ -6,11 +6,11 @@
 
 | State  | Local Government Areas  | Capital City  |
 |---|:-:|---|
-| Abia | Aba North, Aba South, Arochukwu, Bende, Ikwuano, Isiala-Ngwa North, Isiala-Ngwa South, Isuikwato, Obi Nwa, Ohafia, Osisioma Ngwa, Ugwunagbo, Ukwa East, Ukwa West, Umuahia North, Umuahia South, Umu-Neochi | Umuahia |
-| Adamawa | Demsa, Fufore, Ganaye, Gireri, Gombi, Guyuk, Hong, Jada, Lamurde, Madagali, Maiha, Mayo-Belwa, Michika, Mubi North, Mubi South, Numan, Shelleng, Song, Toungo, Yola North, Yola South. | Yola |
+| Abia | Aba North, Aba South, Arochukwu, Bende, Ikwuano, Isiala-Ngwa North, Isiala-Ngwa South, Isuikwuato, Obi Ngwa, Ohafia, Osisioma Ngwa, Ugwunagbo, Ukwa East, Ukwa West, Umuahia North, Umuahia South, Umu-Nneochi | Umuahia |
+| Adamawa | Demsa, Fufore, Ganye, Girei, Gombi, Guyuk, Hong, Jada, Lamurde, Madagali, Maiha, Mayo-Belwa, Michika, Mubi North, Mubi South, Numan, Shelleng, Song, Toungo, Yola North, Yola South. | Yola |
 | Akwa Ibom | Abak, Eastern Obolo, Eket, Esit Eket, Essien Udim, Etim Ekpo, Etinan, Ibeno, Ibesikpo Asutan, Ibiono Ibom, Ika, Ikono, Ikot Abasi, Ikot Ekpene, Ini, Itu, Mbo, Mkpat Enin, Nsit Atai, Nsit Ibom, Nsit Ubium, Obot Akara, Okobo, Onna, Oron, Oruk Anam, Udung Uko, Ukanafun, Uruan, Urue-Offong/Oruko, Uyo. | Uyo |
 | Anambra | Aguata, Anambra East, Anambra West, Anaocha, Awka North, Awka South, Ayamelum, Dunukofia, Ekwusigo, Idemili North, Idemili south, Ihiala, Njikoka, Nnewi North, Nnewi South, Ogbaru, Onitsha North, Onitsha South, Orumba North, Orumba South, Oyi. | Awka |
-| Bauchi | Alkaleri, Bauchi, Bogoro, Damban, Darazo, Dass, Ganjuwa, Giade, Itas/Gadau, Jama’are, Katagum, Kirfi, Misau, Ningi, Shira, Tafawa-Balewa, Toro, Warji, Zaki | Bauchi |
+| Bauchi | Alkaleri, Bauchi, Bogoro, Damban, Darazo, Dass, Gamawa, Ganjuwa, Giade, Itas/Gadau, Jama’are, Katagum, Kirfi, Misau, Ningi, Shira, Tafawa-Balewa, Toro, Warji, Zaki | Bauchi |
 | Bayelsa | Brass, Ekeremor, Kolokuma/Opokuma, Nembe, Ogbia, Sagbama, Southern Ijaw, Yenegoa. | Yenagoa |
 | Benue | Ado, Agatu, Apa, Buruku, Gboko, Guma, Gwer East, Gwer West, Katsina-Ala, Konshisha, Kwande, Logo, Makurdi, Obi, Ogbadibo, Oju, Okpokwu, Ohimini, Oturkpo, Tarka, Ukum, Ushongo, Vandeikya. | Makurdi |
 | Borno | Abadam, Askira/Uba, Bama, Bayo, Biu, Chibok, Damboa, Dikwa, Gubio, Guzamala, Gwoza, Hawul, Jere, Kaga, Kala/Balge, Konduga, Kukawa, Kwaya Kusar, Mafa, Magumeri, Maiduguri, Marte, Mobbar, Monguno, Ngala, Nganzai, Shani. | Maiduguri |
@@ -18,28 +18,28 @@
 | Delta | Aniocha North, Aniocha South, Bomadi, Burutu, Ethiope East, Ethiope West, Ika North East, Ika South, Isoko North, Isoko South, Ndokwa East, Ndokwa West, Okpe, Oshimili North, Oshimili South, Patani, Sapele, Udu, Ughelli North, Ughelli South, Ukwuani, Uvwie, Warri North, Warri South, Warri South West. | Asaba |
 | Ebonyi | Abakaliki, Afikpo North, Afikpo South, Ebonyi, Ezza North, Ezza South, Ikwo, Ishielu, Ivo, Izzi, Ohaozara, Ohaukwu, Onicha | Abakaliki |
 | Edo | Akoko-Edo, Egor, Esan Central, Esan North East, Esan South East, Esan West, Etsako Central, Etsako East, Etsako West, Igueben, Ikpoba-Okha, Oredo, Orhionmwon, Ovia North East, Ovia South West, Owan East, Owan West, Uhunmwonde. | Benin City |
-| Ekiti | Ado Ekiti, Aiyekire, Efon, Ekiti East, Ekiti South West, Ekiti West, Emure, Idosi-Osi, Ijero, Ikere, Ikole, Ilemeji, Irepodun/Ifelodun, Ise/Orun, Moba, Oye. | Ado Ekiti |
+| Ekiti | Ado Ekiti, Aiyekire, Efon, Ekiti East, Ekiti South West, Ekiti West, Emure, Ido-Osi, Ijero, Ikere, Ikole, Ilejemeji, Irepodun/Ifelodun, Ise/Orun, Moba, Oye. | Ado Ekiti |
 | Enugu | Aninri, Awgu, Enugu East, Enugu North, Enugu South, Ezeagu, Igbo-Etiti, Igbo-Eze North, Igbo-Eze South, Isi-Uzo, Nkanu East, Nkanu West, Nsukka, Oji-River, Udenu, Udi, Uzo-Uwani | Enugu |
 | Gombe | Akko, Balanga, Billiri, Dukku, Funakaye, Gombe, Kaltungo, Kwami, Nafada, Shomgom, Yamaltu/Deba. | Gombe |
-| Imo | Aboh-Mbaise, Ahiazu-Mbaise, Ehime-Mbano, Ezinihitte, Ideato North, Ideato South, Ihitte/Uboma, Ikeduru, Isiala Mbano, Isu, Mbaitoli, Ngor-Okpala, Njaba, Nwangele, Nkwerre, Obowo, Oguta, Ohaji/Egbema, Okigwe, Orlu, Orsu, Oru East, Oru West, Owerri-Municipal, Owerri North, Owerri West, Unuimo. | Owerri |
-| Jigawa | Auyo, Babura, Birni Kudu, Biriniwa, Buji, Dutse, Gagarawa, Garki, Gumel, Guri, Gwaram, Gwiwa, Hadejia, Jahun, Kafin Hausa, Kaugama Kazaure, Kiri Kasamma, Kiyawa, Maigatari, Malam Madori, Miga, Ringim, Roni, Sule-Tankarkar, Taura, Yankwashi. | Dutse |
-| Kaduna | Birnin-Gwari, Chikun, Giwa, Igabi, Ikara, Jaba, Jema'a, Kachia, Kaduna North, kaduna South, Kagarko, Kajuru, kauru, Kubau, kudan, Lere, Markafi, Sabon-Gari, Sanga, Soba, Zango-Kataf, Zaria | Kaduna |
-| Kano | Ajingi, Albasu, Bagwai, Bebeji, Bichi, Bunkure, Dala, Dambatta, Dawakin Kudu, Dawakin Tofa, Doguwa, Fagge, Gabasawa, Garko, Garum Mallam, Gaya, Gezawa,Gwale, Gwarzo, Kabo, Kano Municipal, Karaye, Kibiya, Kiru, kumbotso, Kunchi, Kura, Madobi, Makoda, Minjibir, Nasarawa, Rano, Rimin Gado, Rogo, Shanono, Sumaila, Takali, Tarauni, Tofa, Tsanyawa, Tudun Wada, Ungogo, Warawa, Wudil. | Kano |
-| Katsina | Bakori, Batagarawa, Batsari, Baure, Bindawa, Charanchi, Dandume, Danja, Dan Musa, Daura, Dutsi, Dutsin-Ma, Faskari, Funtua, Ingawa, Jibia, Kafur, Kaita, Kankara, Kankia, Katsina, Kurfi, Kusada, Mai’Adua, Malumfashi, Mani, Mashi, Matazuu, Musawa, Rimi, Sabuwa, Safana, Sandamu, Zango. | Katsina |
+| Imo | Aboh-Mbaise, Ahiazu-Mbaise, Ehime-Mbano, Ezinihitte, Ideato North, Ideato South, Ihitte/Uboma, Ikeduru, Isiala Mbano, Isu, Mbaitoli, Ngor-Okpala, Njaba, Nwangele, Nkwerre, Obowo, Oguta, Ohaji/Egbema, Okigwe, Orlu, Orsu, Oru East, Oru West, Owerri-Municipal, Owerri North, Owerri West, Onuimo. | Owerri |
+| Jigawa | Auyo, Babura, Birnin Kudu, Biriniwa, Buji, Dutse, Gagarawa, Garki, Gumel, Guri, Gwaram, Gwiwa, Hadejia, Jahun, Kafin Hausa, Kaugama Kazaure, Kiri Kasamma, Kiyawa, Maigatari, Malam Madori, Miga, Ringim, Roni, Sule-Tankarkar, Taura, Yankwashi. | Dutse |
+| Kaduna | Birnin-Gwari, Chikun, Giwa, Igabi, Ikara, Jaba, Jema'a, Kachia, Kaduna North, kaduna South, Kagarko, Kajuru, Kaura, Kauru, Kubau, kudan, Lere, Markafi, Sabon-Gari, Sanga, Soba, Zango-Kataf, Zaria | Kaduna |
+| Kano | Ajingi, Albasu, Bagwai, Bebeji, Bichi, Bunkure, Dala, Dambatta, Dawakin Kudu, Dawakin Tofa, Doguwa, Fagge, Gabasawa, Garko, Garum Mallam, Gaya, Gezawa,Gwale, Gwarzo, Kabo, Kano Municipal, Karaye, Kibiya, Kiru, kumbotso, Kunchi, Kura, Madobi, Makoda, Minjibir, Nasarawa, Rano, Rimin Gado, Rogo, Shanono, Sumaila, Takai, Tarauni, Tofa, Tsanyawa, Tudun Wada, Ungogo, Warawa, Wudil. | Kano |
+| Katsina | Bakori, Batagarawa, Batsari, Baure, Bindawa, Charanchi, Dandume, Danja, Dan Musa, Daura, Dutsi, Dutsin-Ma, Faskari, Funtua, Ingawa, Jibia, Kafur, Kaita, Kankara, Kankia, Katsina, Kurfi, Kusada, Mai’Adua, Malumfashi, Mani, Mashi, Matazu, Musawa, Rimi, Sabuwa, Safana, Sandamu, Zango. | Katsina |
 | Kebbi | Aleiro, Arewa-Dandi, Argungu, Augie, Bagudo, Birnin Kebbi, Bunza, Dandi, Fakai, Gwandu, Jega, Kalgo, Koko/Besse, Maiyama, Ngaski, Sakaba, Shanga, Suru, Wasagu/Danko, Yauri, Zuru. | Birnin Kebbi |
-| Kogi | Adavi, Ajaokuta, Ankpa, Bassa, Dekina, Ibaji, Idah, Igalamela-Odolu, Ijumu, Kabba/Bunu, Kogi, Lokoja, Mopa-Muro, Ofu, Ogori/Mangongo, Okehi, Okene, Olamabolo, Omala, Yagba East, Yagba West. | Lokoja |
-| Kwara | Asa, Baruten, Edu, Ekiti, Ifelodun, Ilorin East, Ilorin West, Irepodun, Isin, Kaiama, Moro, Offa, Oke-Ero, Oyun, Pategi. | Ilorin |
+| Kogi | Adavi, Ajaokuta, Ankpa, Bassa, Dekina, Ibaji, Idah, Igalamela-Odolu, Ijumu, Kabba/Bunu, Kogi, Lokoja, Mopa-Muro, Ofu, Ogori/Magongo, Okehi, Okene, Olamabolo, Omala, Yagba East, Yagba West. | Lokoja |
+| Kwara | Asa, Baruten, Edu, Ekiti, Ifelodun, Ilorin East, Ilorin South, Ilorin West, Irepodun, Isin, Kaiama, Moro, Offa, Oke-Ero, Oyun, Pategi. | Ilorin |
 | Lagos | Agege, Ajeromi-Ifelodun, Alimosho, Amuwo-Odofin, Apapa, Badagry, Epe, Eti-Osa, Ibeju/Lekki, Ifako-Ijaye, Ikeja, Ikorodu, Kosofe, Lagos Island, Lagos Mainland, Mushin, Ojo, Oshodi-Isolo, Shomolu, Surulere. | Ikeja |
 | Nasarawa | Akwanga, Awe, Doma, Karu, Keana, Keffi, Kokona, Lafia, Nasarawa, Nasarawa-Eggon, Obi, Toto, Wamba. | Lafia |
-| Niger | Agaie, Agwara, Bida, Borgu, Bosso, Chanchaga, Edati, Gbako, Gurara, Katcha, Kontagora, Lapai, Lavun, Magama, Mariga, Mashegu, Mokwa, Muya, Pailoro, Rafi, Rijau, Shiroro, Suleja, Tafa, Wushishi. | Minna |
+| Niger | Agaie, Agwara, Bida, Borgu, Bosso, Chanchaga, Edati, Gbako, Gurara, Katcha, Kontagora, Lapai, Lavun, Magama, Mariga, Mashegu, Mokwa, Muya, Paikoro, Rafi, Rijau, Shiroro, Suleja, Tafa, Wushishi. | Minna |
 | Ogun | Abeokuta North, Abeokuta South, Ado-Odo/Ota, Egbado North, Egbado South, Ewekoro, Ifo, Ijebu East, Ijebu North, Ijebu North East, Ijebu Ode, Ikenne, Imeko-Afon, Ipokia, Obafemi-Owode, Ogun Waterside, Odeda, Odogbolu, Remo North, Shagamu. | Abeokuta |
-| Ondo | Akoko North East, Akoko North West,. Akoko South Akure East, Akoko South West, Akure North, Akure South, Ese-Odo, Idanre, Ifedore, Ilaje, Ile-Oluji-Okeigbo, Irele, Odigbo, Okitipupa, Ondo East, Ondo West, Ose, Owo. | Akure |
+| Ondo | Akoko North East, Akoko North West, Akoko South East, Akoko South West, Akure North, Akure South, Ese-Odo, Idanre, Ifedore, Ilaje, Ile-Oluji-Okeigbo, Irele, Odigbo, Okitipupa, Ondo East, Ondo West, Ose, Owo. | Akure |
 | Osun | Aiyedade, Aiyedire, Atakumosa East, Atakumosa West, Boluwaduro, Boripe, Ede North, Ede South, Egbedore, Ejigbo, Ife Central, Ife East, Ife North, Ife South, Ifedayo, Ifelodun, Ila, Ilesha East, Ilesha West, Irepodun, Irewole, Isokan, Iwo, Obokun, Odo-Otin, Ola-Oluwa, Olorunda, Oriade, Orolu, Osogbo. | Oshogbo |
 | Oyo | Afijio, Akinyele, Atiba, Atigbo, Egbeda, Ibadan Central, Ibadan North, Ibadan North West, Ibadan South East, Ibadan South West, Ibarapa Central, Ibarapa East, Ibarapa North, Ido, Irepo, Iseyin, Itesiwaju, Iwajowa, Kajola, Lagelu Ogbomosho North, Ogbmosho South, Ogo Oluwa, Olorunsogo, Oluyole, Ona-Ara, Orelope, Ori Ire, Oyo East, Oyo West, Saki East, Saki West, Surulere. | Ibadan |
 | Plateau | Barikin Ladi, Bassa, Bokkos, Jos East, Jos North, Jos South, Kanam, Kanke, Langtang North, Langtang South, Mangu, Mikang, Pankshin, Qua’an Pan, Riyom, Shendam, Wase. | Jos |
 | Rivers | Abua/Odual, Ahoada East, Ahoada West, Akuku Toru, Andoni, Asari-Toru, Bonny, Degema, Emohua, Eleme, Etche, Gokana, Ikwerre, Khana, Obia/Akpor, Ogba/Egbema/Ndoni, Ogu/Bolo, Okrika, Omumma, Opobo/Nkoro, Oyigbo, Port-Harcourt, Tai. | Port-Harcourt |
-| Sokoto | Binji, Bodinga, Dange-shnsi, Gada, Goronyo, Gudu, Gawabawa, Illela, Isa, Kware, kebbe, Rabah, Sabon birni, Shagari, Silame, Sokoto North, Sokoto South, Tambuwal, Tqngaza, Tureta, Wamako, Wurno, Yabo. | Sokoto |
-| Taraba | Ardo-kola, Bali, Donga, Gashaka, Cassol, Ibi, Jalingo, Karin-Lamido, Kurmi, Lau, Sardauna, Takum. Ussa, Wukari, Yorro, Zing. | Jalingo |
+| Sokoto | Binji, Bodinga, Dange-Shuni, Gada, Goronyo, Gudu, Gwadabawa, Illela, Isa, Kware, kebbe, Rabah, Sabon birni, Shagari, Silame, Sokoto North, Sokoto South, Tambuwal, Tangaza, Tureta, Wamakko, Wurno, Yabo. | Sokoto |
+| Taraba | Ardo-kola, Bali, Donga, Gashaka, Gassol, Ibi, Jalingo, Karim-Lamido, Kurmi, Lau, Sardauna, Takum. Ussa, Wukari, Yorro, Zing. | Jalingo |
 | Yobe | Bade, Bursari, Damaturu, Fika, Fune, Geidam, Gujba, Gulani, Jakusko, Karasuwa, Karawa, Machina, Nangere, Nguru Potiskum, Tarmua, Yunusari, Yusufari. | Damaturu |
 | Zamfara | Anka, Bakura, Birnin Magaji, Bukkuyum, Bungudu, Gummi, Gusau, Kaura, Namoda, Maradun, Maru, Shinkafi, Talata Mafara. Tsafe, Zurmi. | Gusau |
 
@@ -49,7 +49,7 @@
 
 The definition of the boundaries of the Federal Capital Territory, Abuja referred to under Chapters 1 and VIII of this Constitution is as follows:
 
-Starting from the village called Izom on `7oE Longitude` and `9o 15 Latitude`, project a straight line westward to a point just north of Lehu on the Kemi River, then project a line along `6 o 47 ½ ‘ E` southward passing close to the villages called Semasu, Zui and Bassa down to a place a little west of Abaji town; thence project a line along parallel `8o 27 ½ ‘N Latitude` to Ahinza village `7o 6"` on Kanama River); thence a straight line to Buga Village on `8o 30 ‘N Latitude` and `7" 20’E Longitude`; thence draw a line northwards joining the villages of Odu, Karshi and Karu. From Karu the line shall proceed along the boundary between the Niger and Plateau States as far as Kawu; thence the line shall proceed along the boundary between Kaduna and Niger States up to a point just north of Bwari village, hence the line goes straight to Zuba village and thence straight to Izom.
+Starting from the village called Izom on `7oE Longitude` and `9o 15 Latitude`, project a straight line westward to a point just north of Lehu on the Kemi River, then project a line along `6 o 47 ½ ‘ E` southward passing close to the villages called Semasu, Zui and Bassa down to a place a little west of Abaji town; thence project a line along parallel `8o 27 ½ ‘N Latitude` to Ahinza village `7o 6"` on Kanama River); thence a straight line to Buga Village on `8o 30 ‘N Latitude` and `7" 20’E Longitude`; thence draw a line northwards joining the villages of Odu, Karshi and Karu. From Karu the line shall proceed along the boundary between the Niger and Plateau States as far as Kawu; thence the line shall proceed along the boundary between Kaduna and Niger States up to a point just north of Bwari village, thence the line goes straight to Zuba village and thence straight to Izom.
 
 2. Federal Capital Territory, Abuja
 
@@ -162,7 +162,7 @@ Area Councils
 
 43. Patents, trade marks, trade or business names, industrial designs and merchandise marks.
 
-44. Pensions, gratuities and other-like benefit payable out of the Consolidated Revenue Fund or any other public funds of the Federation.
+44. Pensions, gratuities and other like benefits payable out of the Consolidated Revenue Fund or any other public funds of the Federation.
 
 45. Police and other government security services established by law.
 
@@ -186,7 +186,7 @@ Area Councils
 
 55. Railways
 
-56. Regulations of political parties
+56. Regulation of political parties
 
 57. Service and execution in a State of the civil and criminal processes, judgements, decrees, orders and other decisions of any court of law outside Nigeria or any court of law in Nigeria other than a court of law established by the House of Assembly of that State.
 
@@ -289,6 +289,8 @@ the National Assembly may, subject to such conditions as it may prescribe, provi
 - (c) the regulation of the right of any person or authority to dam up or otherwise interfere with the flow of water from sources in any part of the Federation;
 
 - (d) the participation of the Federation in any arrangement with another country for the generation, transmission and distribution of electricity for any area partly within and partly outside the Federation;
+
+- (e) the promotion and establishment of a national grid system; and
 
 - (f) the regulation of the right of any person or authority to use, work or operate any plant, apparatus, equipment or work designed for the supply or use of electrical energy.
 
@@ -400,7 +402,7 @@ the National Assembly may, subject to such conditions as it may prescribe, provi
 
 - (e) receive complaints about non-compliance with or breach of the provisions of the Code of Conduct or any law in relation thereto, investigate the complaint and, where appropriate, refer such matters to the Code of Conduct Tribunal;
 
-- (f) appoint, promote, dismiss and exercise disciplinary control over the staff of the Codes of Conduct Bureau in accordance with the provisions of an Act of the National Assembly enacted in that behalf; and
+- (f) appoint, promote, dismiss and exercise disciplinary control over the staff of the Code of Conduct Bureau in accordance with the provisions of an Act of the National Assembly enacted in that behalf; and
 
 - (g) carry out such other functions as may be conferred upon it by the National Assembly.
 
@@ -530,7 +532,7 @@ The terms and conditions of service of the staff of the Code of Conduct Bureau s
 
 - (a) a Chairman, who shall be the Chief Electoral Commissioner; and
 
-- (b) twelve other members to be known as National Electoral Commissioners, who shall be persons of unquestionably integrity and not less than fifty years and forty years of age, respectively.
+- (b) twelve other members to be known as National Electoral Commissioners, who shall be persons of unquestionable integrity and not less than fifty years and forty years of age, respectively.
 
 - (2) There shall be for each State of the Federation and the Federal Capital Territory, Abuja, a Resident Electoral Commissioner who shall -
 
@@ -678,7 +680,7 @@ Provided that the five members shall sit in the Council only for the purposes of
 
 - (d) the Minister of the Government of the Federation charged with the responsibility for internal affairs.
 
-- (e) the Minister of the Government of the Federation charged responsibility for defence;
+- (e) the Minister of the Government of the Federation charged with the responsibility for defence;
 
 - (f) the Minister of the Government of the Federation charged with the responsibility for foreign affairs;
 
@@ -832,7 +834,7 @@ Provided that any revenue formula which has been accepted by an Act of the Natio
 
 - (e) one person who is a legal practitioner and who has been qualified to practice as a legal practitioner in Nigeria for a period of not less than twelve years; and
 
-- (f) one other person, not being practitioner, who in the opinion of the President is of unquestionable integrity.
+- (f) one other person, not being a legal practitioner, who in the opinion of the President is of unquestionable integrity.
 
 2. The Committee shall have power -
 
@@ -902,7 +904,7 @@ Provided that any revenue formula which has been accepted by an Act of the Natio
 
 the provision and maintenance of primary, adult and vocational education;
 
-- (b) the development of agriculture and natural resources, other than the exploitation of materials
+- (b) the development of agriculture and natural resources, other than the exploitation of minerals
 
 - (c) the provision and maintenance of health services; and
 
@@ -919,6 +921,8 @@ the provision and maintenance of primary, adult and vocational education;
 2. Without prejudice to the generality of the foregoing paragraph, a public officer shall not
 
 - (a) receive or be paid the emoluments of any public office at the same time as he receives or is paid the emoluments of any other public office; or
+
+- (b) except where he is not employed on full-time basis, engage or participate in the management or running of any private business, profession or trade but nothing in this sub-paragraph shall prevent a public officer from engaging in farming.
 
 3. The President, Vice -President, Governor, Deputy Governor, Ministers of the Government of the Federation and Commissioners of the Governments of the States, members of the National Assembly and of the Houses of Assembly of the States, and such other public officers or persons as the National Assembly may by law prescribe shall not maintain or operate a bank account in any country outside Nigeria.
 
@@ -950,7 +954,7 @@ Provided that any gift or donation to a public officer on any public or ceremoni
 
 Provided that the head of a public corporation or of a university or other parastatal organisation may, subject to the rules and regulations of the body, accept a loan from such body.
 
-8. No persons shall offer a public officer any property, gift or benefit of any kind as an inducement or bribe for the granting of any favour or the discharge in his favour of the public officer’s duties.
+8. No person shall offer a public officer any property, gift or benefit of any kind as an inducement or bribe for the granting of any favour or the discharge in his favour of the public officer’s duties.
 
 9. A public officer shall not do or direct to be done, in abuse of his office, any arbitrary act prejudicial to the rights of any other person knowing that such act is unlawful or contrary to any government policy.
 
@@ -980,11 +984,11 @@ Provided that the head of a public corporation or of a university or other paras
 
 15. (1) There shall be established a tribunal to be known as Code of Conduct Tribunal which shall consist of a Chairman and two other persons.
 
-- (2) The Chairman shall be a person who has held or is qualified to hold office as a Judge of a Court of record in Nigeria and shall receive such remuneration as may be prescribed by law.
+- (2) The Chairman shall be a person who has held or is qualified to hold office as a Judge of a superior court of record in Nigeria and shall receive such remuneration as may be prescribed by law.
 
 - (3) The Chairman and members of the Code of Conduct Tribunal shall be appointed by the President in accordance with the recommendation of the National Judicial Council.
 
-- (4) The National Assembly may by law confer on the Code of Conduct Tribunal such additional powers as may appear to it to necessary to enable it more effectively to discharge the functions conferred on it in this Schedule.
+- (4) The National Assembly may by law confer on the Code of Conduct Tribunal such additional powers as may appear to it to be necessary to enable it more effectively to discharge the functions conferred on it in this Schedule.
 
 16. (1) The tenure of office of the staff of the Code of Conduct Tribunal shall, subject to the provisions of this Code, be the same as that provided for in respect of officers in the civil service of the Federation.
 
@@ -1028,15 +1032,15 @@ Provided that the head of a public corporation or of a university or other paras
 
 "emolument" means any salary, wage, over-time or leave pay, commission, fee, bonus, gratuity, benefit, advantage (whether or not that advantage is capable of being turned into money or money's worth), allowance, pension or annuity paid, given or granted in respect of any employment or office;
 
-"foreign companies" or "foreign enterprises" means companies or enterprises in which the Government, its agencies or citizens of Nigeria or whose policies are determined by persons or organisations outside Nigeria;
+"foreign companies" or "foreign enterprises" means companies or enterprises in which the controlling shares are owned by persons other than the Government, its agencies or citizens of Nigeria or whose policies are determined by persons or organisations outside Nigeria;
 
 "liabilities" includes responsibilities according to law to satisfy a debt, duty or obligation quantifiable in monetary value, instant and contingent;
 
 "misconduct" means breach of the Oath of Allegiance or oath of office of a member or breach of the provisions of this Constitution or a misconduct of such nature as amounts to bribery or corruption or false declaration of assets and liabilities;
 
-"public office" means a person holding any of the offices specified in Part II of this Schedule; and
+"public officer" means a person holding any of the offices specified in Part II of this Schedule; and
 
-"public office" shall not include the chairmanship or membership of ad hoc tribunals, commissions or committees
+"public officer" shall not include the chairmanship or membership of ad hoc tribunals, commissions or committees
 
 ## Part II - Public Officers for the purposes of the Code of conduct
 
@@ -1044,7 +1048,7 @@ Provided that the head of a public corporation or of a university or other paras
 
 2. The Vice-President of the Federation.
 
-3. The President and Deputy President of the Senate Speakers and Deputy Speaker of the House of Representatives and Speakers and Deputy Speakers of Houses of Assembly of States, and all members and staff of legislative houses.
+3. The President and Deputy President of the Senate, Speaker and Deputy Speaker of the House of Representatives and Speakers and Deputy Speakers of Houses of Assembly of States, and all members and staff of legislative houses.
 
 4. Governors and Deputy Governors of States.
 
@@ -1058,15 +1062,15 @@ Provided that the head of a public corporation or of a university or other paras
 
 9. Inspector-General of Police, Deputy Inspector-General of Police and all members of the Nigeria Police Force and other government security agencies established by law.
 
-10. Secretary to the Government of the Federation, Head of the Civil service, Permanent Secretaries, Directors-Generals and all other persons in the civil service of the Federation or of the State.
+10. Secretary to the Government of the Federation, Head of the Civil service, Permanent Secretaries, Directors-General and all other persons in the civil service of the Federation or of the State.
 
-11. Ambassadors, High Commissioners and other officers of Nigeria Missions abroad.
+11. Ambassadors, High Commissioners and other officers of Nigerian Missions abroad.
 
 12. Chairman, members and staff of the Code of Conduct Bureau and Code of Conduct Tribunal.
 
 13. Chairman, members and staff of local government councils.
 
-14. Chairman and members of the Boards or other governing bodies and staff of statutory corporations and of companies in which the Federal or State Governments or local governments councils.
+14. Chairman and members of the Boards or other governing bodies and staff of statutory corporations and of companies in which the Federal or State Governments or local government councils have controlling interest.
 
 15. All staff of universities, colleges and institutions owned and financed by the Federal or State Governments or local government councils.
 
@@ -1080,7 +1084,7 @@ Provided that the head of a public corporation or of a university or other paras
 
 - (2) The Chairman shall be a Judge of a High Court and the four other members shall be appointed from among Judges of a High Court, Kadis of a Sharia Court of Appeal, Judges of a Customary Court of Appeal or other members of the judiciary not below the rank of a Chief Magistrate.
 
-- (3) The Chairman and other members shall be appointed by the President of the Court of Appeal in consultation with the Judge of the State, the Grand Kadi of the Sharia Court of Appeal of the State or the President of the Customary Court of Appeal of the State, as the case may be.
+- (3) The Chairman and other members shall be appointed by the President of the Court of Appeal in consultation with the Chief Judge of the State, the Grand Kadi of the Sharia Court of Appeal of the State or the President of the Customary Court of Appeal of the State, as the case may be.
 
 ### B - Governorship and Legislative House Election Tribunal
 
@@ -1098,15 +1102,15 @@ Provided that the head of a public corporation or of a university or other paras
 
 ### Oath of Office of President
 
-I, .............. do solemnly swear/affirm that I will be faithful and bear true allegiance to the Federal Republic of Nigeria; that as President of the Federal Republic of Nigeria, I will discharge my duties to the best of my ability, faithfully and in accordance with the Constitution of the Federal Republic of Nigeria and the law, and always in the interest of the sovereignty, integrity, solidarity, well-being and prosperity of the Federal Republic of Nigeria; that I will strive to preserve the Fundamental Objectives and Directive Principles of State Policy contained in the Constitution of the Federal Republic of Nigeria; that I will not allow my personal interest to influence my official conduct or my official decisions; that I will to the best of my ability preserve, protect and defend the Constitution of the Federal Republic of Nigeria; that I will abide by the Code of Conduct contained in the Fifth Schedule to the Constitution of the Federal Republic of Nigeria; that in all circumstances, I will do right to all manner of people, according to law, without fear or favour, affection or ill-will; that I will not directly or indirectly communication or reveal to any person any matter which shall be brought under my consideration or shall become known to me as President of the Federal Republic of Nigeria, except as may be required for the due discharge of my duties as President; and that I will devote myself to the service and well-being of the people of Nigeria. So help me God.
+I, .............. do solemnly swear/affirm that I will be faithful and bear true allegiance to the Federal Republic of Nigeria; that as President of the Federal Republic of Nigeria, I will discharge my duties to the best of my ability, faithfully and in accordance with the Constitution of the Federal Republic of Nigeria and the law, and always in the interest of the sovereignty, integrity, solidarity, well-being and prosperity of the Federal Republic of Nigeria; that I will strive to preserve the Fundamental Objectives and Directive Principles of State Policy contained in the Constitution of the Federal Republic of Nigeria; that I will not allow my personal interest to influence my official conduct or my official decisions; that I will to the best of my ability preserve, protect and defend the Constitution of the Federal Republic of Nigeria; that I will abide by the Code of Conduct contained in the Fifth Schedule to the Constitution of the Federal Republic of Nigeria; that in all circumstances, I will do right to all manner of people, according to law, without fear or favour, affection or ill-will; that I will not directly or indirectly communicate or reveal to any person any matter which shall be brought under my consideration or shall become known to me as President of the Federal Republic of Nigeria, except as may be required for the due discharge of my duties as President; and that I will devote myself to the service and well-being of the people of Nigeria. So help me God.
 
 ### Oath of Office of Governor of a State
 
-I, ......... do solemnly swear/affirm that I will be faithful and bear true allegiance to the Federal Republic of Nigeria; that as the Governor of ......... State, I will discharge my duties to the best of my ability, faithfully and in accordance with the Constitution of the Federal Republic of Nigeria and the law, and always in the interest of the sovereignty, integrity, solidarity, well-being and prosperity of the Federal Republic of Nigeria; that I will strive to preserve the Fundamental Objectives and Directive Principles of State Policy contained in the Constitution of the Federal Republic of Nigeria; that I will exercise the authority vested in me as Governor so as not to impede or prejudice the authority lawfully vested in the President of the Federal Republic of Nigeria and so as not to endanger the continuance of Federal Government in Nigeria; that I will not allow my personal interest to influence my official conduct or my official decisions; that I will to the to the best of my ability preserve, protect and defend the Constitution of the Federal Republic of Nigeria; that I will abide by the Code of Conduct contained in the Fifty Schedule to the Constitution of the Federal Republic of Nigeria; that in all circumstances, I will do right to all manner of people, according to law, without fear or favour, affection or ill-will; that I will not directly or indirectly communicate or reveal to any person any matter which shall be brought under my consideration or shall become known to me as Governor of ......... State, except as may be required for the due discharge of my duties as Governor; and that I will devote myself to the service and well-being of the people of Nigeria. So help me God.
+I, ......... do solemnly swear/affirm that I will be faithful and bear true allegiance to the Federal Republic of Nigeria; that as the Governor of ......... State, I will discharge my duties to the best of my ability, faithfully and in accordance with the Constitution of the Federal Republic of Nigeria and the law, and always in the interest of the sovereignty, integrity, solidarity, well-being and prosperity of the Federal Republic of Nigeria; that I will strive to preserve the Fundamental Objectives and Directive Principles of State Policy contained in the Constitution of the Federal Republic of Nigeria; that I will exercise the authority vested in me as Governor so as not to impede or prejudice the authority lawfully vested in the President of the Federal Republic of Nigeria and so as not to endanger the continuance of Federal Government in Nigeria; that I will not allow my personal interest to influence my official conduct or my official decisions; that I will to the best of my ability preserve, protect and defend the Constitution of the Federal Republic of Nigeria; that I will abide by the Code of Conduct contained in the Fifth Schedule to the Constitution of the Federal Republic of Nigeria; that in all circumstances, I will do right to all manner of people, according to law, without fear or favour, affection or ill-will; that I will not directly or indirectly communicate or reveal to any person any matter which shall be brought under my consideration or shall become known to me as Governor of ......... State, except as may be required for the due discharge of my duties as Governor; and that I will devote myself to the service and well-being of the people of Nigeria. So help me God.
 
 ### Oath of Office of Vice-President, Deputy Governor, Minister, Commissioner or Special Adviser
 
-I, .......... do solemnly swear/affirm that I will be faithful and bear true allegiance to the Federal Republic of Nigeria; that as Vice-President of the Federal Republic of Nigeria/Deputy Governor of ....... State/Minister of the Government of the Federation/Commissioner of the Government ........ State/Special Adviser to ........, I will discharge my duties to the best of my ability, faithfully and in accordance with the Constitution of the Federal Republic of Nigeria and the law, and always in the interest of the sovereignty, integrity, solidarity, well-being and prosperity of the Federal Republic of Nigeria; that I will strive to preserve the Fundamental Objectives and Directive Principles of State Policy contained in the Constitution of the Federal Republic of Nigeria; that I will not allow my personal interest to influence my official conduct or my official decisions, that I will to the best of my ability preserve, protect and defend the Constitution of the Federal Republic of Nigeria; that I will abide by the Code of Conduct contained in the Fifth Schedule to the Constitution of the Federal Republic of Nigeria; that in all circumstances, I will do right to all manner of people, according to law, without fear or favour, affection or ill-will; that I will not directly or indirectly communicate or reveal to any person any matter which shall be brought under my consideration or shall become known to me as Vice-President of the Federal Republic of Nigeria/Deputy Governor of ..... State/Minister of the Government of the Federation/Commissioner of ...... State/Special Adviser to ......... except as may be required for the due discharge of my duties as Vice President/Deputy Governor of ....... State/Minister/Commissioner/Special Adviser. So help me God.
+I, .......... do solemnly swear/affirm that I will be faithful and bear true allegiance to the Federal Republic of Nigeria; that as Vice-President of the Federal Republic of Nigeria/Deputy Governor of ....... State/Minister of the Government of the Federation/Commissioner of the Government of ........ State/Special Adviser to ........, I will discharge my duties to the best of my ability, faithfully and in accordance with the Constitution of the Federal Republic of Nigeria and the law, and always in the interest of the sovereignty, integrity, solidarity, well-being and prosperity of the Federal Republic of Nigeria; that I will strive to preserve the Fundamental Objectives and Directive Principles of State Policy contained in the Constitution of the Federal Republic of Nigeria; that I will not allow my personal interest to influence my official conduct or my official decisions, that I will to the best of my ability preserve, protect and defend the Constitution of the Federal Republic of Nigeria; that I will abide by the Code of Conduct contained in the Fifth Schedule to the Constitution of the Federal Republic of Nigeria; that in all circumstances, I will do right to all manner of people, according to law, without fear or favour, affection or ill-will; that I will not directly or indirectly communicate or reveal to any person any matter which shall be brought under my consideration or shall become known to me as Vice-President of the Federal Republic of Nigeria/Deputy Governor of ..... State/Minister of the Government of the Federation/Commissioner of ...... State/Special Adviser to ......... except as may be required for the due discharge of my duties as Vice President/Deputy Governor of ....... State/Minister/Commissioner/Special Adviser. So help me God.
 
 ### Oath of a Member of the National Assembly or of a House of Assembly
 
@@ -1114,4 +1118,4 @@ I, ..... do solemnly swear/affirm that I will be faithful and bear true allegian
 
 ### Judicial Oath
 
-I, ...... do solemnly swear/affirm that I will be faithful and bear true allegiance to the Federal Republic of Nigeria; that as Chief Justice of Nigeria/Justice of the Supreme Court/President/Justice of the Court of Appeal/Chief Judge/Judge of the Federal High Corut/Chief Judge/Judge of the High Court of the Federal Capital Territory, Abuja/Chief Judge of ...... State/Judge of the High Court of ...... State/Grand Kadi/Kadi of the Sharia Court of Appeal of the Federal Capital Territory, Abuja/ Grand Kadi/Kadi of the Sharia Court of Appeal of .... State/President/Judge of the Customary Court of Appeal of the Federal Capital Territory, Abuja/President/Judge of the Customary Court of Appeal of ......... State. I will discharge my duties, and perform my functions honestly, to the best of my ability and faithfully in accordance with the Constitution of the Federal Republic of Nigeria and the law, that I will abide by the Code of Conduct contained in the Fifth Schedule to the Constitution of the Federal Republic of Nigeria; that I will not allow my personal interest to influence my official conduct or my official decisions; that I will preserve, protect and defend the Constitution of the Federal Republic of Nigeria. So help me God.
+I, ...... do solemnly swear/affirm that I will be faithful and bear true allegiance to the Federal Republic of Nigeria; that as Chief Justice of Nigeria/Justice of the Supreme Court/President/Justice of the Court of Appeal/Chief Judge/Judge of the Federal High Court/Chief Judge/Judge of the High Court of the Federal Capital Territory, Abuja/Chief Judge of ...... State/Judge of the High Court of ...... State/Grand Kadi/Kadi of the Sharia Court of Appeal of the Federal Capital Territory, Abuja/ Grand Kadi/Kadi of the Sharia Court of Appeal of .... State/President/Judge of the Customary Court of Appeal of the Federal Capital Territory, Abuja/President/Judge of the Customary Court of Appeal of ......... State. I will discharge my duties, and perform my functions honestly, to the best of my ability and faithfully in accordance with the Constitution of the Federal Republic of Nigeria and the law, that I will abide by the Code of Conduct contained in the Fifth Schedule to the Constitution of the Federal Republic of Nigeria; that I will not allow my personal interest to influence my official conduct or my official decisions; that I will preserve, protect and defend the Constitution of the Federal Republic of Nigeria. So help me God.

@@ -18,13 +18,13 @@
 
 1. The appointment of a person to the office of Chief Justice of Nigeria shall be made by the President on the recommendation of the National Judicial Council subject to confirmation of such appointment by the Senate
 
-2. The appointment of a person to the office of a Justice of the Supreme Court shall be made by the President on the National Judicial Council subject to confirmation of such appointment by the senate
+2. The appointment of a person to the office of a Justice of the Supreme Court shall be made by the President on the recommendation of the National Judicial Council subject to confirmation of such appointment by the senate
 
-3. A person shall not be qualified to hold the office of Chief Justice of Nigeria or a Justice of the Supreme Court, unless he is qualified to practice as a legal practitioner in Nigeria and has been so qualified for a period of not less than fifteen years
+3. A person shall not be qualified to hold the office of Chief Justice of Nigeria or a Justice of the Supreme Court, unless he is qualified to practise as a legal practitioner in Nigeria and has been so qualified for a period of not less than fifteen years
 
-4. If the office of Chief Justice of Nigeria is vacant or if the person holding the office is for any reason unable to perform the functions of the office, then until a person has been appointed to and has assumed the functions of that office, or until the person holding has resumed those functions, the President shall appoint the most senior Justice of the Supreme Court to perform those functions
+4. If the office of Chief Justice of Nigeria is vacant or if the person holding the office is for any reason unable to perform the functions of the office, then until a person has been appointed to and has assumed the functions of that office, or until the person holding the office has resumed those functions, the President shall appoint the most senior Justice of the Supreme Court to perform those functions
 
-5. Except on the recommendation of the National Judicial Council, an appointment pursuant to the provisions of subsection (4) of this section shall cease to have effect after the expiration of three months from the date of such appointment, and the President shall not re-appointment a person whose appointment has lapsed
+5. Except on the recommendation of the National Judicial Council, an appointment pursuant to the provisions of subsection (4) of this section shall cease to have effect after the expiration of three months from the date of such appointment, and the President shall not re-appoint a person whose appointment has lapsed
 
 #### Section 232
 
@@ -38,7 +38,7 @@ Provided that no original jurisdiction shall be conferred upon the Supreme Court
 
 1. The Supreme Court shall have jurisdiction, to the exclusion of any other court of law in Nigeria, to hear and determine appeals from the Court of Appeal
 
-2. An appeal shall lie form decisions of the Court of Appeal to the Supreme Court as of right in the following cases -
+2. An appeal shall lie from the decisions of the Court of Appeal to the Supreme Court as of right in the following cases -
 
 - (a) where the ground of appeal involves questions of law alone, decisions in any civil or criminal proceedings before the Court of Appeal;
 
@@ -52,11 +52,11 @@ Provided that no original jurisdiction shall be conferred upon the Supreme Court
 
   - (i) whether any person has been validly elected to the office of President or Vice-President under this Constitution,
 
-  - (ii) whether the term of office of office of President or Vice-President has ceased,
+  - (ii) whether the term of office of President or Vice-President has ceased,
 
   - (iii) whether the office of President or Vice-President has become vacant; and
 
-- (c) such other cases as may be an Act of the National Assembly
+- (f) such other cases as may be prescribed by an Act of the National Assembly
 
 3. Subject to the provisions of subsection (2) of this section, an appeal shall lie from the decisions of the Court of Appeal to the Supreme Court with the leave of the Court of Appeal or the Supreme Court
 
@@ -68,7 +68,7 @@ Provided that no original jurisdiction shall be conferred upon the Supreme Court
 
 #### Section 234
 
-For the purpose of exercising any jurisdiction conferred upon it by this Constitution or any Law, the Supreme Court shall be duly constituted if it consists of not less than five Justices of the Supreme Court: Provided that where the Supreme Court is sitting to consider an appeal brought under [233(2)(b)](#section-233) or (c) of this Constitution, or to exercise its original jurisdiction in accordance with [section 232](#section-232) of this Constitution, the Court shall be constituted by seven Justices
+For the purpose of exercising any jurisdiction conferred upon it by this Constitution or any Law, the Supreme Court shall be duly constituted if it consists of not less than five Justices of the Supreme Court: Provided that where the Supreme Court is sitting to consider an appeal brought under section [233(2)(b)](#section-233) or (c) of this Constitution, or to exercise its original jurisdiction in accordance with [section 232](#section-232) of this Constitution, the Court shall be constituted by seven Justices
 
 #### Section 235
 
@@ -86,11 +86,11 @@ Subject to the provisions of any Act of the National Assembly, the Chief Justice
 
 - (a) a President of the Court of Appeal; and
 
-- (b) such number of Justices of the Court of Appeal, not less than forty-nine of which not less than three shall be learned I Islamic personal law, and not less than three shall be learned in Customary law, as may be prescribed by an Act of the National Assembly
+- (b) such number of Justices of the Court of Appeal, not less than forty-nine of which not less than three shall be learned in Islamic personal law, and not less than three shall be learned in Customary law, as may be prescribed by an Act of the National Assembly
 
 #### Section 238
 
-1. The appointment of a person to the office of President of the Court of appeal shall be made by the President o the recommendation of the National Judicial Council subject to confirmation of such appointment by the senate
+1. The appointment of a person to the office of President of the Court of appeal shall be made by the President on the recommendation of the National Judicial Council subject to confirmation of such appointment by the senate
 
 2. The appointment of a person to the office of a Justice of the Court of Appeal shall be made by the President on the recommendation of the National Judicial Council
 
@@ -110,11 +110,11 @@ Subject to the provisions of any Act of the National Assembly, the Chief Justice
 
 - (c) the office of President or Vice-President has become vacant
 
-2. In the hearing and determine of an election petition under paragraph (a) of subsection (1) of this section, the Court of Appeal shall be duly constituted if it consists of at least three Justices of the Court Appeal
+2. In the hearing and determination of an election petition under paragraph (a) of subsection (1) of this section, the Court of Appeal shall be duly constituted if it consists of at least three Justices of the Court Appeal
 
 #### Section 240
 
-Subject to the provisions of this Constitution, the Court of Appeal shall have jurisdiction to the exclusion of any other court of law in Nigeria, to hear and determine appeals from the Federal High Court, the High Court of the Federation Capital Territory, Abuja, High Court of a state, Sharia Court of Appeal of the Federal Capital Territory, Abuja, Sharia Court of Appeal of a state, Customary Court of Appeal of a state and from decisions of a court martial or other tribunals as may be prescribed by an Act of the National Assembly
+Subject to the provisions of this Constitution, the Court of Appeal shall have jurisdiction to the exclusion of any other court of law in Nigeria, to hear and determine appeals from the Federal High Court, the High Court of the Federal Capital Territory, Abuja, High Court of a state, Sharia Court of Appeal of the Federal Capital Territory, Abuja, Sharia Court of Appeal of a state, Customary Court of Appeal of the Federal Capital Territory, Abuja, Customary Court of Appeal of a state and from decisions of a court martial or other tribunals as may be prescribed by an Act of the National Assembly
 
 #### Section 241
 
@@ -142,17 +142,17 @@ Subject to the provisions of this Constitution, the Court of Appeal shall have j
 
   - (v) in such other cases as may be prescribed by any law in force in Nigeria
 
-2. Nothing in this section shall confer any of appeal -
+2. Nothing in this section shall confer any right of appeal -
 
 - (a) from a decision of the Federal High Court or any High Court granting unconditional leave to defend an action;
 
 - (b) from an order absolute for the dissolution or nullity of marriage in favour of any party who, having had time and opportunity to appeal from the decree nisi on which the order was founded, has not appealed from that decree nisi; and
 
-- (c) without the leave of the Federal High Court or a High Court or of Appeal, from a decision of the Federal High Court High Court made with the consent of the parties or as to costs only
+- (c) without the leave of the Federal High Court or a High Court or of the Court of Appeal, from a decision of the Federal High Court or High Court made with the consent of the parties or as to costs only
 
 #### Section 242
 
-1. Subject to the provisions of [section 241](#section-241) of this Constitution, an appeal shall lie from decisions of the Federal High Court or a High Court to the Court of Appeal with the leave of the Federal High Court or that High Court or the Court Appeal
+1. Subject to the provisions of [section 241](#section-241) of this Constitution, an appeal shall lie from decisions of the Federal High Court or a High Court to the Court of Appeal with the leave of the Federal High Court or that High Court or the Court of Appeal
 
 2. The Court of Appeal may dispose of any application for leave to appeal from any decision of the Federal High Court or a High Court in respect of any civil or criminal proceedings in which an appeal has been brought to the Federal High Court or a High Court from any other court after consideration of the record of the proceedings, if the Court of Appeal is of the opinion that the interests of justice do not require an oral hearing of the application
 
@@ -222,7 +222,7 @@ Subject to the provisions of any Act of the National Assembly, the president of 
 
 - (a) a Chief Judge of the Federal High Court; and
 
-- (b) such number of Judges of the Federal High Court as may be prescribed by the an Act of the National Assembly
+- (b) such number of Judges of the Federal High Court as may be prescribed by an Act of the National Assembly
 
 #### Section 250
 
@@ -230,15 +230,15 @@ Subject to the provisions of any Act of the National Assembly, the president of 
 
 2. The appointment of a person to the office of a Judge of the Federal High Court shall be made by the President on the recommendation of the National Judicial Council
 
-3. A person shall not be qualified to hold the office of Chief Judge of the Federal High Court unless he is qualified to practise as a legal practitioner in Nigeria and has been so qualified for a period of not less than ten years
+3. A person shall not be qualified to hold the office of Chief Judge or a Judge of the Federal High Court unless he is qualified to practise as a legal practitioner in Nigeria and has been so qualified for a period of not less than ten years
 
-4. If the office of Chief Judge of the Federal High Court is vacant or if the person holding the office is for any reason unable to perform the functions of the office, then, until a person has been appointed to and has assumed those functions of that office until the person holding the office has resumed those functions the President shall appoint the most senior Judge of the Federal High Court to perform those functions
+4. If the office of Chief Judge of the Federal High Court is vacant or if the person holding the office is for any reason unable to perform the functions of the office, then, until a person has been appointed to and has assumed those functions of that office or until the person holding the office has resumed those functions the President shall appoint the most senior Judge of the Federal High Court to perform those functions
 
 5. Except on the recommendation of the National Judicial Council, an appointment pursuant to the provisions of subsection (3) of this section shall cease to have effect after the expiration of three months from the date of such appointment and the President shall not re-appoint a person whose appointment has lapsed
 
 #### Section 251
 
-1. Notwithstanding anything to the contained in this Constitution and in addition to such other jurisdiction as may be conferred upon it by an Act of the National Assembly, the Federal High Court shall have and exercise jurisdiction to the exclusion of any other court in civil causes and matters -
+1. Notwithstanding anything to the contrary contained in this Constitution and in addition to such other jurisdiction as may be conferred upon it by an Act of the National Assembly, the Federal High Court shall have and exercise jurisdiction to the exclusion of any other court in civil causes and matters -
 
 - (a) relating to the revenue of the Government of the Federation in which the said Government or any organ thereof or a person suing or being sued on behalf of the said Government is a party;
 
@@ -270,7 +270,7 @@ Subject to the provisions of any Act of the National Assembly, the president of 
 
 - (p) the administration or the management and control of the Federal Government or any of its agencies;
 
-- (q) subject to the provisions of this Constitution, the operation and interpretation of this Constituion in so far as it affects the Federal Government or any of its agencies;
+- (q) subject to the provisions of this Constitution, the operation and interpretation of this Constitution in so far as it affects the Federal Government or any of its agencies;
 
 - (r) any action or proceeding for a declaration or injunction affecting the validity of any executive or administrative action or decision by the Federal Government or any of its agencies; and
 
@@ -310,9 +310,9 @@ Subject to the provisions of any Act of the National Assembly, the Chief Judge o
 
 2. The appointment of a person to the office of a Judge of the High Court of the Federal Capital Territory, Abuja shall be made by the president on the recommendation of the National Judicial Council
 
-3. A person shall not be qualified to hold the office of a Chief Judge or a Judge of the High Court of the Federation Capital Territory, Abuja unless he is qualified to practice as a legal practitioner in Nigeria and has been so qualified for a period of not less than ten years
+3. A person shall not be qualified to hold the office of a Chief Judge or a Judge of the High Court of the Federal Capital Territory, Abuja unless he is qualified to practice as a legal practitioner in Nigeria and has been so qualified for a period of not less than ten years
 
-4. If the office of the Chief Judge of the High Court of the Federal Capital Territory, Abuja is vacant or if the person holding the office is for any reason unable to perform the functions of the office, then until a person has been appointed to and has assumed the functions of that office until the person holding the office has resumed those functions, the President shall appoint the most senior Judge of the High Court of the Federal Capital Territory, Abuja, to perform those functions
+4. If the office of the Chief Judge of the High Court of the Federal Capital Territory, Abuja is vacant or if the person holding the office is for any reason unable to perform the functions of the office, then until a person has been appointed to and has assumed the functions of that office or until the person holding the office has resumed those functions, the President shall appoint the most senior Judge of the High Court of the Federal Capital Territory, Abuja, to perform those functions
 
 5. Except on the recommendation of the National Judicial Council, an appointment pursuant to the provisions of subsection (4) of this section shall cease to have effect after the expiration of three months from the date of such appointment and the President shall not re-appoint a person whose appointment has lapsed.
 
@@ -348,7 +348,7 @@ Subject to the provisions of any Act of the National Assembly, the Chief Judge o
 
 3. A person shall not be qualified to hold office as Grand Kadi or Kadi of the Sharia Court of Appeal of the Federal Capital Territory, Abuja unless -
 
-- (a) he is a legal practitioner in Nigeria and has so qualified for a period of not less than ten years and has obtained a recognised qualification in Islamic law from an institution acceptable to the National Judicial Council; or
+- (a) he is a legal practitioner in Nigeria and has been so qualified for a period of not less than ten years and has obtained a recognised qualification in Islamic law from an institution acceptable to the National Judicial Council; or
 
 - (b) he has attended and has obtained a recognised qualification in Islamic law from an institution approved by the National Judicial Council and has held the qualification for a period of not less than twelve years; and
 
@@ -368,7 +368,7 @@ Subject to the provisions of any Act of the National Assembly, the Chief Judge o
 
 - (a) any question of Islamic personal law regarding a marriage concluded in accordance with that law, including a question relating to the validity or dissolution of such a marriage or a question that depends on such a marriage and relating to family relationship or the guardianship of an infant;
 
-- (b) where all the parties to the proceeding are Muslims, any question of Islamic personal law regarding a marriage, including the validity or dissolution of that marriage, or regarding family relationship, a foundling or the guardianship of an infant;
+- (b) where all the parties to the proceedings are Muslims, any question of Islamic personal law regarding a marriage, including the validity or dissolution of that marriage, or regarding family relationship, a foundling or the guardianship of an infant;
 
 - (c) any question of Islamic personal law regarding a wakf, gift, will or succession where the endower, donor, testator or deceased person is a Muslim;
 
@@ -408,11 +408,11 @@ Subject to the provisions of any Act of the National Assembly, the Grand Kadi of
 
 4. If the office of the President of the Customary Court of Appeal is vacant or if the person holding the office is for any reason unable to perform the functions of the office, then, until a person has been appointed to and assumed the functions of that office, or until the person holding the office has resumed those functions, the President shall appoint the next most senior Judge of the Customary Court of Appeal to perform those functions
 
-5. Except on the recommendation of the National Judicial Council, an appointment pursuant to the provisions of subsection (4) of this section shall cease to have effect after the expiration of three months from the date of such appointment and the President shall no re-appoint a person whose appointment has lapsed
+5. Except on the recommendation of the National Judicial Council, an appointment pursuant to the provisions of subsection (4) of this section shall cease to have effect after the expiration of three months from the date of such appointment and the President shall not re-appoint a person whose appointment has lapsed
 
 #### Section 267
 
-The Customary Court of Appeal of the Federal Capital Territory, Abuja shall, in addition to such other jurisdiction as may be conferred upon by an Act of The National Assembly Exercise such appellate and supervisory jurisdiction in civil proceedings involving questions of Customary law
+The Customary Court of Appeal of the Federal Capital Territory, Abuja shall, in addition to such other jurisdiction as may be conferred upon it by an Act of The National Assembly Exercise such appellate and supervisory jurisdiction in civil proceedings involving questions of Customary law
 
 #### Section 268
 
@@ -440,9 +440,9 @@ Subject to the provisions of any Act of the National Assembly, the President of 
 
 2. The appointment of a person to the office of a Judge of a High Court of a State shall be made by the Governor of the State acting on the recommendation of the National Judicial Council
 
-3. A person shall not be qualified to hold office of a Judge of a High Court of a State unless he is qualified to practice as a legal practitioner in Nigeria and has been so qualified for a period of not less than ten years
+3. A person shall not be qualified to hold office of a Judge of a High Court of a State unless he is qualified to practise as a legal practitioner in Nigeria and has been so qualified for a period of not less than ten years
 
-4. If the office of Chief Judge of a State is vacant or if the person holding the office is for any person unable to perform the functions of the office, then until a person has been appointed to and has assumed the functions of that office, or until the person holding the office has resumed those functions, the Governor of the State shall appoint the most senior Judge of the High Court to perform those functions
+4. If the office of Chief Judge of a State is vacant or if the person holding the office is for any reason unable to perform the functions of the office, then until a person has been appointed to and has assumed the functions of that office, or until the person holding the office has resumed those functions, the Governor of the State shall appoint the most senior Judge of the High Court to perform those functions
 
 5. Except on the recommendation of the National Judicial Council an appointment pursuant to subsection (4) of this section shall cease to have effect after expiration of three months from the date of such appointment and the Governor shall not re-appoint a person whose appointment has lapsed
 
@@ -468,11 +468,11 @@ Subject to the provisions of any law made by the House of Assembly of a State, t
 
 - (a) A Grandi Kadi of the Sharia Court of Appeal; and
 
-- (b) such member of Kadi of the Sharia Court of Appeal as may be prescribed by the House of Assembly of the State
+- (b) such member of Kadis of the Sharia Court of Appeal as may be prescribed by the House of Assembly of the State
 
 #### Section 276
 
-1. The appointment of a person to the office of the Grandi Kadi of the Sharia Court of Appeal of a State shall be made by the Governor of the State on the recommendation of the National Judicial Council, subject to confirmation of such appointment by the House of Assembly of the State
+1. The appointment of a person to the office of the Grand Kadi of the Sharia Court of Appeal of a State shall be made by the Governor of the State on the recommendation of the National Judicial Council, subject to confirmation of such appointment by the House of Assembly of the State
 
 2. The appointment of a person to the office of a Kadi of the Sharia Court of Appeal of a State shall be made by the Governor of the State on the recommendation of the National Judicial Council
 
@@ -486,7 +486,7 @@ Subject to the provisions of any law made by the House of Assembly of a State, t
 
   - (ii) he is a distinguished scholar of Islamic law
 
-4. If the office of the Grandi Kadi of the Sharia Court of Appeal of a State is vacant or if a person holding the office is for any reason unable to perform the function of the office, then until a person has been appointed to and has assumed the function s of that office, or until the person holding the office has resumed those functions, the Governor of the State shall appoint the most senior Kadi of the Sharia Court of Appeal of the State to perform those functions
+4. If the office of the Grand Kadi of the Sharia Court of Appeal of a State is vacant or if a person holding the office is for any reason unable to perform the functions of the office, then until a person has been appointed to and has assumed the function s of that office, or until the person holding the office has resumed those functions, the Governor of the State shall appoint the most senior Kadi of the Sharia Court of Appeal of the State to perform those functions
 
 5. Except on the recommendation of the National Judicial Council, an appointment pursuant to subsection (4) of this section shall cease to have effect after the expiration of three months from the date of such appointment, and the Governor shall not re-appoint a person whose appointment has lapsed
 
@@ -498,7 +498,7 @@ Subject to the provisions of any law made by the House of Assembly of a State, t
 
 - (a) any question of Islamic personal Law regarding a marriage concluded in accordance with that Law, including a question relating to the validity or dissolution of such a marriage or a question that depends on such a marriage and relating to family relationship or the guardianship of an infant;
 
-- (b) where all the parties to the proceedings are muslims, any question of Islamic personal Law regarding a marriage, including the validity or dissolution of that marriage, or regarding family relationship, a founding or the guarding of an infant;
+- (b) where all the parties to the proceedings are muslims, any question of Islamic personal Law regarding a marriage, including the validity or dissolution of that marriage, or regarding family relationship, a foundling or the guardianship of an infant;
 
 - (c) any question of Islamic personal Law regarding a wakf, gift, will or succession where the endower, donor, testator or deceased person is a muslim;
 
@@ -506,11 +506,11 @@ Subject to the provisions of any law made by the House of Assembly of a State, t
 
 #### Section 278
 
-For the purpose of exercising any jurisdiction conferred upon it this Constitution or any law, a sharia Court of Appeal of a State shall be duly constituted if it consists of at least three kadis of that Court
+For the purpose of exercising any jurisdiction conferred upon it by this Constitution or any law, a sharia Court of Appeal of a State shall be duly constituted if it consists of at least three kadis of that Court
 
 #### Section 279
 
-Subject to provisions of any made by the House of Assembly of the State, the Grand Kadi of the Sharia Court of Appeal of the state may make rules regulating the practice and procedure of the Sharia Court of Appeal.
+Subject to provisions of any law made by the House of Assembly of the State, the Grand Kadi of the Sharia Court of Appeal of the state may make rules regulating the practice and procedure of the Sharia Court of Appeal.
 
 #### Section 280
 
@@ -534,23 +534,23 @@ Subject to provisions of any made by the House of Assembly of the State, the Gra
 
 - (b) in the opinion of the National Judicial Council he has considerable knowledge of and experience in the practice of Customary law
 
-4. If the office of President of the Customary Court of Appeal of a State is vacant or if the person holding the office is for any reason unable to perform the functions of the office, then until a person has been appointed to and has assumed the functions of that office, or until the person holding the office has resumed the functions of that office, or until the person holding the office has resumed those functions, the Governor of the State shall appoint the most senior Judge of the Customary Court of Appeal of the State to perform those functions
+4. If the office of President of the Customary Court of Appeal of a State is vacant or if the person holding the office is for any reason unable to perform the functions of the office, then until a person has been appointed to and has assumed the functions of that office, or until the person holding the office has resumed those functions, the Governor of the State shall appoint the most senior Judge of the Customary Court of Appeal of the State to perform those functions
 
 5. Except on the recommendation of the National Judicial Council, an appointment pursuant to subsection (4) of this section shall cease to have effect after the expiration of three months from the date of such appointment, and the Governor shall not re-appoint a person whose appointment has lapsed
 
 #### Section 282
 
-1. A Customary Court of Appeal of a State shall exercise appellate and supervisory jurisdiction in civil proceedings involve questions of Customary law
+1. A Customary Court of Appeal of a State shall exercise appellate and supervisory jurisdiction in civil proceedings involving questions of Customary law
 
-2. For the purpose of this section, a Customary Court of Appeal of a State shall exercise such jurisdiction and decide such questions as may be prescribed by the House of Assembly of the State for which it is established
+2. For the purposes of this section, a Customary Court of Appeal of a State shall exercise such jurisdiction and decide such questions as may be prescribed by the House of Assembly of the State for which it is established
 
 #### Section 283
 
-For the purpose of exercising any jurisdiction conferred upon it by this Constitution or any law, a Customary Court of Appeal of the State may make rules for regulating the practice and procedure of the Customary Court of Appeal of the State
+For the purpose of exercising any jurisdiction conferred upon it by this Constitution or any law, a Customary Court of Appeal of a State shall be duly constituted if it consists of at least three Judges of that Court
 
 #### Section 284
 
-Subject to the provisions of any law by the House of Assembly of the State, the President of the Customary Court of Appeal of the State may make rules for regulating the practice and procedure of the customary Court of Appeal of the State.
+Subject to the provisions of any law made by the House of Assembly of the State, the President of the Customary Court of Appeal of the State may make rules for regulating the practice and procedure of the customary Court of Appeal of the State.
 
 ### Part III - Election Tribunals
 
@@ -566,7 +566,7 @@ Subject to the provisions of any law by the House of Assembly of the State, the 
 
 2. There shall be established in each State of the Federation one or more election tribunals to be known as the Governorship and Legislative Houses Election Tribunals which shall, to the exclusion of any court or tribunal, have original jurisdiction to hear and determine petitions as to whether any person has been validly elected to the office of Governor or Deputy Governor or as a member of any legislative house
 
-3. The composition of the National Assembly election Tribunals, Governorship and Legislative Houses Election Tribunals shall be as set out I the Sixth Schedule to this Constitution
+3. The composition of the National Assembly election Tribunals, Governorship and Legislative Houses Election Tribunals shall be as set out in the Sixth Schedule to this Constitution
 
 4. The quorum of an election tribunal established under this section shall be the Chairman and two other members.
 
@@ -575,6 +575,22 @@ Subject to the provisions of any law by the House of Assembly of the State, the 
 #### Section 286
 
 1. Subject to the provisions of this Constitution -
+
+- (a) where by the law of a State jurisdiction is conferred upon any court for the hearing and determination of civil causes and of appeals arising out of such causes, the court shall have like jurisdiction with respect to the hearing and determination of Federal causes and of appeals arising out of such causes;
+
+- (b) where by the law of a State jurisdiction is conferred upon any court for the investigation, inquiry into, or trial of persons accused of offences against the laws of the State and with respect to the hearing and determination of appeals arising out of any such trial or out of any proceedings connected therewith, the court shall have like jurisdiction with respect to the investigation, inquiry into, or trial of persons for Federal offences and the hearing and determination of appeals arising out of the trial or proceedings; and
+
+- (c) the jurisdiction conferred on a court of a State pursuant to the provisions of this section shall be exercised in conformity with the practice and procedure for the time being prescribed in relation to its jurisdiction over civil or criminal causes other than Federal causes
+
+2. Nothing in the provisions of this section shall be construed, except in so far as other provisions have been made by the operation of sections [299](./chapter-viii.md#section-299) and [301](./chapter-viii.md#section-301) of this Constitution, as conferring jurisdiction as respects Federal causes or Federal offences upon a court presided over by a person who is not or has not been qualified to practise as a legal practitioner in Nigeria
+
+3. In this section, unless the context otherwise requires -
+
+`"causes"` includes matter;
+
+`"Federal cause"` means civil or criminal cause relating to any matter with respect to which the National Assembly has power to make laws; and
+
+`"Federal offence"` means an offence contrary to the provisions of an Act of the National Assembly or any law having effect as if so enacted
 
 #### Section 287
 
@@ -596,7 +612,7 @@ Subject to the provisions of any law by the House of Assembly of the State, the 
 
 #### Section 289
 
- No legal practitioner shall be qualified for appointment as a Justice of the Supreme Court, the Court of Appeal or a Judge of a Federal High Court or a Judge of a High Court or a kadi of a Sharia Court of Appeal or a Judge of the Customary Court of Appeal whilst he is a member of the National Judicial Council or Committee of the Federal Capital Territory, Abuja or a State Judicial Service Commission, and he shall remain so disqualified until a period of three years has elapsed since he ceased to be member.
+ No legal practitioner shall be qualified for appointment as a Justice of the Supreme Court, the Court of Appeal or a Judge of a Federal High Court or a Judge of a High Court or a kadi of a Sharia Court of Appeal or a Judge of the Customary Court of Appeal whilst he is a member of the National Judicial Council or the Federal Judicial Service Commission or the Judicial Service Committee of the Federal Capital Territory, Abuja or a State Judicial Service Commission, and he shall remain so disqualified until a period of three years has elapsed since he ceased to be a member.
 
 #### Section 290
 
@@ -616,13 +632,23 @@ Subject to the provisions of any law by the House of Assembly of the State, the 
 
 - (b) for a period of less than fifteen years shall, if he retires at or after the age of sixty-five years or sixty years, as the case may be, be entitled to pension for life at a rate as in paragraph (a) of this subsection pro rata the number of years he served as a judicial officer in relation to the period of fifteen years, and all his allowances in addition to other retirement benefits to which he may be entitled under his terms and conditions of service; and
 
-- (c) in any case, shall be entitled to such pension and other retirement benefits as may be regulated by an Act o the National Assembly or by a Law of a House of Assembly of a State.
+- (c) in any case, shall be entitled to such pension and other retirement benefits as may be regulated by an Act of the National Assembly or by a Law of a House of Assembly of a State.
 
 4. Nothing in this section or elsewhere in this Constitution shall preclude the application of the provisions of any other law that provides for pensions, gratuities and other retirement benefits for persons in the public service of the Federation or a State.
 
 #### Section 292
 
 1. A judicial officer shall not be removed from his office or appointment before his age of retirement except in the following circumstances -
+
+- (a) in the case of -
+
+  - (i) Chief Justice of Nigeria, President of the Court of Appeal, Chief Judge of the Federal High Court, Chief Judge of the High Court of the Federal Capital Territory, Abuja, Grand Kadi of the Sharia Court of Appeal of the Federal Capital Territory, Abuja and President, Customary Court of Appeal of the Federal Capital Territory, Abuja, by the President acting on an address supported by two-thirds majority of the Senate,
+
+  - (ii) Chief Judge of a State, Grand Kadi of a Sharia Court of Appeal or President of a Customary Court of Appeal of a State, by the Governor acting on an address supported by two-thirds majority of the House of Assembly of the State, praying that he be so removed for his inability to discharge the functions of his office or appointment (whether arising from infirmity of mind or of body) or for misconduct or contravention of the Code of Conduct;
+
+- (b) in any case, other than those to which paragraph (a) of this subsection applies, by the President or, as the case may be, the Governor acting on the recommendation of the National Judicial Council that the judicial officer be so removed for his inability to discharge the functions of his office or appointment (whether arising from infirmity of mind or of body) or for misconduct or contravention of the Code of Conduct
+
+2. Any person who has held office as a judicial officer shall not on ceasing to be a judicial officer for any reason whatsoever thereafter appear or act as a legal practitioner before any court of law or tribunal in Nigeria
 
 #### Section 293
 
