@@ -742,6 +742,10 @@ Provided that the five members shall sit in the Council only for the purposes of
 
 - (b) the Vice-President who shall be the Deputy Chairman;
 
+- (ba) the President of the Senate;
+
+- (bb) the Speaker of the House of Representatives;
+
 - (c) the Chief of Defence Staff;
 
 - (d) the Minister of the Government of the Federation charged with the responsibility for internal affairs.
@@ -755,6 +759,8 @@ Provided that the five members shall sit in the Council only for the purposes of
 - (h) the Inspector-General of Police; and
 
 - (i) such other persons as the President may in his discretion appoint.
+
+> **Altered by:** [Fifth Alteration (No. 38), 2023](../amendments/05-fifth-alteration-2023/no-38-national-security-council.md)
 
 26. The Council shall have power to advise the President on matters relating to public security including matters relating to any organisation or agency established by law for ensuring the security of the Federation.
 

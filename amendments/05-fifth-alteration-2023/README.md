@@ -21,5 +21,6 @@ The Fifth Alteration is a set of 18 separate Acts, each with its own number. The
 | [No. 32](./no-32-federal-capital-territory-boundary.md) | 3 March 2023 | Corrects the Federal Capital Territory boundary | First Schedule |
 | [No. 34](./no-34-food-security.md) | 3 March 2023 | Food security | 16, 16A |
 | [No. 37](./no-37-judges-retirement-age.md) | 8 June 2023 (signed) | Same retirement age for all judges | 291 |
+| [No. 38](./no-38-national-security-council.md) | 12 June 2023 (signed) | Adds the heads of the National Assembly to the National Security Council | Third Schedule |
 
 President Buhari signed Nos. 1 to 34. The gazetted Acts give 3 March 2023 as both the signing date and the date they took effect. The [PLAC factsheet](https://placng.org/i/wp-content/uploads/2024/03/Outcome-of-the-Constitution-Review-Process-in-the-9th-National-Assembly-2019-2023-1.pdf) says 17 March 2023; this repository follows the Acts. President Tinubu signed Nos. 37 and 38.

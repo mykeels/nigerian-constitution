@@ -130,7 +130,7 @@ Commit format: `amend: First Alteration Act, 2010`. Commits keep their real date
 - [x] No. 32: First Schedule (FCT boundary)
 - [x] No. 34: section 16, new 16A
 - [x] No. 37: section 291
-- [ ] No. 38: Third Schedule (National Security Council membership)
+- [x] No. 38: Third Schedule (National Security Council membership)
 
 **Sixth Alteration, 2026** (tag `sixth-alteration`)
 
