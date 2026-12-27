@@ -4,7 +4,7 @@
 
 Bring the constitution text up to date with all 27 alteration Acts (2010 - 2026), and make the change history easy to follow for someone who has never seen this repository.
 
-Today the repo holds the original 1999 text, with no alterations applied.
+**Status, 27 December 2026:** all 27 Acts are applied. What is left is under [Open questions](#open-questions). Before this work, the repo held the original 1999 text with no alterations.
 
 ## How it will be organized
 
@@ -146,11 +146,10 @@ Commit format: `amend: First Alteration Act, 2010`. Commits keep their real date
 
 ## Open questions
 
-- **Act numbers:** some sources number the Fifth Alteration Acts differently. This plan uses PLAC's numbers. Check each against the Act itself.
 - **Fifth Alteration No. 38 (National Security Council):** the number is confirmed by [PLAC's October 2023 edition](https://placng.org/i/wp-content/uploads/2023/11/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Updated.pdf) (page 248). No signed copy found, so its commencement date is not confirmed. The [bill, No. 46](https://placng.org/i/wp-content/uploads/2022/03/Constitution-Alteration-Bills-(5th-Alteration)-February-2022.pdf) (PDF page 169) has the wording.
 - **Original 1999 text:** some differences between copies need checking against the 1999 gazette. They are listed in `amendments/00-original-1999.md`.
 - **Sixth Alteration:** no signed or gazetted copy has been found, and no Act number. The text is from the [bill sent to the State Houses of Assembly](https://placng.org/i/wp-content/uploads/2026/09/Transmitted-to-State-Legislatures-%E2%80%93-Constitution-Alteration-6th-Alteration-Bill-2026-to-Provide-for-the-Establishment-of-State-Police-Services.pdf). Check it against the gazette once published.
-- **Later Acts:** no others were found up to December 2026, but this should be checked again before finishing.
+- **Later Acts:** none were found when this was last checked, on 27 December 2026. Other alteration bills are still before the National Assembly.
 
 ## Sources
 

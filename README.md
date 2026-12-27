@@ -1,6 +1,6 @@
 # Nigerian Constitution
 
-**Current as of 27 December 2026.** The text includes every amendment found since 1999, up to the [Sixth Alteration](./amendments/06-sixth-alteration-2026.md), signed on 8 December 2026. The signed copy of that Act has not been published, so its text here is from the bill. See [Amendments](./amendments/README.md) for the full list and sources. You can also [read the constitution as it stood](./amendments/README.md#read-the-constitution-as-it-stood) at earlier dates, including the original 1999 text.
+**Current as of 27 December 2026.** The text includes every amendment found since 1999, up to the [Sixth Alteration](./amendments/06-sixth-alteration-2026.md), signed on 8 December 2026. No signed copy of that Act was found, so its text here is from the bill. See [Amendments](./amendments/README.md) for the full list and sources. You can also [read the constitution as it stood](./amendments/README.md#read-the-constitution-as-it-stood) at earlier dates, including the original 1999 text.
 
 Arrangement of sections
 
