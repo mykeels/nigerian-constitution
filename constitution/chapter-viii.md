@@ -218,6 +218,10 @@ Any debt of the Federation or of a State which immediately before the date when 
 
 4. The foregoing provisions of this section are without prejudice to the exercise of such powers as may be conferred by virtue of this Constitution or a law upon any authority or person to make provisions with respect to such matters as may be prescribed or authorised by this Constitution or such law, including the establishment and abolition of offices, courts of law or authorities, and with respect to the appointment of persons to hold offices or to be members of courts of law or authorities and their removal from such offices, courts of law or authorities
 
+5. Notwithstanding the provisions of this section the National Industrial Court Act 2006 and any office or authority established and charged with any function under the Act, shall be deemed to have been duly established and shall continue to be charged with such function by virtue of this Constitution or in accordance with the provision of a law made thereunder
+
+> **Altered by:** [Third Alteration, 2010](../amendments/03-third-alteration-2010.md)
+
 #### Section 317
 
 1. Without prejudice to the generality of [section 315](#section-315) of this constitution, any property, right, privilege, liability or obligation which immediately before the date when this section comes into force was vested in, exercisable or enforceable by or against-
@@ -278,7 +282,7 @@ Any debt of the Federation or of a State which immediately before the date when 
 
 `"House of Assembly"` means the House of Assembly of a state;
 
-`"Judicial office"` means the office of Chief Justice of Nigeria or a Justice of the Supreme Court, the President or Justice of the Court of Appeal, the office of the Chief Judge or a Judge of the Federal High Court, the office of the Chief Judge or Judge of the High Court of the Federal Capital Territory, Abuja, the office of the Chief Judge of a State and Judge of the High Court of a State, a Grand Kadi or Kadi of the Sharia Court of Appeal of the Federal Capital Territory, Abuja, a President or Judge of the Customary Court of Appeal; of the Federal Capital Territory, Abuja, a Grand Kadi or Kadi of the Sharia Court of Appeal of a State or President or a Judge of the Customary Court of Appeal of a State; and a reference to a `"judicial officer"` is a reference to the holder of any such office;
+`"Judicial office"` means the office of Chief Justice of Nigeria or a Justice of the Supreme Court, the President or Justice of the Court of Appeal, the office of the Chief Judge or a Judge of the Federal High Court, the office of the President or Judge of the National Industrial Court, the office of the Chief Judge or Judge of the High Court of the Federal Capital Territory, Abuja, the office of the Chief Judge of a State and Judge of the High Court of a State, a Grand Kadi or Kadi of the Sharia Court of Appeal of the Federal Capital Territory, Abuja, a President or Judge of the Customary Court of Appeal; of the Federal Capital Territory, Abuja, a Grand Kadi or Kadi of the Sharia Court of Appeal of a State or President or a Judge of the Customary Court of Appeal of a State; and a reference to a `"judicial officer"` is a reference to the holder of any such office;
 
 `"law"` means a law enacted by the House of Assembly of a State;
 
@@ -316,7 +320,7 @@ Any debt of the Federation or of a State which immediately before the date when 
 
 - (a) Clerk or other staff of the National Assembly or of each House of the National Assembly;
 
-- (b) member of staff of the Supreme Court, the Court of Appeal, the Federal High Court, the High Court of the Federal Capital Territory, Abuja, the Sharia Court of Appeal of the Federal Capital Territory, Abuja, the Customary Court of Appeal of the Federal Capital Territory, Abuja; or other courts established for the Federation by this Constitution and by an Act of the National Assembly;
+- (b) member of staff of the Supreme Court, the Court of Appeal, the Federal High Court, the National Industrial Court, the High Court of the Federal Capital Territory, Abuja, the Sharia Court of Appeal of the Federal Capital Territory, Abuja, the Customary Court of Appeal of the Federal Capital Territory, Abuja; or other courts established for the Federation by this Constitution and by an Act of the National Assembly;
 
 - (c) member or staff of any commission or authority established for the Federation by this Constitution or by an Act of the National Assembly;
 
@@ -377,6 +381,8 @@ Any debt of the Federation or of a State which immediately before the date when 
 3. In this Constitution, references to a person holding an office shall include references to a person acting in such office.
 
 4. The Interpretation Act shall apply for the purpose of interpreting the provisions of this Constitution.
+
+> **Altered by:** [Third Alteration, 2010](../amendments/03-third-alteration-2010.md)
 
 #### Section 319
 

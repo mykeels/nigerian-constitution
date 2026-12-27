@@ -13,6 +13,7 @@ To see the exact wording that changed, open the commit for that Act.
 | Original, 1999 | [1999-original](https://github.com/mykeels/nigerian-constitution/tree/1999-original/constitution) | |
 | After the First Alteration, 2010 | [first-alteration](https://github.com/mykeels/nigerian-constitution/tree/first-alteration/constitution) | [Compare](https://github.com/mykeels/nigerian-constitution/compare/1999-original...first-alteration) |
 | After the Second Alteration, 2010 | [second-alteration](https://github.com/mykeels/nigerian-constitution/tree/second-alteration/constitution) | [Compare](https://github.com/mykeels/nigerian-constitution/compare/first-alteration...second-alteration) |
+| After the Third Alteration, 2010 | [third-alteration](https://github.com/mykeels/nigerian-constitution/tree/third-alteration/constitution) | [Compare](https://github.com/mykeels/nigerian-constitution/compare/second-alteration...third-alteration) |
 
 The original has copying errors corrected. See [how it was checked](./00-original-1999.md).
 
@@ -25,7 +26,7 @@ The original has copying errors corrected. See [how it was checked](./00-origina
 | Original constitution | 29 May 1999 |  |  | [00-original-1999.md](./00-original-1999.md) | Applied |
 | [First Alteration](./01-first-alteration-2010.md) | 16 July 2010 | Funding of INEC and the National Assembly, election dates, acting President and Governor, election tribunals | 66, 69, 75, 76, 81, 84, 107, 110, 116, 132, 135, 137, 145, 156, 160, 178, 180, 182, 190, 200, 228, 229, 233, 239, 246, 251, 272, 285; Second, Third, Sixth Schedules | [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/details/13808) | Applied |
 | [Second Alteration](./02-second-alteration-2010.md) | 29 November 2010 (signed 10 January 2011) | Revises election dates, appeals and tribunals | 76, 116, 132, 178, 233, 239, 246, 285; Sixth Schedule | [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/details/13814) | Applied |
-| Third Alteration | 2011 | National Industrial Court | 6, 84, 240, 243, 254A - 254F, 287, 289, 292, 294, 295, 316, 318; Third, Seventh Schedules | [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/details/13820) | Pending |
+| [Third Alteration](./03-third-alteration-2010.md) | [4 March 2011](https://www.open-access.bcu.ac.uk/14139/1/Constitutiuonal%20Jurisdiction%20of%20the%20National%20Industrial%20Court%20.pdf) | National Industrial Court | 6, 84, 240, 243, 254A - 254F, 287, 289, 292, 294, 295, 316, 318; Third, Seventh Schedules | [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/details/13820) | Applied |
 | Fourth Alteration, No. 27 | 31 May 2018 | Lower minimum ages for elected office | 65, 106, 131 | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
 | Fourth Alteration, No. 4 | 7 June 2018 | Direct funding of State Houses of Assembly | 121 | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
 | Fourth Alteration, No. 9 | 7 June 2018 | More time for run-off elections; deregistration of parties | 134, 179, 225A | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
@@ -59,12 +60,13 @@ Lists the Acts applied so far, oldest first.
 
 | Where | Altered by |
 | --- | --- |
+| [Section 6](../constitution/chapter-i.md#section-6) | [Third](./03-third-alteration-2010.md) |
 | [Section 66](../constitution/chapter-v.md#section-66) | [First](./01-first-alteration-2010.md) |
 | [Section 69](../constitution/chapter-v.md#section-69) | [First](./01-first-alteration-2010.md) |
 | [Section 75](../constitution/chapter-v.md#section-75) | [First](./01-first-alteration-2010.md) |
 | [Section 76](../constitution/chapter-v.md#section-76) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
 | [Section 81](../constitution/chapter-v.md#section-81) | [First](./01-first-alteration-2010.md) |
-| [Section 84](../constitution/chapter-v.md#section-84) | [First](./01-first-alteration-2010.md) |
+| [Section 84](../constitution/chapter-v.md#section-84) | [First](./01-first-alteration-2010.md), [Third](./03-third-alteration-2010.md) |
 | [Section 107](../constitution/chapter-v.md#section-107) | [First](./01-first-alteration-2010.md) |
 | [Section 110](../constitution/chapter-v.md#section-110) | [First](./01-first-alteration-2010.md) |
 | [Section 116](../constitution/chapter-v.md#section-116) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
@@ -83,10 +85,26 @@ Lists the Acts applied so far, oldest first.
 | [Section 229](../constitution/chapter-vi.md#section-229) | [First](./01-first-alteration-2010.md) |
 | [Section 233](../constitution/chapter-vii.md#section-233) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
 | [Section 239](../constitution/chapter-vii.md#section-239) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
+| [Section 240](../constitution/chapter-vii.md#section-240) | [Third](./03-third-alteration-2010.md) |
+| [Section 243](../constitution/chapter-vii.md#section-243) | [Third](./03-third-alteration-2010.md) |
 | [Section 246](../constitution/chapter-vii.md#section-246) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
 | [Section 251](../constitution/chapter-vii.md#section-251) | [First](./01-first-alteration-2010.md) |
+| [Section 254A](../constitution/chapter-vii.md#section-254a) | [Third](./03-third-alteration-2010.md) |
+| [Section 254B](../constitution/chapter-vii.md#section-254b) | [Third](./03-third-alteration-2010.md) |
+| [Section 254C](../constitution/chapter-vii.md#section-254c) | [Third](./03-third-alteration-2010.md) |
+| [Section 254D](../constitution/chapter-vii.md#section-254d) | [Third](./03-third-alteration-2010.md) |
+| [Section 254E](../constitution/chapter-vii.md#section-254e) | [Third](./03-third-alteration-2010.md) |
+| [Section 254F](../constitution/chapter-vii.md#section-254f) | [Third](./03-third-alteration-2010.md) |
 | [Section 272](../constitution/chapter-vii.md#section-272) | [First](./01-first-alteration-2010.md) |
 | [Section 285](../constitution/chapter-vii.md#section-285) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
+| [Section 287](../constitution/chapter-vii.md#section-287) | [Third](./03-third-alteration-2010.md) |
+| [Section 289](../constitution/chapter-vii.md#section-289) | [Third](./03-third-alteration-2010.md) |
+| [Section 292](../constitution/chapter-vii.md#section-292) | [Third](./03-third-alteration-2010.md) |
+| [Section 294](../constitution/chapter-vii.md#section-294) | [Third](./03-third-alteration-2010.md) |
+| [Section 295](../constitution/chapter-vii.md#section-295) | [Third](./03-third-alteration-2010.md) |
+| [Section 316](../constitution/chapter-viii.md#section-316) | [Third](./03-third-alteration-2010.md) |
+| [Section 318](../constitution/chapter-viii.md#section-318) | [Third](./03-third-alteration-2010.md) |
 | [Second Schedule](../constitution/schedules.md#second-schedule---legislative-powers) | [First](./01-first-alteration-2010.md) |
-| [Third Schedule](../constitution/schedules.md#third-schedule) | [First](./01-first-alteration-2010.md) |
+| [Third Schedule](../constitution/schedules.md#third-schedule) | [First](./01-first-alteration-2010.md), [Third](./03-third-alteration-2010.md) |
 | [Sixth Schedule](../constitution/schedules.md#sixth-schedule---election-tribunals) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
+| [Seventh Schedule](../constitution/schedules.md#seventh-schedule---oaths) | [Third](./03-third-alteration-2010.md) |

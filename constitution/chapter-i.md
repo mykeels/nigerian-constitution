@@ -112,6 +112,8 @@
 
 - (c) the Federal High Court;
 
+- (cc) the National Industrial Court;
+
 - (d) the High Court of the Federal Capital Territory, Abuja;
 
 - (e) a High Court of a State
@@ -137,6 +139,8 @@
 - (c) shall not except as otherwise provided by this Constitution, extend to any issue or question as to whether any act or omission by any authority or person or as to whether any law or any judicial decision is in conformity with the Fundamental Objectives and Directive Principles of State Policy set out in Chapter II of this Constitution;
 
 - (d) shall not, as from the date when this section comes into force, extend to any action or proceedings relating to any existing law made on or after 15th January, 1966 for determining any issue or question as to the competence of any authority or person to make any such law
+
+> **Altered by:** [Third Alteration, 2010](../amendments/03-third-alteration-2010.md)
 
 #### Section 7
 

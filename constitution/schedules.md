@@ -502,6 +502,8 @@ The terms and conditions of service of the staff of the Code of Conduct Bureau s
 
 - (d) the Chief Judge of the Federal High Court;
 
+- (dd) the President of the National Industrial Court;
+
 - (e) two persons, each of whom has been qualified to practice as a legal practitioner in Nigeria for a period of not less than fifteen years, from a list of not less than four persons so qualified and recommended by the Nigerian Bar Association; and
 
 - (f) two other persons, not being legal practitioners, who in the opinion of the President are of unquestionable integrity.
@@ -510,23 +512,29 @@ The terms and conditions of service of the staff of the Code of Conduct Bureau s
 
 - (a) advise the National Judicial Council in nominating persons for appointment, as respects appointments to the office of -
 
-- (i) the Chief Justice of Nigeria;
+  - (i) the Chief Justice of Nigeria;
 
-(ii) a Justice of the Supreme Court;
+  - (ii) a Justice of the Supreme Court;
 
-(iii) the President of the Court of Appeal;
+  - (iii) the President of the Court of Appeal;
 
-(iv) a Justice of the Court of Appeal;
+  - (iv) a Justice of the Court of Appeal;
 
-- (v) the Chief Judge of the Federal High Court;
+  - (v) the Chief Judge of the Federal High Court;
 
-(vi) a Judge of the Federal High Court; and
+  - (vi) a Judge of the Federal High Court;
 
-(iv) the Chairman and members of the Code of Conduct Tribunal.
+  - (via) the President of the National Industrial Court;
+
+  - (vib) a Judge of the National Industrial Court; and
+
+  - (vii) the Chairman and members of the Code of Conduct Tribunal.
 
 - (b) recommend to the National Judicial Council, the removal from office of the judicial officers specified in sub-paragraph (a) of this paragraph; and
 
-- (c) appoint, dismiss and exercise disciplinary control over the Chief Registrars and Deputy Chief Registrars of the Supreme Court, the Court of Appeal, the Federal High Court and all other members of the staff of the judicial service of the Federation not otherwise specified in this Constitution and of the Federal Judicial Service Commission.
+- (c) appoint, dismiss and exercise disciplinary control over the Chief Registrars and Deputy Chief Registrars of the Supreme Court, the Court of Appeal, the Federal High Court, the National Industrial Court and all other members of the staff of the judicial service of the Federation not otherwise specified in this Constitution and of the Federal Judicial Service Commission.
+
+> **Altered by:** [Third Alteration, 2010](../amendments/03-third-alteration-2010.md)
 
 ### F - Independent National Electoral Commission
 
@@ -622,6 +630,8 @@ The terms and conditions of service of the staff of the Code of Conduct Bureau s
 
 - (e) the Chief Judge of the Federal High Court;
 
+- (ee) the President of the National Industrial Court;
+
 - (f) five Chief Judges of States to be appointed by the Chief Justice of Nigeria from among the Chief Judges of the States and of the High Court of the Federal Capital Territory, Abuja in rotation to serve for two years;
 
 - (g) one Grand Kadi to be appointed by the Chief Justice of Nigeria from among Grand Kadis of the Sharia Courts of Appeal to serve in rotation for two years;
@@ -638,7 +648,7 @@ Provided that the five members shall sit in the Council only for the purposes of
 
 - (a) recommend to the President from among the list of persons submitted to it by
 
-  - (i) the Federal Judicial Service Commission, persons for appointment to the offices of the Chief Justice of Nigeria, the Justices of the Supreme Court, the President and Justices of the Court of Appeal, the Chief Judge and Judges of the Federal High Court, and
+  - (i) the Federal Judicial Service Commission, persons for appointment to the offices of the Chief Justice of Nigeria, the Justices of the Supreme Court, the President and Justices of the Court of Appeal, the Chief Judge and Judges of the Federal High Court, the President and Judges of the National Industrial Court, and
 
   - (ii) the Judicial Service Committee of the Federal Capital Territory, Abuja, persons for appointment to the offices of the Chief Judge and Judges of the High Court of the Federal Capital Territory, Abuja, the Grand Kadi and Kadis of the Sharia Court of Appeal of the Federal Capital Territory, Abuja and the President and Judges of the Customary Court of Appeal of the Federal Capital Territory, Abuja;
 
@@ -659,6 +669,8 @@ Provided that the five members shall sit in the Council only for the purposes of
 - (i) deal with all other matters relating to broad issues of policy and administration.
 
 22. The Secretary of the Council shall be appointed by the National Judicial Council on the recommendation of the Federal Judicial Service Commission and shall be a legal practitioner.
+
+> **Altered by:** [Third Alteration, 2010](../amendments/03-third-alteration-2010.md)
 
 ### J - National Population Commission
 
@@ -1134,4 +1146,6 @@ I, ..... do solemnly swear/affirm that I will be faithful and bear true allegian
 
 ### Judicial Oath
 
-I, ...... do solemnly swear/affirm that I will be faithful and bear true allegiance to the Federal Republic of Nigeria; that as Chief Justice of Nigeria/Justice of the Supreme Court/President/Justice of the Court of Appeal/Chief Judge/Judge of the Federal High Court/Chief Judge/Judge of the High Court of the Federal Capital Territory, Abuja/Chief Judge of ...... State/Judge of the High Court of ...... State/Grand Kadi/Kadi of the Sharia Court of Appeal of the Federal Capital Territory, Abuja/ Grand Kadi/Kadi of the Sharia Court of Appeal of .... State/President/Judge of the Customary Court of Appeal of the Federal Capital Territory, Abuja/President/Judge of the Customary Court of Appeal of ......... State. I will discharge my duties, and perform my functions honestly, to the best of my ability and faithfully in accordance with the Constitution of the Federal Republic of Nigeria and the law, that I will abide by the Code of Conduct contained in the Fifth Schedule to the Constitution of the Federal Republic of Nigeria; that I will not allow my personal interest to influence my official conduct or my official decisions; that I will preserve, protect and defend the Constitution of the Federal Republic of Nigeria. So help me God.
+I, ...... do solemnly swear/affirm that I will be faithful and bear true allegiance to the Federal Republic of Nigeria; that as Chief Justice of Nigeria/Justice of the Supreme Court/President/Justice of the Court of Appeal/Chief Judge/Judge of the Federal High Court/President/Judge of the National Industrial Court/Chief Judge/Judge of the High Court of the Federal Capital Territory, Abuja/Chief Judge of ...... State/Judge of the High Court of ...... State/Grand Kadi/Kadi of the Sharia Court of Appeal of the Federal Capital Territory, Abuja/ Grand Kadi/Kadi of the Sharia Court of Appeal of .... State/President/Judge of the Customary Court of Appeal of the Federal Capital Territory, Abuja/President/Judge of the Customary Court of Appeal of ......... State. I will discharge my duties, and perform my functions honestly, to the best of my ability and faithfully in accordance with the Constitution of the Federal Republic of Nigeria and the law, that I will abide by the Code of Conduct contained in the Fifth Schedule to the Constitution of the Federal Republic of Nigeria; that I will not allow my personal interest to influence my official conduct or my official decisions; that I will preserve, protect and defend the Constitution of the Federal Republic of Nigeria. So help me God.
+
+> **Altered by:** [Third Alteration, 2010](../amendments/03-third-alteration-2010.md)

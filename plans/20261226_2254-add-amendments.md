@@ -105,7 +105,7 @@ Commit format: `amend: First Alteration Act, 2010`. Commits keep their real date
 
 **Third Alteration, 2010** (tag `third-alteration`)
 
-- [ ] Sections 6, 84, 240, 243, new 254A - 254F, 287, 289, 292, 294, 295, 316, 318; Third and Seventh Schedules
+- [x] Sections 6, 84, 240, 243, new 254A - 254F, 287, 289, 292, 294, 295, 316, 318; Third and Seventh Schedules
 
 **Fourth Alteration, 2017** (tag `fourth-alteration`)
 

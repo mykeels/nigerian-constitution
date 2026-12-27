@@ -578,7 +578,7 @@ The Judicature
 
 242. [Appeals with leave](./constitution/chapter-vii.md#section-242)
 
-243. [Exercise of the rights of appeal from the Federal High Court of a High Court in civil and criminal matters](./constitution/chapter-vii.md#section-243)
+243. [Exercise of the rights of appeal from the Federal High Court, National Industrial Court or a High Court in civil and criminal matters](./constitution/chapter-vii.md#section-243)
 
 244. [Appeals from Sharia court of Appeal](./constitution/chapter-vii.md#section-244)
 
@@ -603,6 +603,20 @@ The Judicature
 253. [Constitution](./constitution/chapter-vii.md#section-253)
 
 254. [Practice and procedure](./constitution/chapter-vii.md#section-254)
+
+#### CC - The National Industrial Court of Nigeria
+
+254A. [Establishment and composition of the National Industrial Court](./constitution/chapter-vii.md#section-254a)
+
+254B. [Appointment of President and Judges of the National Industrial Court](./constitution/chapter-vii.md#section-254b)
+
+254C. [Jurisdiction](./constitution/chapter-vii.md#section-254c)
+
+254D. [Powers](./constitution/chapter-vii.md#section-254d)
+
+254E. [Constitution of the Court](./constitution/chapter-vii.md#section-254e)
+
+254F. [Practice and procedure](./constitution/chapter-vii.md#section-254f)
 
 #### D - The High Court of the Federal Capital Territory, Abuja
 
