@@ -106,7 +106,7 @@ but where the only candidate fails to be elected in accordance with this section
 
 1. A person shall not be qualified for election to the office of President if -
 
-- (a) subject to the provisions of [section 28](#section-28) of this Constitution, he has voluntarily acquired the citizenship of a country other than Nigeria or, except in such cases as may be prescribed by the National Assembly, he has made a declaration of allegiance to such other country; or
+- (a) subject to the provisions of [section 28](./chapter-iii.md#section-28) of this Constitution, he has voluntarily acquired the citizenship of a country other than Nigeria or, except in such cases as may be prescribed by the National Assembly, he has made a declaration of allegiance to such other country; or
 
 - (b) he has been elected to such office at any two previous elections; or
 
@@ -434,7 +434,7 @@ In this Part of this Chapter, unless the context otherwise requires -
 
 8. The amount standing to the credit of Local Government Councils of a State shall be distributed among the Local Government Councils of that State on such terms and in such manner as may be prescribed by the House of Assembly of the State
 
-9. Any amount standing to the credit of the judiciary in the Federation Account shall be paid directly to the National Judicial Council for disbursement to the heads of courts established for the Federation and the States under [section 6](#section-6) of this Constitution
+9. Any amount standing to the credit of the judiciary in the Federation Account shall be paid directly to the National Judicial Council for disbursement to the heads of courts established for the Federation and the States under [section 6](./chapter-i.md#section-6) of this Constitution
 
 (10) For the purpose of subsection (1) of this section, "revenue" means any income or return accruing to or derived by the Government of the Federation from any source and includes -
 
@@ -640,7 +640,7 @@ A person shall be qualified for election to the office of Governor of a State if
 
 1. No person shall be qualified for election to the office of Governor of a State if -
 
-- (a) subject to the provisions of [section 28](#section-28) of this Constitution, he has voluntarily acquired the citizenship of a country other than Nigeria or, except in such cases as may be prescribed by the National Assembly, he has made a declaration of allegiance to such other country; or
+- (a) subject to the provisions of [section 28](./chapter-iii.md#section-28) of this Constitution, he has voluntarily acquired the citizenship of a country other than Nigeria or, except in such cases as may be prescribed by the National Assembly, he has made a declaration of allegiance to such other country; or
 
 - (b) he has been elected to such office at any two previous elections; or
 
@@ -834,7 +834,7 @@ A Commissioner of the Government of a State shall not enter upon the duties of h
 
 2. The composition and powers of each body established by subsection (1) of this section are as set out in Part II of the Third Schedule to this Constitution
 
-3. In appointing Chairmen and members of boards and governing bodies of statutory corporations and companies in which the Government of the State has controlling shares or interests and councils of Universities, Colleges and other institutions of higher learning, the Governor shall conform with the provisions of [section 14(4)](#section-14) of this Constitution
+3. In appointing Chairmen and members of boards and governing bodies of statutory corporations and companies in which the Government of the State has controlling shares or interests and councils of Universities, Colleges and other institutions of higher learning, the Governor shall conform with the provisions of [section 14(4)](./chapter-ii.md#section-14) of this Constitution
 
 #### Section 198
 
