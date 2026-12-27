@@ -138,10 +138,11 @@ Commit format: `amend: First Alteration Act, 2010`. Commits keep their real date
 
 ### 4. Check the result
 
-- [ ] Compare the text at the end of Fifth Alteration No. 34 with PLAC's consolidated constitution, and explain or fix every difference.
-- [ ] Check Fifth Alteration No. 37, the National Security Council Act and the Sixth Alteration against the Acts themselves, since PLAC's April 2023 edition predates them.
-- [ ] Check that every internal link works and that every altered section has a note and an index entry.
-- [ ] Add "Current as of" with the date and latest Act to the main `README.md`.
+- [x] Compare the text at the end of the Fifth Alteration with PLAC's October 2023 edition, and explain or fix every difference. Points where the copies still disagree are in `amendments/00-original-1999.md` and on the Act pages. Small differences in spelling, punctuation and obvious slips in PLAC's copy were left out.
+- [x] Check Fifth Alteration No. 37 against the signed Act.
+- [ ] Check Fifth Alteration No. 38 and the Sixth Alteration against the signed Acts, once copies are published.
+- [x] Check that every internal link works and that every altered section has a note and an index entry.
+- [x] Add "Current as of" with the date and latest Act to the main `README.md`.
 
 ## Open questions
 
