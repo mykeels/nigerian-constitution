@@ -1,6 +1,6 @@
 # Nigerian Constitution
 
-The text is being updated with every amendment made since 1999. See [Amendments](./amendments/README.md) for the full list, what has been applied so far, and sources.
+The text is being updated with every amendment made since 1999. See [Amendments](./amendments/README.md) for the full list, what has been applied so far, and sources. You can also [read the constitution as it stood](./amendments/README.md#read-the-constitution-as-it-stood) at earlier dates, including the original 1999 text.
 
 Arrangement of sections
 

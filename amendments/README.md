@@ -4,7 +4,16 @@ The Constitution of the Federal Republic of Nigeria, 1999 has been changed by a 
 
 The current text is in [`constitution/`](../constitution). Each altered section has a note linking to the Act that changed it.
 
-To see the exact wording that changed, open the commit for that Act. To read the constitution as it stood at an earlier point, open the matching git tag, starting with `1999-original`.
+To see the exact wording that changed, open the commit for that Act.
+
+## Read the constitution as it stood
+
+| Version | Read it | What changed from the version before |
+| --- | --- | --- |
+| Original, 1999 | [1999-original](https://github.com/mykeels/nigerian-constitution/tree/1999-original/constitution) | |
+| After the First Alteration, 2010 | [first-alteration](https://github.com/mykeels/nigerian-constitution/tree/first-alteration/constitution) | [Compare](https://github.com/mykeels/nigerian-constitution/compare/1999-original...first-alteration) |
+
+The original has copying errors corrected. See [how it was checked](./00-original-1999.md).
 
 ## Timeline
 

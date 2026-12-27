@@ -50,4 +50,4 @@ Please follow these conventions.
 
 - Keep the numbering when something is removed, and mark it `*(deleted)*`.
 
-- Update the timeline and the index in `amendments/README.md`.
+- Update the timeline and the index in `amendments/README.md`. After each round of alterations, add a git tag and list it under "Read the constitution as it stood".
