@@ -33,7 +33,7 @@ The original has copying errors corrected. See [how it was checked](./00-origina
 | [Fourth Alteration, No. 9](./04-fourth-alteration-2017/no-09-elections-and-party-deregistration.md) | 7 June 2018 | More time for run-off elections; deregistration of parties | 134, 179, 225A | [PLAC, signed Act](https://placng.org/i/wp-content/uploads/2021/05/Political-Parties-and-Electoral-Matters-Fourth-Alteration-No.-9-Act.pdf) | Applied |
 | [Fourth Alteration, No. 16](./04-fourth-alteration-2017/no-16-completing-another-term.md) | 7 June 2018 | Term limit for a successor who completes another person's term | 137, 182 | [PLAC, signed Act](https://placng.org/i/wp-content/uploads/2021/05/Restriction-of-the-Tenure-of-the-President-and-Governor-Fourth-Alteration-Act-No-16Act.pdf) | Applied |
 | [Fourth Alteration, No. 21](./04-fourth-alteration-2017/no-21-pre-election-cases.md) | 7 June 2018 | Deadlines for pre-election cases | 285 | [PLAC, signed Act](https://placng.org/i/wp-content/uploads/2021/05/Determination-of-Pre-Election-MattersFourth-Alteration-No.-21Act.pdf) | Applied |
-| Fifth Alteration, No. 1 | 3 March 2023 | Renames Afikpo North and Afikpo South | First Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-1-act-2023/) | Pending |
+| [Fifth Alteration, No. 1](./05-fifth-alteration-2023/no-01-afikpo-and-edda.md) | 3 March 2023 | Renames Afikpo North and Afikpo South | First Schedule | [PLAC, gazetted Act](https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-1-Act-2023.pdf) | Applied |
 | Fifth Alteration, No. 2 | 3 March 2023 | Renames Kunchi | First Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-2-act-2023/) | Pending |
 | Fifth Alteration, No. 3 | 3 March 2023 | Renames Egbado North and Egbado South | First Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-3-act-2023/) | Pending |
 | Fifth Alteration, No. 4 | 3 March 2023 | Corrects the name of Atisbo | First Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-4-act-2023/) | Pending |
@@ -112,6 +112,7 @@ Lists the Acts applied so far, oldest first.
 | [Section 295](../constitution/chapter-vii.md#section-295) | [Third](./03-third-alteration-2010.md) |
 | [Section 316](../constitution/chapter-viii.md#section-316) | [Third](./03-third-alteration-2010.md) |
 | [Section 318](../constitution/chapter-viii.md#section-318) | [Third](./03-third-alteration-2010.md) |
+| [First Schedule](../constitution/schedules.md#first-schedule) | [Fifth (No. 1)](./05-fifth-alteration-2023/no-01-afikpo-and-edda.md) |
 | [Second Schedule](../constitution/schedules.md#second-schedule---legislative-powers) | [First](./01-first-alteration-2010.md) |
 | [Third Schedule](../constitution/schedules.md#third-schedule) | [First](./01-first-alteration-2010.md), [Third](./03-third-alteration-2010.md) |
 | [Sixth Schedule](../constitution/schedules.md#sixth-schedule---election-tribunals) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |

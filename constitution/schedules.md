@@ -16,7 +16,7 @@
 | Borno | Abadam, Askira/Uba, Bama, Bayo, Biu, Chibok, Damboa, Dikwa, Gubio, Guzamala, Gwoza, Hawul, Jere, Kaga, Kala/Balge, Konduga, Kukawa, Kwaya Kusar, Mafa, Magumeri, Maiduguri, Marte, Mobbar, Monguno, Ngala, Nganzai, Shani. | Maiduguri |
 | Cross River | Abi, Akamkpa, Akpabuyo, Bakassi, Bekwara, Biase, Boki, Calabar-Municipal, Calabar South, Etung, Ikom, Obanliku, Obubra, Obudu, Odukpani, Ogoja, Yakurr, Yala | Calabar |
 | Delta | Aniocha North, Aniocha South, Bomadi, Burutu, Ethiope East, Ethiope West, Ika North East, Ika South, Isoko North, Isoko South, Ndokwa East, Ndokwa West, Okpe, Oshimili North, Oshimili South, Patani, Sapele, Udu, Ughelli North, Ughelli South, Ukwuani, Uvwie, Warri North, Warri South, Warri South West. | Asaba |
-| Ebonyi | Abakaliki, Afikpo North, Afikpo South, Ebonyi, Ezza North, Ezza South, Ikwo, Ishielu, Ivo, Izzi, Ohaozara, Ohaukwu, Onicha | Abakaliki |
+| Ebonyi | Abakaliki, Afikpo, Edda, Ebonyi, Ezza North, Ezza South, Ikwo, Ishielu, Ivo, Izzi, Ohaozara, Ohaukwu, Onicha | Abakaliki |
 | Edo | Akoko-Edo, Egor, Esan Central, Esan North East, Esan South East, Esan West, Etsako Central, Etsako East, Etsako West, Igueben, Ikpoba-Okha, Oredo, Orhionmwon, Ovia North East, Ovia South West, Owan East, Owan West, Uhunmwonde. | Benin City |
 | Ekiti | Ado Ekiti, Aiyekire, Efon, Ekiti East, Ekiti South West, Ekiti West, Emure, Ido-Osi, Ijero, Ikere, Ikole, Ilejemeji, Irepodun/Ifelodun, Ise/Orun, Moba, Oye. | Ado Ekiti |
 | Enugu | Aninri, Awgu, Enugu East, Enugu North, Enugu South, Ezeagu, Igbo-Etiti, Igbo-Eze North, Igbo-Eze South, Isi-Uzo, Nkanu East, Nkanu West, Nsukka, Oji-River, Udenu, Udi, Uzo-Uwani | Enugu |
@@ -42,6 +42,8 @@
 | Taraba | Ardo-kola, Bali, Donga, Gashaka, Gassol, Ibi, Jalingo, Karim-Lamido, Kurmi, Lau, Sardauna, Takum. Ussa, Wukari, Yorro, Zing. | Jalingo |
 | Yobe | Bade, Bursari, Damaturu, Fika, Fune, Geidam, Gujba, Gulani, Jakusko, Karasuwa, Karawa, Machina, Nangere, Nguru Potiskum, Tarmua, Yunusari, Yusufari. | Damaturu |
 | Zamfara | Anka, Bakura, Birnin Magaji, Bukkuyum, Bungudu, Gummi, Gusau, Kaura, Namoda, Maradun, Maru, Shinkafi, Talata Mafara. Tsafe, Zurmi. | Gusau |
+
+> **Altered by:** [Fifth Alteration (No. 1), 2023](../amendments/05-fifth-alteration-2023/no-01-afikpo-and-edda.md)
 
 ### Part II
 
