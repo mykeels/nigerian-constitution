@@ -29,7 +29,7 @@ The original has copying errors corrected. See [how it was checked](./00-origina
 | [Third Alteration](./03-third-alteration-2010.md) | [4 March 2011](https://www.open-access.bcu.ac.uk/14139/1/Constitutiuonal%20Jurisdiction%20of%20the%20National%20Industrial%20Court%20.pdf) | National Industrial Court | 6, 84, 240, 243, 254A - 254F, 287, 289, 292, 294, 295, 316, 318; Third, Seventh Schedules | [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/details/13820) | Applied |
 | [Fourth Alteration, No. 27](./04-fourth-alteration-2017/no-27-minimum-ages.md) | 31 May 2018 | Lower minimum ages for elected office | 65, 106, 131 | [ACE Project, signed Act](https://aceproject.org/ero-en/regions/africa/NG/nigeria-amendment-of-the-constitution-of-the/view) | Applied |
 | [Fourth Alteration, No. 4](./04-fourth-alteration-2017/no-04-state-assembly-funding.md) | 7 June 2018 | Direct funding of State Houses of Assembly | 121 | [National Assembly, signed Act](https://nass.gov.ng/documents/download/10053) | Applied |
-| Fourth Alteration, No. 9 | 7 June 2018 | More time for run-off elections; deregistration of parties | 134, 179, 225A | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
+| [Fourth Alteration, No. 9](./04-fourth-alteration-2017/no-09-elections-and-party-deregistration.md) | 7 June 2018 | More time for run-off elections; deregistration of parties | 134, 179, 225A | [PLAC, bill as passed](https://placng.org/i/wp-content/uploads/2019/12/CONSTITUTION-AMENDMENT-BILLS-PASSED.pdf) | Applied |
 | Fourth Alteration, No. 16 | 7 June 2018 | Term limit for a successor who completes another person's term | 137, 182 | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
 | Fourth Alteration, No. 21 | 7 June 2018 | Deadlines for pre-election cases | 285 | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
 | Fifth Alteration, No. 1 | 17 March 2023 (signed) | Renames Afikpo North and Afikpo South | First Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-1-act-2023/) | Pending |
@@ -75,16 +75,19 @@ Lists the Acts applied so far, oldest first.
 | [Section 121](../constitution/chapter-v.md#section-121) | [Fourth (No. 4)](./04-fourth-alteration-2017/no-04-state-assembly-funding.md) |
 | [Section 131](../constitution/chapter-vi.md#section-131) | [Fourth (No. 27)](./04-fourth-alteration-2017/no-27-minimum-ages.md) |
 | [Section 132](../constitution/chapter-vi.md#section-132) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
+| [Section 134](../constitution/chapter-vi.md#section-134) | [Fourth (No. 9)](./04-fourth-alteration-2017/no-09-elections-and-party-deregistration.md) |
 | [Section 135](../constitution/chapter-vi.md#section-135) | [First](./01-first-alteration-2010.md) |
 | [Section 137](../constitution/chapter-vi.md#section-137) | [First](./01-first-alteration-2010.md) |
 | [Section 145](../constitution/chapter-vi.md#section-145) | [First](./01-first-alteration-2010.md) |
 | [Section 156](../constitution/chapter-vi.md#section-156) | [First](./01-first-alteration-2010.md) |
 | [Section 160](../constitution/chapter-vi.md#section-160) | [First](./01-first-alteration-2010.md) |
 | [Section 178](../constitution/chapter-vi.md#section-178) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
+| [Section 179](../constitution/chapter-vi.md#section-179) | [Fourth (No. 9)](./04-fourth-alteration-2017/no-09-elections-and-party-deregistration.md) |
 | [Section 180](../constitution/chapter-vi.md#section-180) | [First](./01-first-alteration-2010.md) |
 | [Section 182](../constitution/chapter-vi.md#section-182) | [First](./01-first-alteration-2010.md) |
 | [Section 190](../constitution/chapter-vi.md#section-190) | [First](./01-first-alteration-2010.md) |
 | [Section 200](../constitution/chapter-vi.md#section-200) | [First](./01-first-alteration-2010.md) |
+| [Section 225A](../constitution/chapter-vi.md#section-225a) | [Fourth (No. 9)](./04-fourth-alteration-2017/no-09-elections-and-party-deregistration.md) |
 | [Section 228](../constitution/chapter-vi.md#section-228) | [First](./01-first-alteration-2010.md) |
 | [Section 229](../constitution/chapter-vi.md#section-229) | [First](./01-first-alteration-2010.md) |
 | [Section 233](../constitution/chapter-vii.md#section-233) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |

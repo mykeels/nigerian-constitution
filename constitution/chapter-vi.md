@@ -68,13 +68,15 @@ but where the only candidate fails to be elected in accordance with this section
 
 - (b) one among the remaining candidates who has a majority of votes in the highest number of States, so however that where there are more than one candidate with majority of votes in the highest number of States, the candidate among them with the highest total of votes cast at the election shall be the second candidate for the election
 
-4. In default of a candidate duly elected under the foregoing subsections, the Independent National Electoral Commission shall within seven days of the result of the election held under the said subsections, arrange for an election between the two candidates and a candidate at such election shall be deemed to have been duly elected to the office of President if -
+4. In default of a candidate duly elected under the foregoing subsections, the Independent National Electoral Commission shall within twenty-one days of the result of the election held under the said subsections, arrange for an election between the two candidates and a candidate at such election shall be deemed to have been duly elected to the office of President if -
 
 - (a) he has a majority of votes cast at the election; and
 
 - (b) he has not less than one-quarter of the votes cast at the election in each of at least two-thirds of all the States in the Federation and the Federal Capital Territory, Abuja
 
-5. In default of a candidate duly elected under subsection (4) of this section, the Independent National Electoral Commission shall, within seven days of the result of the election held under the aforesaid subsection (4), arrange for another election between the two candidates to which the subsection relates and a candidate at such election shall be deemed to have been duly elected to the office of President, if he has a majority of the votes cast at the election
+5. In default of a candidate duly elected under subsection (4) of this section, the Independent National Electoral Commission shall, within twenty-one days of the result of the election held under the aforesaid subsection (4), arrange for another election between the two candidates to which the subsection relates and a candidate at such election shall be deemed to have been duly elected to the office of President, if he has a majority of the votes cast at the election
+
+> **Altered by:** [Fourth Alteration (No. 9), 2017](../amendments/04-fourth-alteration-2017/no-09-elections-and-party-deregistration.md)
 
 #### Section 135
 
@@ -600,13 +602,15 @@ A person shall be qualified for election to the office of Governor of a State if
 
 - (b) one among the remaining candidates who secured a majority of votes in the highest number of local government areas in the State, so however that where there are more than one candidate with a majority of votes in the highest number of local government areas, the candidate among them with the next highest total of votes cast at the election shall be the second candidate
 
-4. In default of a candidate duly elected under subsection (2) of this section, the Independent National Electoral Commission shall within seven days of the result of the election held under that subsection, arrange for an election between the two candidates and a candidate at such election shall be deemed to have been duly elected to the office of Governor of a State if -
+4. In default of a candidate duly elected under subsection (2) of this section, the Independent National Electoral Commission shall within twenty-one days of the result of the election held under that subsection, arrange for an election between the two candidates and a candidate at such election shall be deemed to have been duly elected to the office of Governor of a State if -
 
 - (a) he has a majority of the votes cast at the election; and
 
 - (b) he has not less than one-quarter of the votes cast at the election in each of at least two-thirds of all the local government areas in the State
 
-5. In default of a candidate duly elected under subsection (4) of this section, the Independent National Electoral Commission shall within seven days of the result of the election held under that subsection, arrange for another election between the two candidates to which that sub-paragraph relates and a candidate at such election shall be deemed to have been duly elected to the office of governor of a State if he has a majority of the votes cast at the election
+5. In default of a candidate duly elected under subsection (4) of this section, the Independent National Electoral Commission shall within twenty-one days of the result of the election held under that subsection, arrange for another election between the two candidates to which that sub-paragraph relates and a candidate at such election shall be deemed to have been duly elected to the office of governor of a State if he has a majority of the votes cast at the election
+
+> **Altered by:** [Fourth Alteration (No. 9), 2017](../amendments/04-fourth-alteration-2017/no-09-elections-and-party-deregistration.md)
 
 #### Section 180
 
@@ -1123,6 +1127,28 @@ The programme as well as the aims and objects of a political party shall conform
 5. The Commission shall have power to give directions to political parties regarding the books or records of financial transactions which they shall keep and, to examine all such books and records
 
 6. The powers conferred on the Commission under subsection (4) of this section may be exercised by it through any member of its staff or any person who is an auditor by profession, and who is not a member of a political party
+
+#### Section 225A
+
+The Independent National Electoral Commission shall have power to de-register a political party for -
+
+- (a) breach of any of the requirements for registration;
+
+- (b) failure to win at least twenty-five percent of votes cast in -
+
+  - (i) one State of the Federation in a Presidential election, or
+
+  - (ii) one Local Government of the State in a Governorship election;
+
+- (c) failure to win at least -
+
+  - (i) one ward in the Chairmanship election,
+
+  - (ii) one seat in the National or State House of Assembly election, or
+
+  - (iii) one seat in the Councillorship election.
+
+> **Inserted by:** [Fourth Alteration (No. 9), 2017](../amendments/04-fourth-alteration-2017/no-09-elections-and-party-deregistration.md)
 
 #### Section 226
 

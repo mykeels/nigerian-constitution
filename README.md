@@ -534,6 +534,8 @@ The Executive
 
 225. [Finances of political parties](./constitution/chapter-vi.md#section-225)
 
+225A. [De-registration of political party](./constitution/chapter-vi.md#section-225a)
+
 226. [Annual reports on finances](./constitution/chapter-vi.md#section-226)
 
 227. [Prohibition of quasi-military organisations](./constitution/chapter-vi.md#section-227)
