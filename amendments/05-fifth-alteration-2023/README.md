@@ -12,5 +12,6 @@ The Fifth Alteration is a set of 18 separate Acts, each with its own number. The
 | [No. 6](./no-06-state-legislature-and-judiciary-funds.md) | 3 March 2023 | Financial independence of State legislatures and judiciaries | 121; Third Schedule |
 | [No. 8](./no-08-first-sitting-of-legislatures.md) | 3 March 2023 | First sitting of newly elected legislatures | 54, 96, 311 |
 | [No. 9](./no-09-industrial-court-criminal-codes.md) | 3 March 2023 | Removes the reference to criminal codes for the National Industrial Court | 254F |
+| [No. 10](./no-10-election-case-time-limits.md) | 3 March 2023 | Time lost to emergencies in election cases | 285 |
 
 President Buhari signed Nos. 1 to 34. The gazetted Acts give 3 March 2023 as both the signing date and the date they took effect. The [PLAC factsheet](https://placng.org/i/wp-content/uploads/2024/03/Outcome-of-the-Constitution-Review-Process-in-the-9th-National-Assembly-2019-2023-1.pdf) says 17 March 2023; this repository follows the Acts. President Tinubu signed Nos. 37 and 38.

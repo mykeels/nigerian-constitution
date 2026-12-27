@@ -738,6 +738,8 @@ Subject to the provisions of any law made by the House of Assembly of the State,
 
 13. An election tribunal or court shall not declare any person a winner at an election in which such a person has not fully participated in all stages of the election.
 
+13A. For the purpose of this section, where there is a natural disaster, war or any State or national emergency or any other "force majeure" that prevents the filing of a pre-election matter, election petition, sitting of a court over a pre-election matter or the sitting of an election petition tribunal or appellate court, the period of the natural disaster, war, State or national emergency or any other "force majeure" shall not be reckoned with in the computation of time under subsections (5), (6), (7), (9), (10), (11) and (12) of this section.
+
 14. For the purpose of this section, "pre-election matter" means any suit by -
 
 - (a) an aspirant who complains that any of the provisions of the Electoral Act or any Act of the National Assembly regulating the conduct of primaries of political parties and the provisions of the guidelines of a political party for conduct of party primaries has not been complied with by a political party in respect of the selection or nomination of candidates for an election;
@@ -750,7 +752,7 @@ Subject to the provisions of any law made by the House of Assembly of the State,
 >
 > **Substituted by:** [Second Alteration, 2010](../amendments/02-second-alteration-2010.md)
 >
-> **Altered by:** [Fourth Alteration (No. 21), 2017](../amendments/04-fourth-alteration-2017/no-21-pre-election-cases.md)
+> **Altered by:** [Fourth Alteration (No. 21), 2017](../amendments/04-fourth-alteration-2017/no-21-pre-election-cases.md), [Fifth Alteration (No. 10), 2023](../amendments/05-fifth-alteration-2023/no-10-election-case-time-limits.md)
 
 ### Part IV - Supplemental
 
