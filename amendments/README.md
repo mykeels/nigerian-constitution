@@ -27,7 +27,7 @@ The original has copying errors corrected. See [how it was checked](./00-origina
 | [First Alteration](./01-first-alteration-2010.md) | 16 July 2010 | Funding of INEC and the National Assembly, election dates, acting President and Governor, election tribunals | 66, 69, 75, 76, 81, 84, 107, 110, 116, 132, 135, 137, 145, 156, 160, 178, 180, 182, 190, 200, 228, 229, 233, 239, 246, 251, 272, 285; Second, Third, Sixth Schedules | [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/details/13808) | Applied |
 | [Second Alteration](./02-second-alteration-2010.md) | 29 November 2010 (signed 10 January 2011) | Revises election dates, appeals and tribunals | 76, 116, 132, 178, 233, 239, 246, 285; Sixth Schedule | [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/details/13814) | Applied |
 | [Third Alteration](./03-third-alteration-2010.md) | [4 March 2011](https://www.open-access.bcu.ac.uk/14139/1/Constitutiuonal%20Jurisdiction%20of%20the%20National%20Industrial%20Court%20.pdf) | National Industrial Court | 6, 84, 240, 243, 254A - 254F, 287, 289, 292, 294, 295, 316, 318; Third, Seventh Schedules | [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/details/13820) | Applied |
-| Fourth Alteration, No. 27 | 31 May 2018 | Lower minimum ages for elected office | 65, 106, 131 | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
+| [Fourth Alteration, No. 27](./04-fourth-alteration-2017/no-27-minimum-ages.md) | 31 May 2018 | Lower minimum ages for elected office | 65, 106, 131 | [ACE Project, signed Act](https://aceproject.org/ero-en/regions/africa/NG/nigeria-amendment-of-the-constitution-of-the/view) | Applied |
 | Fourth Alteration, No. 4 | 7 June 2018 | Direct funding of State Houses of Assembly | 121 | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
 | Fourth Alteration, No. 9 | 7 June 2018 | More time for run-off elections; deregistration of parties | 134, 179, 225A | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
 | Fourth Alteration, No. 16 | 7 June 2018 | Term limit for a successor who completes another person's term | 137, 182 | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
@@ -61,15 +61,18 @@ Lists the Acts applied so far, oldest first.
 | Where | Altered by |
 | --- | --- |
 | [Section 6](../constitution/chapter-i.md#section-6) | [Third](./03-third-alteration-2010.md) |
+| [Section 65](../constitution/chapter-v.md#section-65) | [Fourth (No. 27)](./04-fourth-alteration-2017/no-27-minimum-ages.md) |
 | [Section 66](../constitution/chapter-v.md#section-66) | [First](./01-first-alteration-2010.md) |
 | [Section 69](../constitution/chapter-v.md#section-69) | [First](./01-first-alteration-2010.md) |
 | [Section 75](../constitution/chapter-v.md#section-75) | [First](./01-first-alteration-2010.md) |
 | [Section 76](../constitution/chapter-v.md#section-76) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
 | [Section 81](../constitution/chapter-v.md#section-81) | [First](./01-first-alteration-2010.md) |
 | [Section 84](../constitution/chapter-v.md#section-84) | [First](./01-first-alteration-2010.md), [Third](./03-third-alteration-2010.md) |
+| [Section 106](../constitution/chapter-v.md#section-106) | [Fourth (No. 27)](./04-fourth-alteration-2017/no-27-minimum-ages.md) |
 | [Section 107](../constitution/chapter-v.md#section-107) | [First](./01-first-alteration-2010.md) |
 | [Section 110](../constitution/chapter-v.md#section-110) | [First](./01-first-alteration-2010.md) |
 | [Section 116](../constitution/chapter-v.md#section-116) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
+| [Section 131](../constitution/chapter-vi.md#section-131) | [Fourth (No. 27)](./04-fourth-alteration-2017/no-27-minimum-ages.md) |
 | [Section 132](../constitution/chapter-vi.md#section-132) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
 | [Section 135](../constitution/chapter-vi.md#section-135) | [First](./01-first-alteration-2010.md) |
 | [Section 137](../constitution/chapter-vi.md#section-137) | [First](./01-first-alteration-2010.md) |

@@ -154,13 +154,15 @@ The Senate and the House of Representatives shall each sit for a period of not l
 
 - (a) the Senate, if he is a citizen of Nigeria and has attained the age of 35 years; and
 
-- (b) the House of Representatives, if he is a citizen of Nigeria and has attained the age of 30 years;
+- (b) the House of Representatives, if he is a citizen of Nigeria and has attained the age of twenty-five years;
 
 2. A person shall be qualified for election under subsection (1) of this section if:
 
 - (a) he has been educated up to at least School Certificate level or its equivalent; and
 
 - (b) he is a member of a political party and is sponsored by that party
+
+> **Altered by:** [Fourth Alteration (No. 27), 2017](../amendments/04-fourth-alteration-2017/no-27-minimum-ages.md)
 
 #### Section 66
 
@@ -530,7 +532,9 @@ A House of Assembly shall sit for a period of not less than one hundred and eigh
 
 #### Section 106
 
- Subject to the provisions of [section 107](#section-107) of this Constitution, a person shall be qualified for election as a member of a House of Assembly if - (a) he is a citizen of Nigeria; (b) he has attained the age of thirty years; (c) he has been educated up to at least the School Certificate level or its equivalent; and (d) he is a member of a political party and is sponsored by that party
+ Subject to the provisions of [section 107](#section-107) of this Constitution, a person shall be qualified for election as a member of a House of Assembly if - (a) he is a citizen of Nigeria; (b) he has attained the age of twenty-five years; (c) he has been educated up to at least the School Certificate level or its equivalent; and (d) he is a member of a political party and is sponsored by that party
+
+> **Altered by:** [Fourth Alteration (No. 27), 2017](../amendments/04-fourth-alteration-2017/no-27-minimum-ages.md)
 
 #### Section 107
 

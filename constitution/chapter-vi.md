@@ -16,11 +16,13 @@ A person shall be qualified for election to the office of the President if -
 
  (a) he is a citizen of Nigeria by birth;
 
- (b) he has attained the age of forty years;
+ (b) he has attained the age of thirty-five years;
 
  (c) he is a member of a political party and is sponsored by that political party; and
 
  (d) he has been educated up to at least School Certificate level or its equivalent
+
+> **Altered by:** [Fourth Alteration (No. 27), 2017](../amendments/04-fourth-alteration-2017/no-27-minimum-ages.md)
 
 #### Section 132
 
