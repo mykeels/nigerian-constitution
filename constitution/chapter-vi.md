@@ -138,7 +138,9 @@ but where the only candidate fails to be elected in accordance with this section
 
 - (d) adjudged or declared bankrupt, any appeal against the decision is pending in any court of law in accordance with any law in force in Nigeria, subsection (1) of this section shall not apply during a period beginning from the date when such appeal is lodged and ending on the date when the appeal is finally determined or, as the case may be, the appeal lapses or is abandoned, whichever is earlier
 
-> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
+3. A person who was sworn-in as President to complete the term for which another person was elected as President shall not be elected to such office for more than a single term
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md), [Fourth Alteration (No. 16), 2017](../amendments/04-fourth-alteration-2017/no-16-completing-another-term.md)
 
 #### Section 138
 
@@ -676,7 +678,9 @@ A person shall be qualified for election to the office of Governor of a State if
 
 - (d) adjudged or declared bankrupt, an appeal against the decision is pending in any court of law in accordance with any law in force in Nigeria, subsection (1) of this section shall not apply during a period beginning from the date when such appeal is lodged and ending on the date when the appeal is finally determined or, as the case may be, the appeal lapses or is abandoned, whichever is earlier
 
-> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
+3. A person who was sworn-in as Governor to complete the term for which another person was elected as Governor shall not be elected to such office for more than a single term
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md), [Fourth Alteration (No. 16), 2017](../amendments/04-fourth-alteration-2017/no-16-completing-another-term.md)
 
 #### Section 183
 
