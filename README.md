@@ -1,5 +1,7 @@
 # Nigerian Constitution
 
+The text is being updated with every amendment made since 1999. See [Amendments](./amendments/README.md) for the full list, what has been applied so far, and sources.
+
 Arrangement of sections
 
 ## [Chapter I](./constitution/chapter-i.md)

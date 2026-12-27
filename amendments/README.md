@@ -1,0 +1,48 @@
+# Amendments to the Constitution
+
+The Constitution of the Federal Republic of Nigeria, 1999 has been changed by a series of Acts called "alterations". This folder records each one: what it changed, when, and where its text comes from.
+
+The current text is in [`constitution/`](../constitution). Each altered section has a note linking to the Act that changed it.
+
+To see the exact wording that changed, open the commit for that Act. To read the constitution as it stood at an earlier point, open the matching git tag, starting with `1999-original`.
+
+## Timeline
+
+"Pending" means the Act is not yet included in the text in this repository.
+
+| Act | In force | What it changed | Sections | Source | Status |
+| --- | --- | --- | --- | --- | --- |
+| Original constitution | 29 May 1999 |  |  | [00-original-1999.md](./00-original-1999.md) | Applied |
+| First Alteration | 16 July 2010 | Funding of INEC and the National Assembly, election dates, acting President and Governor, election tribunals | 66, 69, 75, 76, 81, 84, 107, 110, 116, 132, 135, 137, 145, 156, 160, 178, 180, 182, 190, 200, 228, 229, 233, 239, 246, 251, 272, 285; Second, Third, Sixth Schedules | [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/details/13808) | Pending |
+| Second Alteration | 29 November 2010 | Revises election dates, appeals and tribunals | 76, 116, 132, 178, 233, 239, 246, 285; Sixth Schedule | [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/details/13814) | Pending |
+| Third Alteration | 2011 | National Industrial Court | 6, 84, 240, 243, 254A - 254F, 287, 289, 292, 294, 295, 316, 318; Third, Seventh Schedules | [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/details/13820) | Pending |
+| Fourth Alteration, No. 27 | 31 May 2018 | Lower minimum ages for elected office | 65, 106, 131 | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
+| Fourth Alteration, No. 4 | 7 June 2018 | Direct funding of State Houses of Assembly | 121 | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
+| Fourth Alteration, No. 9 | 7 June 2018 | More time for run-off elections; deregistration of parties | 134, 179, 225A | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
+| Fourth Alteration, No. 16 | 7 June 2018 | Term limit for a successor who completes another person's term | 137, 182 | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
+| Fourth Alteration, No. 21 | 7 June 2018 | Deadlines for pre-election cases | 285 | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
+| Fifth Alteration, No. 1 | 17 March 2023 (signed) | Renames Afikpo North and Afikpo South | First Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-1-act-2023/) | Pending |
+| Fifth Alteration, No. 2 | 17 March 2023 (signed) | Renames Kunchi | First Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-2-act-2023/) | Pending |
+| Fifth Alteration, No. 3 | 17 March 2023 (signed) | Renames Egbado North and Egbado South | First Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-3-act-2023/) | Pending |
+| Fifth Alteration, No. 4 | 17 March 2023 (signed) | Corrects the name of Atisbo | First Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-4-act-2023/) | Pending |
+| Fifth Alteration, No. 5 | 17 March 2023 (signed) | Corrects the name of Obio/Akpor | First Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-5-act-2023/) | Pending |
+| Fifth Alteration, No. 6 | 17 March 2023 (signed) | Financial independence of State legislatures and judiciaries | 121; Third Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-6-act-2023/) | Pending |
+| Fifth Alteration, No. 8 | 17 March 2023 (signed) | First sitting of newly elected legislatures | 54, 96, 311 | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-8-act-2023/) | Pending |
+| Fifth Alteration, No. 9 | 17 March 2023 (signed) | Removes the reference to criminal codes for the National Industrial Court | 254F | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-9-act-2023/) | Pending |
+| Fifth Alteration, No. 10 | 17 March 2023 (signed) | Time lost to emergencies in election cases | 285 | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-10-act-2023/) | Pending |
+| Fifth Alteration, No. 12 | 17 March 2023 (signed) | Secretary of the National Judicial Council | Third Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-12-act-2023/) | Pending |
+| Fifth Alteration, No. 15 | 17 March 2023 (signed) | Prisons become correctional services, open to States | Second Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-15-act-2023/) | Pending |
+| Fifth Alteration, No. 16 | 17 March 2023 (signed) | Railways opened to States | Second Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-16-act-2023/) | Pending |
+| Fifth Alteration, No. 17 | 17 March 2023 (signed) | Electricity in national grid areas opened to States | Second Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-17-act-2023/) | Pending |
+| Fifth Alteration, No. 23 | 17 March 2023 (signed) | 60 days to nominate ministers and commissioners | 147, 192 | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-23-act-2023/) | Pending |
+| Fifth Alteration, No. 32 | 17 March 2023 (signed) | Corrects the Federal Capital Territory boundary | First Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-32-act-2023/) | Pending |
+| Fifth Alteration, No. 34 | 17 March 2023 (signed) | Food security | 16, 16A | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-34-act-2023/) | Pending |
+| Fifth Alteration, No. 37 | 8 June 2023 (signed) | Same retirement age for all judges | 291 | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-37-act-2023/) | Pending |
+| Fifth Alteration, number to be confirmed | June 2023 (to be confirmed) | Adds the heads of the National Assembly to the National Security Council | Third Schedule | [PLAC factsheet](https://placng.org/i/wp-content/uploads/2024/03/Outcome-of-the-Constitution-Review-Process-in-the-9th-National-Assembly-2019-2023-1.pdf) | Pending |
+| Sixth Alteration | 8 December 2026 (signed) | State police | 84, 89, 121, 124, 129, 153, 157, 158, 160, 197, 201, 202, 204, 214 - 216, 317A, 318; Second, Third, Fifth Schedules | [SabiLaw](https://sabilaw.org/state-police-service-act-2026/) | Pending |
+
+Fourth Alteration dates are from [LawPavilion](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration). Fifth Alteration signing dates are from the [PLAC factsheet](https://placng.org/i/wp-content/uploads/2024/03/Outcome-of-the-Constitution-Review-Process-in-the-9th-National-Assembly-2019-2023-1.pdf).
+
+## Index by section
+
+Lists the Acts applied so far, oldest first.
