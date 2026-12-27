@@ -256,7 +256,9 @@ There shall be for the Federation a Vice-President
 
 1. There shall be such offices of Ministers of the Government of the Federation as may be established by the President
 
-2. Any appointment to the office of Minister of the Government of the Federation shall, if the nomination of any person to such office is confirmed by the Senate, be made by the President
+2. Any appointment to the office of Minister of the Government of the Federation shall, if the nomination of any person to such office is confirmed by the Senate, be made by the President:
+
+Provided that no Ministerial nominee shall be confirmed by the Senate unless evidence of declaration of assets and liabilities of the nominee as prescribed in this Constitution is presented.
 
 3. Any appointment under subsection (2) of this section by the President shall be in conformity with the provisions of [section 14(3)](./chapter-ii.md#section-14) of this Constitution:- provided that in giving effect to the provisions aforesaid the President shall appoint at least one Minister from each State, who shall be an indigene of such State
 
@@ -265,6 +267,12 @@ There shall be for the Federation a Vice-President
 5. No person shall be appointed as a Minister of the Government of the Federation unless he is qualified for election as a member of the House of Representatives
 
 6. An appointment to any of the offices aforesaid shall be deemed to have been made where no return has been received from the Senate within twenty-one working days of the receipt of nomination by the Senate
+
+7. Notwithstanding the provision of subsection (2) of this section, the nomination of any person to the office of a Minister for confirmation by the Senate shall be done within sixty days after the date the President has taken the oath of office:
+
+Provided that the President may appoint a Minister at any other time during his tenure and such appointment shall be subject to confirmation by the Senate.
+
+> **Altered by:** [Fifth Alteration (No. 23), 2023](../amendments/05-fifth-alteration-2023/no-23-ministers-and-commissioners.md)
 
 #### Section 148
 
@@ -788,13 +796,23 @@ the speaker of the House of Assembly shall, within seven days of the receipt of 
 
 #### Section 192
 
-1. There shall be such offices of Commissioners of the Government of a State as may be established by the Governor of the State (2) Any appointment to the office of Commissioner of the Government of a State shall, if the nomination of any person to such office is confirmed by the House of Assembly of the State, be made by the Governor of that State and in making any such appointment the Governor shall conform with the provisions of [section 14(4)](./chapter-ii.md#section-14) of this Constitution
+1. There shall be such offices of Commissioners of the Government of a State as may be established by the Governor of the State
+
+2. Any appointment to the office of Commissioner of the Government of a State shall, if the nomination of any person to such office is confirmed by the House of Assembly of the State, be made by the Governor of that State and in making any such appointment the Governor shall conform with the provisions of [section 14(4)](./chapter-ii.md#section-14) of this Constitution:
+
+Provided that no Commissioner nominee shall be confirmed by the House of Assembly of the State unless evidence of declaration of assets and liabilities of the nominee as prescribed in this Constitution is presented.
 
 3. Where a member of a House of Assembly or of the National Assembly is appointed as Commissioner of the Government of a State, he shall be deemed to have resigned his membership of the House of Assembly or of the National Assembly on his taking the Oath of office as Commissioner
 
 4. No person shall be appointed as a Commissioner of the Government of a State unless he is qualified for election as a member of the House of Assembly of the State
 
 5. An appointment to the office of Commissioner under this section shall be deemed to have been made where no return has been received from the House of Assembly within twenty-one working days of the receipt of nomination, by the House of Assembly
+
+6. Notwithstanding the provision of subsection (2) of this section, the nomination of any person to the office of a Commissioner for confirmation by the House of Assembly of a State shall be done within sixty days after the date the Governor has taken the oath of office:
+
+Provided that the Governor may appoint a Commissioner at any other time during his tenure and such appointment shall be subject to confirmation by the House of Assembly of a State.
+
+> **Altered by:** [Fifth Alteration (No. 23), 2023](../amendments/05-fifth-alteration-2023/no-23-ministers-and-commissioners.md)
 
 #### Section 193
 

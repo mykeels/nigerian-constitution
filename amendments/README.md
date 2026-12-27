@@ -46,7 +46,7 @@ The original has copying errors corrected. See [how it was checked](./00-origina
 | [Fifth Alteration, No. 15](./05-fifth-alteration-2023/no-15-correctional-services.md) | 3 March 2023 | Prisons become correctional services, open to States | Second Schedule | [PLAC, gazetted Act](https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-15-Act-2023.pdf) | Applied |
 | [Fifth Alteration, No. 16](./05-fifth-alteration-2023/no-16-railways.md) | 3 March 2023 | Railways opened to States | Second Schedule | [PLAC, gazetted Act](https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-16-Act-2023.pdf) | Applied |
 | [Fifth Alteration, No. 17](./05-fifth-alteration-2023/no-17-electricity.md) | 3 March 2023 | Electricity in national grid areas opened to States | Second Schedule | [PLAC, gazetted Act](https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-17-Act-2023.pdf) | Applied |
-| Fifth Alteration, No. 23 | 3 March 2023 | 60 days to nominate ministers and commissioners | 147, 192 | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-23-act-2023/) | Pending |
+| [Fifth Alteration, No. 23](./05-fifth-alteration-2023/no-23-ministers-and-commissioners.md) | 3 March 2023 | 60 days to nominate ministers and commissioners | 147, 192 | [PLAC, gazetted Act](https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-23-Act-2023.pdf) | Applied |
 | Fifth Alteration, No. 32 | 3 March 2023 | Corrects the Federal Capital Territory boundary | First Schedule | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-32-act-2023/) | Pending |
 | Fifth Alteration, No. 34 | 3 March 2023 | Food security | 16, 16A | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-34-act-2023/) | Pending |
 | Fifth Alteration, No. 37 | 8 June 2023 (signed) | Same retirement age for all judges | 291 | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-37-act-2023/) | Pending |
@@ -82,6 +82,7 @@ Lists the Acts applied so far, oldest first.
 | [Section 135](../constitution/chapter-vi.md#section-135) | [First](./01-first-alteration-2010.md) |
 | [Section 137](../constitution/chapter-vi.md#section-137) | [First](./01-first-alteration-2010.md), [Fourth (No. 16)](./04-fourth-alteration-2017/no-16-completing-another-term.md) |
 | [Section 145](../constitution/chapter-vi.md#section-145) | [First](./01-first-alteration-2010.md) |
+| [Section 147](../constitution/chapter-vi.md#section-147) | [Fifth (No. 23)](./05-fifth-alteration-2023/no-23-ministers-and-commissioners.md) |
 | [Section 156](../constitution/chapter-vi.md#section-156) | [First](./01-first-alteration-2010.md) |
 | [Section 160](../constitution/chapter-vi.md#section-160) | [First](./01-first-alteration-2010.md) |
 | [Section 178](../constitution/chapter-vi.md#section-178) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
@@ -89,6 +90,7 @@ Lists the Acts applied so far, oldest first.
 | [Section 180](../constitution/chapter-vi.md#section-180) | [First](./01-first-alteration-2010.md) |
 | [Section 182](../constitution/chapter-vi.md#section-182) | [First](./01-first-alteration-2010.md), [Fourth (No. 16)](./04-fourth-alteration-2017/no-16-completing-another-term.md) |
 | [Section 190](../constitution/chapter-vi.md#section-190) | [First](./01-first-alteration-2010.md) |
+| [Section 192](../constitution/chapter-vi.md#section-192) | [Fifth (No. 23)](./05-fifth-alteration-2023/no-23-ministers-and-commissioners.md) |
 | [Section 200](../constitution/chapter-vi.md#section-200) | [First](./01-first-alteration-2010.md) |
 | [Section 225A](../constitution/chapter-vi.md#section-225a) | [Fourth (No. 9)](./04-fourth-alteration-2017/no-09-elections-and-party-deregistration.md) |
 | [Section 228](../constitution/chapter-vi.md#section-228) | [First](./01-first-alteration-2010.md) |
