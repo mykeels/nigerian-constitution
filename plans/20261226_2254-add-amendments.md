@@ -110,7 +110,7 @@ Commit format: `amend: First Alteration Act, 2010`. Commits keep their real date
 **Fourth Alteration, 2017** (tag `fourth-alteration`)
 
 - [x] No. 27: sections 65, 106, 131 (in force 31 May 2018, before the others)
-- [ ] No. 4: section 121
+- [x] No. 4: section 121
 - [ ] No. 9: sections 134, 179, new 225A
 - [ ] No. 16: sections 137, 182
 - [ ] No. 21: section 285

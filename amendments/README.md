@@ -28,7 +28,7 @@ The original has copying errors corrected. See [how it was checked](./00-origina
 | [Second Alteration](./02-second-alteration-2010.md) | 29 November 2010 (signed 10 January 2011) | Revises election dates, appeals and tribunals | 76, 116, 132, 178, 233, 239, 246, 285; Sixth Schedule | [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/details/13814) | Applied |
 | [Third Alteration](./03-third-alteration-2010.md) | [4 March 2011](https://www.open-access.bcu.ac.uk/14139/1/Constitutiuonal%20Jurisdiction%20of%20the%20National%20Industrial%20Court%20.pdf) | National Industrial Court | 6, 84, 240, 243, 254A - 254F, 287, 289, 292, 294, 295, 316, 318; Third, Seventh Schedules | [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/details/13820) | Applied |
 | [Fourth Alteration, No. 27](./04-fourth-alteration-2017/no-27-minimum-ages.md) | 31 May 2018 | Lower minimum ages for elected office | 65, 106, 131 | [ACE Project, signed Act](https://aceproject.org/ero-en/regions/africa/NG/nigeria-amendment-of-the-constitution-of-the/view) | Applied |
-| Fourth Alteration, No. 4 | 7 June 2018 | Direct funding of State Houses of Assembly | 121 | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
+| [Fourth Alteration, No. 4](./04-fourth-alteration-2017/no-04-state-assembly-funding.md) | 7 June 2018 | Direct funding of State Houses of Assembly | 121 | [National Assembly, signed Act](https://nass.gov.ng/documents/download/10053) | Applied |
 | Fourth Alteration, No. 9 | 7 June 2018 | More time for run-off elections; deregistration of parties | 134, 179, 225A | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
 | Fourth Alteration, No. 16 | 7 June 2018 | Term limit for a successor who completes another person's term | 137, 182 | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
 | Fourth Alteration, No. 21 | 7 June 2018 | Deadlines for pre-election cases | 285 | [LawPavilion summary](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration) | Pending |
@@ -72,6 +72,7 @@ Lists the Acts applied so far, oldest first.
 | [Section 107](../constitution/chapter-v.md#section-107) | [First](./01-first-alteration-2010.md) |
 | [Section 110](../constitution/chapter-v.md#section-110) | [First](./01-first-alteration-2010.md) |
 | [Section 116](../constitution/chapter-v.md#section-116) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
+| [Section 121](../constitution/chapter-v.md#section-121) | [Fourth (No. 4)](./04-fourth-alteration-2017/no-04-state-assembly-funding.md) |
 | [Section 131](../constitution/chapter-vi.md#section-131) | [Fourth (No. 27)](./04-fourth-alteration-2017/no-27-minimum-ages.md) |
 | [Section 132](../constitution/chapter-vi.md#section-132) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
 | [Section 135](../constitution/chapter-vi.md#section-135) | [First](./01-first-alteration-2010.md) |

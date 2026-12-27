@@ -5,5 +5,6 @@ The Fourth Alteration is a set of separate Acts, each with its own number. The N
 | Act | In force | What it changed | Sections |
 | --- | --- | --- | --- |
 | [No. 27](./no-27-minimum-ages.md) | 31 May 2018 | Minimum ages for elected office | 65, 106, 131 |
+| [No. 4](./no-04-state-assembly-funding.md) | 7 June 2018 | Funding of State Houses of Assembly | 121 |
 
 They are listed in the order they were signed, then by number. The Acts carry the year 2017 but were signed in 2018. Dates are from [LawPavilion](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration); the signed copies of Nos. 4 and 27 confirm theirs.
