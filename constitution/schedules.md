@@ -886,8 +886,6 @@ Provided that any revenue formula which has been accepted by an Act of the Natio
 
   - (iii) the President of the Customary Court of Appeal of the State, if any,
 
-  - (iii) the President of the Customary Court of Appeal of the State, if any,
-
   - (iv) Judges of the High Court of the State,
 
   - (v) Kadis of the Sharia Court of Appeal of the State, if any, and

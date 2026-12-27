@@ -832,9 +832,11 @@ Part I - Federal Executive Bodies
 
 - Revenue Mobilisation Allocation and Fiscal Commission.
 
-Part II - State Executive Bodies
+Part II - State Bodies
 
 - State Civil Service Commission
+
+- State House of Assembly Service Commission
 
 - State Independent Electoral Commission
 

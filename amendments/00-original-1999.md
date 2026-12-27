@@ -20,7 +20,7 @@ PLAC's copy includes later amendments. Wording added by an alteration Act was le
 
 ## Corrections
 
-All corrections follow the PLAC copy. The two in section 16, "House of s" in section 74 and the one in section 189 were found later, so the tags up to `fourth-alteration` do not have them.
+All corrections follow the PLAC copy. The two in section 16, "House of s" in section 74, the one in section 189 and the one in the Third Schedule were found later, so the tags up to `fourth-alteration` do not have them. The one in the Third Schedule is not in `fifth-alteration` either.
 
 | Where | Before | After |
 | --- | --- | --- |
@@ -220,6 +220,7 @@ All corrections follow the PLAC copy. The two in section 16, "House of s" in sec
 | [Schedules](../constitution/schedules.md) | 56. Regulations of political parties | 56. Regulation of political parties |
 | [Second Schedule](../constitution/schedules.md) | (missing) | Part II, paragraph 13(e) restored |
 | [Fifth Schedule](../constitution/schedules.md) | (missing) | Part I, paragraph 2(b) restored |
+| [Third Schedule, Part II](../constitution/schedules.md#third-schedule), paragraph 6(a) | item (iii), President of the Customary Court of Appeal, printed twice | printed once |
 
 ## Differences not resolved
 
