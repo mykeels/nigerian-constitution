@@ -48,6 +48,8 @@ Fundamental Objectives and Directive Principles of State Policy
 
 16. [Economic objectives](./constitution/chapter-ii.md#section-16)
 
+16A. [Food security](./constitution/chapter-ii.md#section-16a)
+
 17. [Social objectives](./constitution/chapter-ii.md#section-17)
 
 18. [Educational objectives.](./constitution/chapter-ii.md#section-18)

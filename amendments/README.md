@@ -48,7 +48,7 @@ The original has copying errors corrected. See [how it was checked](./00-origina
 | [Fifth Alteration, No. 17](./05-fifth-alteration-2023/no-17-electricity.md) | 3 March 2023 | Electricity in national grid areas opened to States | Second Schedule | [PLAC, gazetted Act](https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-17-Act-2023.pdf) | Applied |
 | [Fifth Alteration, No. 23](./05-fifth-alteration-2023/no-23-ministers-and-commissioners.md) | 3 March 2023 | 60 days to nominate ministers and commissioners | 147, 192 | [PLAC, gazetted Act](https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-23-Act-2023.pdf) | Applied |
 | [Fifth Alteration, No. 32](./05-fifth-alteration-2023/no-32-federal-capital-territory-boundary.md) | 3 March 2023 | Corrects the Federal Capital Territory boundary | First Schedule | [PLAC, gazetted Act](https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-32-Act-2023.pdf) | Applied |
-| Fifth Alteration, No. 34 | 3 March 2023 | Food security | 16, 16A | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-34-act-2023/) | Pending |
+| [Fifth Alteration, No. 34](./05-fifth-alteration-2023/no-34-food-security.md) | 3 March 2023 | Food security | 16, 16A | [PLAC, gazetted Act](https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-34-Act-2023.pdf) | Applied |
 | Fifth Alteration, No. 37 | 8 June 2023 (signed) | Same retirement age for all judges | 291 | [PLAC](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-37-act-2023/) | Pending |
 | Fifth Alteration, No. 38 | 12 June 2023 (signed) | Adds the heads of the National Assembly to the National Security Council | Third Schedule | [PLAC consolidated constitution, October 2023, page 248](https://placng.org/i/wp-content/uploads/2023/11/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Updated.pdf); [PLAC factsheet](https://placng.org/i/wp-content/uploads/2024/03/Outcome-of-the-Constitution-Review-Process-in-the-9th-National-Assembly-2019-2023-1.pdf) | Pending |
 | Sixth Alteration | 8 December 2026 (signed) | State police | 84, 89, 121, 124, 129, 153, 157, 158, 160, 197, 201, 202, 204, 214 - 216, 317A, 318; Second, Third, Fifth Schedules | [SabiLaw](https://sabilaw.org/state-police-service-act-2026/) | Pending |
@@ -62,6 +62,8 @@ Lists the Acts applied so far, oldest first.
 | Where | Altered by |
 | --- | --- |
 | [Section 6](../constitution/chapter-i.md#section-6) | [Third](./03-third-alteration-2010.md) |
+| [Section 16](../constitution/chapter-ii.md#section-16) | [Fifth (No. 34)](./05-fifth-alteration-2023/no-34-food-security.md) |
+| [Section 16A](../constitution/chapter-ii.md#section-16a) | [Fifth (No. 34)](./05-fifth-alteration-2023/no-34-food-security.md) |
 | [Section 54](../constitution/chapter-v.md#section-54) | [Fifth (No. 8)](./05-fifth-alteration-2023/no-08-first-sitting-of-legislatures.md) |
 | [Section 65](../constitution/chapter-v.md#section-65) | [Fourth (No. 27)](./04-fourth-alteration-2017/no-27-minimum-ages.md) |
 | [Section 66](../constitution/chapter-v.md#section-66) | [First](./01-first-alteration-2010.md) |
