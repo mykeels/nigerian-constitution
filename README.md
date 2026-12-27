@@ -680,7 +680,7 @@ The Judicature
 
 ### Part III - Election Tribunals
 
-285. [Establishment and jurisdiction of election tribunals](./constitution/chapter-vii.md#section-285)
+285. [Establishment of election tribunals and time for determination of election petitions](./constitution/chapter-vii.md#section-285)
 
 ### Part IV - Supplemental
 
@@ -846,7 +846,9 @@ Part II - Public Officers for the Purposes of the Code of Conduct
 
 - Election Tribunals
 
-- National and State Houses of Assembly Election Tribunals
+- National and State Houses of Assembly Election Tribunal
+
+- Governorship Election Tribunal
 
 ### [Seventh Schedule](./constitution/schedules.md#seventh-schedule---oaths)
 

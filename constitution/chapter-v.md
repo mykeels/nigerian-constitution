@@ -276,9 +276,9 @@ For the purposes of [section 72](#section-72) of this Constitution, the number o
 
 1. Elections to each House of the National Assembly shall be held on a date to be appointed by the Independent National Electoral Commission in accordance with the Electoral Act
 
-2. The date mentioned in subsection (1) of this section shall not be earlier than one hundred and fifty days and not later than one hundred and twenty days before the date on which the House stands dissolved, or where the election is to fill a vacancy occurring more than ninety days before such date; not later than thirty days after the vacancy occurred
+2. The date mentioned in subsection (1) of this section shall not be earlier than one hundred and fifty days and not later than thirty days before the date on which the House stands dissolved, or where the election is to fill a vacancy occurring more than ninety days before such date; not later than thirty days after the vacancy occurred
 
-> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md), [Second Alteration, 2010](../amendments/02-second-alteration-2010.md)
 
 #### Section 77
 
@@ -636,9 +636,9 @@ Where the boundaries of any State constituency established under [section 112](#
 
 1. Elections to a House of Assembly shall be held on a date to be appointed by the Independent National Electoral Commission in accordance with the Electoral Act
 
-2. The date mentioned in subsection (1) of this section shall not be earlier than one hundred and fifty days and not later than one hundred and twenty days before the date on which the House of Assembly stands dissolved, or where the election is to fill a vacancy occurring more than ninety days before such date, not later than thirty days after the vacancy occurred
+2. The date mentioned in subsection (1) of this section shall not be earlier than one hundred and fifty days and not later than thirty days before the date on which the House of Assembly stands dissolved, or where the election is to fill a vacancy occurring more than ninety days before such date, not later than thirty days after the vacancy occurred
 
-> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md), [Second Alteration, 2010](../amendments/02-second-alteration-2010.md)
 
 #### Section 117
 
