@@ -336,13 +336,15 @@ A person appointed as Special Adviser under [section 151](#section-151) of this 
 
 - (k) National Security Council;
 
-- (l) Nigeria Police Council;
+- (l) National Police Council;
 
-- (m) Police Service Commission; and
+- (m) Federal Police Service Commission; and
 
 - (n) Revenue Mobilisation Allocation and Fiscal Commission
 
 2. The composition and powers of each body established by subsection (1) of this section are as contained in Part 1 of the Third Schedule to this Constitution
+
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 #### Section 154
 
@@ -382,13 +384,15 @@ A person appointed as Special Adviser under [section 151](#section-151) of this 
 
 1. Subject to the provisions of subsection (3) of this section, a person holding any of the offices to which this section applies may only be removed from that office by the President acting on an address supported by two-thirds majority of the Senate praying that he be so removed for inability to discharge the functions of the office (whether arising from infirmity of mind or body or any other cause) or for misconduct
 
-2. This section applies to the offices of the Chairman and members of the Code of Conduct Bureau, the Federal Civil Service Commission, the Independent National Electoral Commission, the National Judicial Council, the Federal Judicial Service Commission, the Federal Character Commission, the Nigeria Police Council, the National Population Commission, the Revenue Mobilisation Allocation and Fiscal Commission and the Police Service Commission
+2. This section applies to the offices of the Chairman and members of the Code of Conduct Bureau, the Federal Civil Service Commission, the Independent National Electoral Commission, the National Judicial Council, the Federal Judicial Service Commission, the Federal Character Commission, the National Police Council, the National Population Commission, the Revenue Mobilisation Allocation and Fiscal Commission and the Federal Police Service Commission
 
 3. All members of the National Population Commission shall cease to be members if the President declares a National Census Report as unreliable and the report is rejected in accordance with [section 213](#section-213) of this Constitution
 
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
+
 #### Section 158
 
-1. In exercising its power to make appointments or to exercise disciplinary control over persons, the Code of Conduct Bureau, the National Judicial Council, the Federal Civil Service Commission, the Federal Judicial Service Commission, the Revenue Mobilisation and Fiscal Commission, the Federal Character Commission, and the Independent National Electoral Commission shall not be subject to the direction or control of any other authority or person
+1. In exercising its power to make appointments or to exercise disciplinary control over persons, the Code of Conduct Bureau, the National Judicial Council, the Federal Civil Service Commission, the Federal Judicial Service Commission, the Revenue Mobilisation and Fiscal Commission, the Federal Character Commission, the Federal Police Service Commission, and the Independent National Electoral Commission shall not be subject to the direction or control of any other authority or person
 
 2. The National Population Commission shall not be subject to the direction or control of any other authority or person:-
 
@@ -399,6 +403,8 @@ A person appointed as Special Adviser under [section 151](#section-151) of this 
 - (c) in carrying out the operation of conducting the census; and
 
 - (d) in compiling its report of a national census for publication
+
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 #### Section 159
 
@@ -416,7 +422,9 @@ A person appointed as Special Adviser under [section 151](#section-151) of this 
 
 2. In the exercise of any powers under subsection (1) of this section, any such body shall not confer powers or impose duties on any officer or authorities of a State except with the approval of the Governor of the State
 
-> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
+3. Notwithstanding subsection (1) of this section, the Federal Police Service Commission may, without the approval of the President, make rules regulating its own procedure or conferring powers and imposing duties on any officer or authority for the purpose of performing its functions under this Constitution or an Act of the National Assembly.
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md), [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 #### Section 161
 
@@ -432,7 +440,7 @@ In this Part of this Chapter, unless the context otherwise requires -
 
 #### Section 162
 
-1. The Federation shall maintain a special account to be called `"the Federation Account"` into which shall be paid all revenues collected by the Government of the Federation, except the proceeds from the personal income tax of the personnel of the armed forces of the Federation, the Nigeria Police Force, the Ministry or department of government charged with responsibility for Foreign Affairs and the residents of the Federal Capital Territory, Abuja
+1. The Federation shall maintain a special account to be called `"the Federation Account"` into which shall be paid all revenues collected by the Government of the Federation, except the proceeds from the personal income tax of the personnel of the armed forces of the Federation, the Federal Police Service, the Ministry or department of government charged with responsibility for Foreign Affairs and the residents of the Federal Capital Territory, Abuja
 
 2. The President, upon the receipt of advice from the Revenue Mobilisation Allocation and Fiscal Commission, shall table before the National Assembly proposals for revenue allocation from the Federation Account, and in determining the formula, the National Assembly shall take into account, the allocation principles especially those of population, equality of States, internal revenue generation, land mass, terrain as well as population density; Provided that the principle of derivation shall be constantly reflected in any approved formula as being not less than thirteen per cent of the revenue accruing to the Federation Account directly from any natural resources
 
@@ -457,6 +465,8 @@ In this Part of this Chapter, unless the context otherwise requires -
 - (b) any return, however described, arising from or in respect of any property held by the Government of the Federation;
 
 - (c) any return by way of interest on loans and dividends in respect of shares or interest held by the Government of the Federation in any company or statutory body
+
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 #### Section 163
 
@@ -856,9 +866,13 @@ A Commissioner of the Government of a State shall not enter upon the duties of h
 
 - (c) State Judicial Service Commission
 
+- (d) where a State Police Service is established for the State pursuant to [section 214](#section-214) of this Constitution, a State Police Service Commission.
+
 2. The composition and powers of each body established by subsection (1) of this section are as set out in Part II of the Third Schedule to this Constitution
 
 3. In appointing Chairmen and members of boards and governing bodies of statutory corporations and companies in which the Government of the State has controlling shares or interests and councils of Universities, Colleges and other institutions of higher learning, the Governor shall conform with the provisions of [section 14(4)](./chapter-ii.md#section-14) of this Constitution
+
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 #### Section 198
 
@@ -894,11 +908,15 @@ Except in the case of ex-officio members or where other provisions are made in t
 
 1. Any person holding any of the offices to which this section applies shall only be removed from that office by the Governor of that State acting on an address supported by two-thirds majority of the House of Assembly of the State praying that he be so removed for inability to discharge the functions of the office (whether arising from infirmity of mind or body or any other cause) or for misconduct
 
-2. This section applies to the Offices of the Chairmen and members of the State Civil Service Commission, the State Independent Electoral Commission and the State Judicial Service Commission
+2. This section applies to the Offices of the Chairmen and members of the State Civil Service Commission, the State Independent Electoral Commission, the State Judicial Service Commission and the State Police Service Commission
+
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 #### Section 202
 
-In exercising its power to make appointments or to exercise disciplinary control over persons the State Civil Service Commission, the State Independent Electoral Commission and the State Judicial Service Commission shall not be subject to the direction and control of any other authority or person
+In exercising its power to make appointments or to exercise disciplinary control over persons the State Civil Service Commission, the State Independent Electoral Commission, the State Judicial Service Commission and the State Police Service Commission shall not be subject to the direction and control of any other authority or person
+
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 #### Section 203
 
@@ -914,7 +932,11 @@ In exercising its power to make appointments or to exercise disciplinary control
 
 1. Subject to subsection (2) of this section, any of the bodies may, with the approval of the Governor, by rules or otherwise regulate its own procedure or confer powers or impose duties on any officer or authority for the purpose of discharging its functions
 
+1A. Notwithstanding subsection (1) of this section, the State Police Service Commission may, without the approval or control of the Governor, make rules regulating its own procedure or conferring powers and imposing duties on any officer or authority for the purpose of performing its functions under this Constitution, an Act of the National Assembly or a Law of the State House of Assembly.
+
 2. In the exercise of any powers under subsection (1) of this section any such body shall not confer powers or impose duties on any officer or authority of the Federation except with the approval of the President
+
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 #### Section 205
 
@@ -1018,37 +1040,85 @@ A person in the public service of a State shall observe and conform to the Code 
 
 #### Section 214
 
-1. There shall be a police force for Nigeria, which shall be known as the Nigeria Police Force, and subject to the provisions of this section no other police force shall be established for the Federation or any part thereof
+1. There shall be a police service for the Federation to be known as the Federal Police Service.
 
-2. Subject to the provisions of this Constitution -
+2. There shall be established for each State of the Federation a State Police Service subject to this Constitution and Act of the National Assembly.
 
-- (a) the Nigeria Police Force shall be organised and administered in accordance with such provisions as may be prescribed by an act of the National Assembly;
+3. No State Police Service shall commence operational policing unless it has been established by a Law of the House of Assembly of the State and certified as meeting national minimum standards in the manner prescribed by an Act of the National Assembly.
 
-- (b) the members of the Nigeria Police Force shall have such powers and duties as maybe conferred upon them by law;
+4. Unless and until a State Police Service commences operational policing under subsection (3) of this section, the Federal Police Service shall continue to perform policing functions in that State, and after such commencement, the Federal Police Service shall continue to perform federal policing functions and may provide assistance to the State Police Service in accordance with law.
 
-- (c) the National Assembly may make provisions for branches of the Nigeria Police Force forming part of the armed forces of the Federation or for the protection of harbours, waterways, railways and air fields
+5. The Federal Police Service shall be responsible for federal policing functions, including the enforcement of laws of the Federation, policing of the Federal Capital Territory, Abuja, protection of federal institutions and assets, and policing matters with inter-State, international, organised crime, terrorism, cybercrime, arms-trafficking, border-security, national-security or other federal dimensions as may be prescribed by an Act of the National Assembly.
+
+6. A State Police Service shall, within the State for which it is established, be responsible for the enforcement of laws of the State, the maintenance of public safety and public order, the prevention and detection of offences within its policing competence, the protection of life and property, and such local policing functions as may be prescribed by a Law of the House of Assembly of the State, subject to this Constitution and national minimum standards prescribed by an Act of the National Assembly.
+
+7. A State Police Service shall not exercise police powers outside the State for which it is established except as authorised by an Act of the National Assembly.
+
+8. No police service, police organisation or armed body exercising police powers shall be established for the Federation, a State, a Local Government Area or any part thereof except in accordance with this Constitution and laws made pursuant to it, but nothing in this subsection shall prevent the establishment by law of unarmed traffic, emergency management, environmental, neighbourhood safety or community support services that do not exercise police powers.
+
+9. The Federal Police Service and every State Police Service shall cooperate, exchange information and provide mutual assistance in the manner prescribed by an Act of the National Assembly.
+
+10. The Federal Police Service may temporarily intervene in the internal security affairs of a State and may, to the extent necessary, assume specified operational responsibility, including temporary operational command of a State Police Service or any part thereof, only where -
+
+- (a) there is an actual or imminent breakdown of public order or public safety which the State Police Service is unable or unwilling to contain;
+
+- (b) the Governor of the State requests federal intervention;
+
+- (c) the State Police Service is unable to function by reason of serious administrative, financial, operational or other incapacity and that incapacity creates an actual or imminent threat to public safety, public order, the enforcement of this Constitution or the protection of life and property;
+
+- (d) there is substantial evidence that the State Police Service is being used for egregious or systematic violation of fundamental rights, partisan or electoral intimidation, ethnic, religious or sectional persecution, or unlawful obstruction of this Constitution, an Act of the National Assembly, a Law of the State House of Assembly or an order of a court; or
+
+- (e) the situation presents a substantial threat to national security, the sovereignty or integrity of the Federation, or public safety across State boundaries.
+
+11. An intervention under subsection (10) of this section shall be temporary, necessary, proportionate and limited to the territory, functions and period required to address the breakdown, incapacity, abuse or threat.
+
+12. An intervention under subsection (10) of this section shall be authorised in writing by the President and shall state the grounds, territory, functions and duration of the intervention, and notice of the intervention shall be given to the Governor of the State, the Speaker of the House of Assembly of the State, the National Police Council and the National Assembly within forty-eight hours of the start of any intervention.
+
+13. No intervention under subsection (10) of this section shall continue beyond such period as may be prescribed by an Act of the National Assembly unless approved by resolution of the National Assembly in the manner prescribed by that Act.
+
+14. The legality, scope, duration and conduct of an intervention under this section shall be subject to judicial review, and no intervention shall dissolve a State Police Service or suspend the elected institutions of a State except in accordance with this Constitution.
+
+15. Whenever and wherever an intervention under subsection (10) of this section is invoked, the State Police Service shall be subordinated to the Federal Police Service until after the expiration of the situation that warranted the intervention.
+
+> **Substituted by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 #### Section 215
 
-1. There shall be -
+1. The Federal Police Service shall be headed by an Inspector-General of Police appointed by the President on the advice of the National Police Council, subject to confirmation by the Senate and to such qualifications as may be prescribed by an Act of the National Assembly.
 
-- (a) an Inspector-General of Police who, subject to [section 216(2)](#section-216) of this Constitution shall be appointed by the President on the advice of the Nigeria Police Council from among serving members of the Nigeria Police Force;
+2. The Federal Police Service shall be under the command of the Inspector-General of Police, including contingents of the Federal Police Service stationed in a State subject to this Constitution and any Act of the National Assembly.
 
-- (b) a Commissioner of Police for each state of the Federation who shall be appointed by the Police Service Commission
+3. The President, or such Minister of the Government of the Federation as the President may authorise, may give lawful directions in writing, being directions of general policy, to the Inspector-General of Police with respect to the maintenance and securing of public safety and public order.
 
-2. The Nigeria Police Force shall be under the command of the Inspector-General of Police and contingents of the Nigeria Police Force stationed in a state shall, subject to the authority of the Inspector-General of Police, be under the command of the Commissioner of Police of that state
+4. The Federal Police contingent stationed in a state shall be headed by a Commissioner of Police who shall receive orders from the Inspector General of Police or any other officer authorised by him and as provided by an Act of the National Assembly.
 
-3. The President or such other Minister of the Government of the Federation as he may authorise in that behalf may give to the Inspector-General of Police such lawful directions with respect to the maintenance and securing of public safety and public order as he may consider necessary, and the Inspector-General of Police shall comply with those direction or cause them to be compiled with
+5. A State Police Service shall be headed by a Commander of Police of the State appointed by the Governor of the State on the recommendation of the National Police Council, subject to confirmation by the House of Assembly of the State and to such qualifications and national minimum standards as may be prescribed by an Act of the National Assembly.
 
-4. Subject to the provisions of this section, the Governor of a state or such Commissioner of the Government of the state as he may authorise in that behalf, may give to the Commissioner of Police of that state such lawful directions with respect to the maintenance and securing of public safety and public order within the state as he may consider necessary, and the Commissioner of Police shall comply with those directions or cause them to be complied with: Provided that before carrying out any such directions under the foregoing provisions of this subsection the Commissioner of Police may request that the matter be referred to the President or such minister of the Government of the Federation as may be authorised in that behalf by the President for his directions
+6. A State Police Service shall be under the command of the Commander of Police of the State, subject to this Constitution, an Act of the National Assembly, a Law of the House of Assembly of the State and any lawful federal intervention under [section 214](#section-214) of this Constitution.
 
-5. The question whether any, and if so what, directions have been given under this section shall not be inquired into in any court
+7. The Governor of a State, or such Commissioner of the Government of the State as the Governor may authorise, may give lawful directions in writing, being directions of general policy, to the Commander of Police of the State with respect to the maintenance and securing of public safety and public order in the State.
+
+8. No direction under this section shall require the arrest, detention, investigation, non-investigation, deployment or use of force against any named person, political party, association or class of persons except in accordance with law, or require a police service or any member of a police service to act unlawfully, violate fundamental rights, suppress lawful political activity, discriminate against any person or group, or enforce the law for a partisan, ethnic, religious, sectional or personal purpose.
+
+9. The Inspector-General of Police or a Commander of Police of a State may request the appropriate Police Service Commission to review any directive which that officer considers unlawful or inconsistent with national minimum standards, and nothing in this subsection shall oust the jurisdiction of a court.
+
+10. The Inspector-General of Police shall not be suspended or removed except for stated cause, in accordance with a fair hearing, on the recommendation of the National Police Council and subject to approval by a resolution supported by not less than two-thirds majority of the Senate.
+
+11. A Commander of Police of a State shall not be suspended or removed except for stated cause, in accordance with a fair hearing, on the recommendation of the National Police Council and subject to approval by a resolution supported by not less than two-thirds majority of members of the House of Assembly of the State.
+
+> **Substituted by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 #### Section 216
 
-1. Subject to the provisions of this constitution, the Nigeria Police Council may, with the approval of the President and subject to such conditions as it may think fit, delegate any of the powers conferred upon it by this Constitution to any of its members or to the Inspector-General of Police or any other member of the Nigeria Police Force
+1. The National Assembly shall by an Act prescribe national minimum standards applicable to the Federal Police Service and every State Police Service, including standards on recruitment, vetting, training, certification, appointment, promotion, discipline, conduct, use of force, firearms, custody, complaints, criminal information, inter-governmental cooperation, public reporting and accountability.
 
-2. Before making any appointment to the office of the Inspector-General of Police or removing him from office the President shall consult the Nigeria Police Council.
+2. A Law of a House of Assembly may prescribe standards for a State Police Service that are higher than or additional to national minimum standards but shall not derogate from or fall below those standards.
+
+3. An Act of the National Assembly shall provide for independent arrangements for policing standards, inspection, certification, complaints, reporting, criminal information systems, data sharing, federal intervention, grants and accountability, and may confer functions for those purposes on an existing body or a body established by that Act.
+
+4. Members of the Federal Police Service and of a State Police Service may bear only such arms, ammunition and equipment as may be authorised by an Act of the National Assembly, and every use of force by a police service shall be lawful, necessary, proportionate and accountable.
+
+> **Substituted by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 #### Section 217
 

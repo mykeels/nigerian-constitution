@@ -362,7 +362,7 @@ If the Appropriation Bill in respect of any financial year has not been passed i
 
 3. The remuneration and salaries payable to the holders of the said offices and their conditions of service, other than allowances, shall not be altered to their disadvantage after their appointment
 
-4. The offices aforesaid are the offices of President, Vice-President, Chief Justice of Nigeria, Justice of the Supreme Court, President of the Court of Appeal, Justice of the Court of Appeal, Chief Judge of the Federal High Court, Judge of the Federal High Court, President of the National Industrial Court, Judge of the National Industrial Court, Chief Judge and Judge of the High Court of the Federal Capital Territory, Abuja, Chief Judge of a State, Judge of the High Court of a State, Grand Kadi of the Sharia Court of Appeal of the Federal Capital Territory, Abuja, President and Judge of the Customary Court of Appeal of the Federal Capital Territory, Abuja, Grand Kadi and Kadi of the Sharia Court of Appeal of a State, President and Judge of the Customary Court of Appeal of a State, the Auditor-General for the Federation and the Chairmen and members of the following executive bodies, namely, the Code of Conduct Bureau, the Federal Civil Service Commission, the Independent National Electoral Commission, the National Judicial Council, the Federal Judicial Service Commission, the Judicial Service Committee of the Federal Capital Territory, Abuja, the Federal Character Commission, the Code of Conduct Tribunal, the National Population Commission, the Revenue Mobilisation Allocation and Fiscal Commission, the Nigeria Police Council and the Police Service Commission
+4. The offices aforesaid are the offices of President, Vice-President, Chief Justice of Nigeria, Justice of the Supreme Court, President of the Court of Appeal, Justice of the Court of Appeal, Chief Judge of the Federal High Court, Judge of the Federal High Court, President of the National Industrial Court, Judge of the National Industrial Court, Chief Judge and Judge of the High Court of the Federal Capital Territory, Abuja, Chief Judge of a State, Judge of the High Court of a State, Grand Kadi of the Sharia Court of Appeal of the Federal Capital Territory, Abuja, President and Judge of the Customary Court of Appeal of the Federal Capital Territory, Abuja, Grand Kadi and Kadi of the Sharia Court of Appeal of a State, President and Judge of the Customary Court of Appeal of a State, the Auditor-General for the Federation and the Chairmen and members of the following executive bodies, namely, the Code of Conduct Bureau, the Federal Civil Service Commission, the Independent National Electoral Commission, the National Judicial Council, the Federal Judicial Service Commission, the Judicial Service Committee of the Federal Capital Territory, Abuja, the Federal Character Commission, the Code of Conduct Tribunal, the National Population Commission, the Revenue Mobilisation Allocation and Fiscal Commission, the National Police Council and the Federal Police Service Commission
 
 5. Any person who has held office as President or Vice-President shall be entitled to pension for life at a rate equivalent to the annual salary of the incumbent President or Vice-President: Provided that such a person was not removed from office by the process of impeachment or for breach of any provisions of this Constitution
 
@@ -372,7 +372,7 @@ If the Appropriation Bill in respect of any financial year has not been passed i
 
 8. The recurrent expenditure of the Independent National Electoral Commission, in addition to salaries and allowances of the Chairman and members, shall be a charge upon the Consolidated Revenue Fund of the Federation
 
-> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md), [Third Alteration, 2010](../amendments/03-third-alteration-2010.md)
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md), [Third Alteration, 2010](../amendments/03-third-alteration-2010.md), [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 #### Section 85
 
@@ -432,7 +432,9 @@ If the Appropriation Bill in respect of any financial year has not been passed i
 
 - (d) issue a warrant to compel the attendance of any person who, after having been summoned to attend, fails, refuses or neglects to do so and does not excuse such failure, refusal or neglect to the satisfaction of the House or the committee in question, and order him to pay all costs which may have been occasioned in compelling his attendance or by reason of his failure, refusal or neglect to obey the summons, and also to impose such fine as may be prescribed for any such failure, refusal or neglect; and any fine so imposed shall be recoverable in the same manner as a fine imposed by a court of law
 
-2. A summons or warrant issued under this section may be served or executed by any member of the Nigeria Police Force or by any person authorised in that behalf by the President of the Senate or the Speaker of the House of Representatives, as the case may require.
+2. A summons or warrant issued under this section may be served or executed by any member of the Federal Police Service or by any person authorised in that behalf by the President of the Senate or the Speaker of the House of Representatives, as the case may require.
+
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 ### Part II - House of Assembly of a State
 
@@ -700,6 +702,8 @@ The National Assembly shall make provisions as respects -
 
 - (b) the Judiciary of a State in the Consolidated Revenue Fund of the State shall be paid directly to the heads of the courts concerned.
 
+- (c) a State Police Service Commission established for a State shall be paid directly to the Commission.
+
 3A. For the purpose of subsection (3), there is established for each State of the Federation a Disbursement Committee comprising -
 
 - (a) the Commissioner of Finance of the State, as Chairman;
@@ -748,7 +752,7 @@ The National Assembly shall make provisions as respects -
 
 - (b) a need has arisen for expenditure for a purpose for which no amount has been appropriated by the Law, a supplementary estimate showing the sums required shall be laid before the House of Assembly and the heads of any such expenditure shall be included in a Supplementary Appropriation Bill
 
-> **Altered by:** [Fourth Alteration (No. 4), 2017](../amendments/04-fourth-alteration-2017/no-04-state-assembly-funding.md), [Fifth Alteration (No. 6), 2023](../amendments/05-fifth-alteration-2023/no-06-state-legislature-and-judiciary-funds.md)
+> **Altered by:** [Fourth Alteration (No. 4), 2017](../amendments/04-fourth-alteration-2017/no-04-state-assembly-funding.md), [Fifth Alteration (No. 6), 2023](../amendments/05-fifth-alteration-2023/no-06-state-legislature-and-judiciary-funds.md), [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 #### Section 122
 
@@ -768,9 +772,11 @@ If the Appropriation Bill in respect of any financial year has not been passed i
 
 3. The remuneration and salaries payable to the holders of the said offices and their conditions of service, other than allowances, shall not be altered to their disadvantage after their appointment
 
-4. The offices aforesaid are the offices of Governor, Deputy Governor, Auditor-General for a State and the Chairman and members of the following bodies, that is to say, the State Civil Service Commission, the State Independent Electoral Commission and the State Judicial Service Commission
+4. The offices aforesaid are the offices of Governor, Deputy Governor, Auditor-General for a State and the Chairman and members of the following bodies, that is to say, the State Civil Service Commission, the State Independent Electoral Commission and the State Judicial Service Commission and the State Police Service Commission, where established
 
 5. Provisions may be made by a Law of a House of Assembly for the grant of a pension or gratuity to or in respect of a person who had held office as Governor or Deputy Governor and was not removed from office as a result of impeachment; and any pension granted by virtue of any provisions made in pursuance of this subsection shall be a charge upon the Consolidated Revenue Fund of the State
+
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 #### Section 125
 
@@ -838,4 +844,6 @@ If the Appropriation Bill in respect of any financial year has not been passed i
 
 - (d) issue a warrant to compel the attendance of any person who, after having been summoned to attend, fails, refuses or neglects to do so and does not excuse such failure, refusal or neglect to the satisfaction of the House of Assembly or the committee, and order him to pay all costs which may have been occasioned in compelling his attendance or by reason of his failure, refusal or neglect to obey the summons and also to impose such fine as may be prescribed for any such failure, refusal or neglect; and any fine so imposed shall be recoverable in the same manner as a fine imposed by a court of law
 
-2. A summons or warrant issued under this section may be served or executed by any member of the Nigeria Police Force or by any person authorised in that behalf by the Speaker of the House of Assembly of the State.
+2. A summons or warrant issued under this section may be served or executed by any member of the Federal Police Service, any member of a State Police Service established for the State where that service has commenced operational policing, or by any person authorised in that behalf by the Speaker of the House of Assembly of the State.
+
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)

@@ -134,7 +134,7 @@ Commit format: `amend: First Alteration Act, 2010`. Commits keep their real date
 
 **Sixth Alteration, 2026** (tag `sixth-alteration`)
 
-- [ ] Sections 84, 89, 121, 124, 129, 153, 157, 158, 160, 197, 201, 202, 204, 214 - 216, new 317A, 318; Second, Third and Fifth Schedules
+- [x] Sections 34, 35, 39, 42, 84, 89, 121, 124, 129, 153, 157, 158, 160, 162, 197, 201, 202, 204, 214 - 216, new 317A, 318; Second, Third and Fifth Schedules
 
 ### 4. Check the result
 
@@ -148,7 +148,7 @@ Commit format: `amend: First Alteration Act, 2010`. Commits keep their real date
 - **Act numbers:** some sources number the Fifth Alteration Acts differently. This plan uses PLAC's numbers. Check each against the Act itself.
 - **Fifth Alteration No. 38 (National Security Council):** the number is confirmed by [PLAC's October 2023 edition](https://placng.org/i/wp-content/uploads/2023/11/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Updated.pdf) (page 248). No signed copy found, so its commencement date is not confirmed. The [bill, No. 46](https://placng.org/i/wp-content/uploads/2022/03/Constitution-Alteration-Bills-(5th-Alteration)-February-2022.pdf) (PDF page 169) has the wording.
 - **Original 1999 text:** some differences between copies need checking against the 1999 gazette. They are listed in `amendments/00-original-1999.md`.
-- **Sixth Alteration:** the full text is on SabiLaw, but no official gazette copy has been found. Mark it as not checked against the gazette until one is.
+- **Sixth Alteration:** no signed or gazetted copy has been found, and no Act number. The text is from the [bill sent to the State Houses of Assembly](https://placng.org/i/wp-content/uploads/2026/09/Transmitted-to-State-Legislatures-%E2%80%93-Constitution-Alteration-6th-Alteration-Bill-2026-to-Provide-for-the-Establishment-of-State-Police-Services.pdf). Check it against the gazette once published.
 - **Later Acts:** no others were found up to December 2026, but this should be checked again before finishing.
 
 ## Sources
@@ -161,4 +161,5 @@ Commit format: `amend: First Alteration Act, 2010`. Commits keep their real date
 - [Fourth Alteration factsheet](https://placng.org/i/wp-content/uploads/2019/12/Factsheet-on-the-Outcome-of-the-Constitution-Review-Process-in-the-8th-Assembly-2015-2019.pdf)
 - [Fifth Alteration factsheet](https://placng.org/i/wp-content/uploads/2024/03/Outcome-of-the-Constitution-Review-Process-in-the-9th-National-Assembly-2019-2023-1.pdf)
 - [Fifth Alteration No. 37](https://placng.org/i/documents/constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-37-act-2023/) (PLAC hosts the other numbered Fifth Alteration Acts; each is linked in `amendments/README.md`)
-- [Sixth Alteration Act](https://sabilaw.org/state-police-service-act-2026/)
+- [Sixth Alteration bill, PLAC](https://placng.org/i/wp-content/uploads/2026/09/Transmitted-to-State-Legislatures-%E2%80%93-Constitution-Alteration-6th-Alteration-Bill-2026-to-Provide-for-the-Establishment-of-State-Police-Services.pdf)
+- [Sixth Alteration bill, SabiLaw](https://sabilaw.org/state-police-service-act-2026/)

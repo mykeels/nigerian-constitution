@@ -126,7 +126,9 @@ Area Councils
 
 27. Extradition
 
-28. Fingerprints identification and criminal records.
+28. Fingerprints, identification, biometric, forensic, custody and criminal records, subject to the collection, retention, use and sharing of such records by a State Police Service in accordance with this Constitution and an Act of the National Assembly.
+
+> **Substituted by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 29. Fishing and fisheries other than fishing and fisheries in rivers, lakes, waterways, ponds and other inland waters within Nigeria.
 
@@ -168,7 +170,9 @@ Area Councils
 
 44. Pensions, gratuities and other like benefits payable out of the Consolidated Revenue Fund or any other public funds of the Federation.
 
-45. Police and other government security services established by law.
+45. Federal Police Service and other government security services established by law for the Federation.
+
+> **Substituted by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 46. Posts, telegraphs and telephones
 
@@ -380,6 +384,24 @@ the National Assembly may, subject to such conditions as it may prescribe, provi
 
 > **Inserted by:** [Fifth Alteration (No. 16), 2023](../amendments/05-fifth-alteration-2023/no-16-railways.md)
 
+20B. Police and policing standards
+
+(1) The National Assembly may make laws for the Federation or any part thereof with respect to -
+
+- (a) the establishment, organisation, administration, powers and duties of the Federal Police Service;
+
+- (b) organisation, powers and duties and national minimum standards for all police services;
+
+- (c) policing standards, inspection, certification, complaints, criminal information systems, inter-governmental cooperation, federal intervention, use of force, firearms, grants and accountability; and
+
+- (d) any matter necessary to give effect to sections 214-216 of this Constitution.
+
+(2) A House of Assembly of a State may make laws for the establishment, administration, funding and oversight of a State Police Service for that State, subject to this Constitution and to any Act of the National Assembly validly made under subparagraph (1) of this paragraph.
+
+(3) No Act of the National Assembly made under this paragraph shall confer on any federal authority routine command, deployment, appointment, promotion, transfer, suspension, dismissal or disciplinary control over any member of a State Police Service, except to the extent expressly authorised by this Constitution for federal intervention under section 214, and the enforcement of national minimum standards shall not amount to routine operational or personnel control over a State Police Service.
+
+> **Inserted by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
+
 21. The National Assembly may make laws to regulate or co-ordinate scientific and technological research throughout the Federation.
 
 22. Nothing herein shall prelude a House of Assembly from establishing or making provisions for an institution or other arrangement for the purpose of scientific and technological research.
@@ -500,7 +522,7 @@ The terms and conditions of service of the staff of the Code of Conduct Bureau s
 
 8. (1) In giving effect to the provisions of section 14(3) and (4) of this Constitution, the Commission shall have the power to:
 
-- (a) work out an equitable formula subject to the approval of the National Assembly for the distribution of all cadres of posts in the public service of the Federation and of the States, the armed forces of the Federation, the Nigeria Police Force and other government security agencies, government owned companies and parastatals of the states;
+- (a) work out an equitable formula subject to the approval of the National Assembly for the distribution of all cadres of posts in the public service of the Federation and of the States, the armed forces of the Federation, the Federal Police Service and other government security agencies, government owned companies and parastatals of the states;
 
 - (b) promote, monitor and enforce compliance with the principles of proportional sharing of all bureaucratic, economic, media and political posts at all levels of government;
 
@@ -512,6 +534,8 @@ The terms and conditions of service of the staff of the Code of Conduct Bureau s
 
 - (3) Notwithstanding any provision in any other law or enactment, the Commission shall ensure that every public company or corporation reflects the federal character in the appointments of its directors and senior management staff.
 
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
+
 9. It shall be the duty of the Board of Directors of every state-owned enterprise to recognise and promote the principle of federal character in the ownership and management structure of the company.
 
 ### D - Federal Civil Service Commission
@@ -522,13 +546,15 @@ The terms and conditions of service of the staff of the Code of Conduct Bureau s
 
 - (b) not more than fifteen other members, who shall, in the opinion of the President, be persons of unquestionable integrity and sound political judgment.
 
-11. (1) The Commission shall without prejudice to the powers vested in the President, the National Judicial Council, the Federal Judicial Service Commission, the National Population Commission and the Police Service Commission, have power -
+11. (1) The Commission shall without prejudice to the powers vested in the President, the National Judicial Council, the Federal Judicial Service Commission, the National Population Commission and the Federal Police Service Commission, have power -
 
 - (a) to appoint persons to offices in the Federal Civil Service; and
 
 - (b) to dismiss and exercise disciplinary control over persons holding such offices.
 
 - (2) The Commission shall not exercise any of its powers under sub-paragraph (1) of this paragraph in respect of such offices of heads of divisions of Ministries or of departments of the government of the Federation as may, from time to time, be designated by an order made by the President except after consultation with the Head of the Civil Service of the Federation.
+
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 ### E - Federal Judicial Service Commission
 
@@ -764,39 +790,65 @@ Provided that the five members shall sit in the Council only for the purposes of
 
 26. The Council shall have power to advise the President on matters relating to public security including matters relating to any organisation or agency established by law for ensuring the security of the Federation.
 
-### L - Nigeria Police Council
+### L - National Police Council
 
-27. The Nigeria Police Council shall comprise the following members
+27. The National Police Council shall comprise the following members -
 
 - (a) the President who shall be the Chairman;
 
-- (b) the Governor of each State of the Federation;
+- (b) the Presiding officers of the National Assembly;
 
-- (c) the Chairman of the Police Service Commission; and
+- (c) Governors of the 36 States of the Federation;
 
-- (d) the Inspector-General of Police
+- (d) Attorney-General of the Federation;
 
-28. The functions of the Nigeria Police Council shall include -
+- (e) the Chairman of the Federal Police Service Commission;
 
-- (a) the organisation and administration of the Nigeria Police Force and all other matters relating thereto (not being matters relating to the use and operational control of the Force or the appointment, disciplinary control and dismissal of members of the Force);
+- (f) the Inspector-General of Police.
 
-- (b) the general supervision of the Nigeria Police Force; and
+- (g) one representative of the National Human Rights Commission;
 
-- (c) advising the President on the appointment of the Inspector-General of Police.
+- (h) one representative of the Public Complaints Commission; and
 
-### M - Police Service Commission
+- (i) the Secretary to the Council to be appointed by the President.
 
-29. The Police Service Commission shall comprise the following members -
+> **Substituted by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
+
+28. The functions of the National Police Council shall include -
+
+- (a) the organisation and administration of the Federal Police Service and all other matters relating thereto (not being matters relating to the use and operational control of the Service or the appointment, disciplinary control and dismissal of members of the Service);
+
+- (b) advising the President on the appointment and removal of the Inspector-General of Police;
+
+- (c) recommending to the Governor of a State on the appointment and removal of the Commander of Police;
+
+- (d) coordinating national policing policy and inter-governmental cooperation between the Federal Police Service and the State Police Services pursuant to this Constitution and any Act of the National Assembly;
+
+- (e) supervising the activities of the Federal Police Service and State Police Services to the extent provided for in this Constitution or an Act of the National Assembly; and
+
+- (f) performing such other functions as may be conferred upon it by this Constitution or an Act of the National Assembly.
+
+> **Substituted by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
+
+### M - Federal Police Service Commission
+
+29. The Federal Police Service Commission shall comprise the following members -
 
 - (a) a Chairman; and
 
 - (b) such number of other persons, not less than seven but not more than nine, as may be prescribed by an Act of the National Assembly.
 
-30. The Commission shall have power to -
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
-- (a) appoint persons to offices (other than office of the Inspector-General of Police) in the Nigeria Police Force; and
+30. The Federal Police Service Commission shall have power to -
 
-- (b) dismiss and exercise disciplinary control over persons holding any office referred to in sub-paragraph (a) of this paragraph.
+- (a) appoint persons to offices in the Federal Police Service, other than the office of the Inspector-General of Police;
+
+- (b) promote, transfer, dismiss and exercise disciplinary control over persons holding offices in the Federal Police Service, other than the office of the Inspector-General of Police; and
+
+- (c) perform such other functions as may be conferred upon it by this Constitution or an Act of the National Assembly.
+
+> **Substituted by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 ### N - Revenue Mobilisation Allocation and Fiscal Commission
 
@@ -895,6 +947,28 @@ Provided that any revenue formula which has been accepted by an Act of the Natio
 - (b) subject to the provisions of this Constitution, to recommend to the National Judicial Council the removal from the office of the judicial officers specified in sub-paragraph (a) of this paragraph; and
 
 - (c) to appoint, dismiss and exercise disciplinary control over the Chief Registrar and Deputy Chief Registrar of the High Court, the Chief Registrars of the Sharia Court of Appeal and Customary Court of Appeal, Magistrates, Judges and members of Area Courts and Customary Courts and all other members of the staff of the judicial service of the State not otherwise specified in this Constitution.
+
+### D - State Police Service Commission
+
+7. A State Police Service Commission shall comprise the following members -
+
+- (a) a Chairman; and
+
+- (b) such number of other persons, as may be prescribed by an Act of the National Assembly.
+
+8. A State Police Service Commission shall have power to -
+
+- (a) recommend to the National Police Council persons qualified for appointment as Commander of Police of the State;
+
+- (b) appoint persons to offices in the State Police Service, other than the office of Commander of Police of the State;
+
+- (c) promote, transfer, dismiss and exercise disciplinary control over persons holding offices in the State Police Service, other than the office of Commander of Police of the State;
+
+- (d) exercise oversight, complaints and accountability functions relating to the State Police Service in accordance with this Constitution, an Act of the National Assembly and a Law of the House of Assembly; and
+
+- (e) perform such other functions as may be conferred upon it by this Constitution, an Act of the National Assembly or a Law of the House of Assembly.
+
+> **Inserted by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 ## Part III - Federal Capital Territory, Abuja Executive Body (Established under Section 304)
 
@@ -1138,7 +1212,9 @@ Provided that the head of a public corporation or of a university or other paras
 
 8. Chief of Defence Staff, Chief of Army Staff, Chief of Naval Staff, Chief of Air Staff and all members of the armed forces of the Federation.
 
-9. Inspector-General of Police, Deputy Inspector-General of Police and all members of the Nigeria Police Force and other government security agencies established by law.
+9. The Inspector-General of Police, Deputy Inspectors-General of Police, Assistant Inspectors-General of Police, Commander of Police, Deputy Commander of Police, Assistant Commander of Police and all other members of the Federal Police Service, any State Police Service and any other government security service established by law, and the Chairman, members and staff of the Federal Police Service Commission and any State Police Service Commission.
+
+> **Substituted by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 10. Secretary to the Government of the Federation, Head of the Civil service, Permanent Secretaries, Directors-General and all other persons in the civil service of the Federation or of the State.
 

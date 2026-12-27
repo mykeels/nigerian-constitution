@@ -16,6 +16,7 @@ To see the exact wording that changed, open the commit for that Act.
 | After the Third Alteration, 2010 | [third-alteration](https://github.com/mykeels/nigerian-constitution/tree/third-alteration/constitution) | [Compare](https://github.com/mykeels/nigerian-constitution/compare/second-alteration...third-alteration) |
 | After the Fourth Alteration, 2017 | [fourth-alteration](https://github.com/mykeels/nigerian-constitution/tree/fourth-alteration/constitution) | [Compare](https://github.com/mykeels/nigerian-constitution/compare/third-alteration...fourth-alteration) |
 | After the Fifth Alteration, 2023 | [fifth-alteration](https://github.com/mykeels/nigerian-constitution/tree/fifth-alteration/constitution) | [Compare](https://github.com/mykeels/nigerian-constitution/compare/fourth-alteration...fifth-alteration) |
+| After the Sixth Alteration, 2026 | [sixth-alteration](https://github.com/mykeels/nigerian-constitution/tree/sixth-alteration/constitution) | [Compare](https://github.com/mykeels/nigerian-constitution/compare/fifth-alteration...sixth-alteration) |
 
 The original has copying errors corrected. See [how it was checked](./00-original-1999.md).
 
@@ -52,9 +53,9 @@ The original has copying errors corrected. See [how it was checked](./00-origina
 | [Fifth Alteration, No. 34](./05-fifth-alteration-2023/no-34-food-security.md) | 3 March 2023 | Food security | 16, 16A | [PLAC, gazetted Act](https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-34-Act-2023.pdf) | Applied |
 | [Fifth Alteration, No. 37](./05-fifth-alteration-2023/no-37-judges-retirement-age.md) | 8 June 2023 (signed) | Same retirement age for all judges | 291 | [PLAC, signed Act](https://placng.org/i/wp-content/uploads/2023/06/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-37-Act-2023-.pdf) | Applied |
 | [Fifth Alteration, No. 38](./05-fifth-alteration-2023/no-38-national-security-council.md) | 12 June 2023 (signed) | Adds the heads of the National Assembly to the National Security Council | Third Schedule | [PLAC, bill](https://placng.org/i/wp-content/uploads/2022/03/Constitution-Alteration-Bills-%285th-Alteration%29-February-2022.pdf); [PLAC, updated constitution, page 248](https://placng.org/i/wp-content/uploads/2023/11/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Updated.pdf) | Applied |
-| Sixth Alteration | 8 December 2026 (signed) | State police | 84, 89, 121, 124, 129, 153, 157, 158, 160, 197, 201, 202, 204, 214 - 216, 317A, 318; Second, Third, Fifth Schedules | [SabiLaw](https://sabilaw.org/state-police-service-act-2026/) | Pending |
+| [Sixth Alteration](./06-sixth-alteration-2026.md) | 8 December 2026 (signed) | State police | 34, 35, 39, 42, 84, 89, 121, 124, 129, 153, 157, 158, 160, 162, 197, 201, 202, 204, 214 - 216, 317A, 318; Second, Third, Fifth Schedules | [PLAC, bill](https://placng.org/i/wp-content/uploads/2026/09/Transmitted-to-State-Legislatures-%E2%80%93-Constitution-Alteration-6th-Alteration-Bill-2026-to-Provide-for-the-Establishment-of-State-Police-Services.pdf); [SabiLaw](https://sabilaw.org/state-police-service-act-2026/) | Applied |
 
-Fourth Alteration dates are from [LawPavilion](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration). Fifth Alteration dates are from the Acts, except No. 38, which is from the [PLAC factsheet](https://placng.org/i/wp-content/uploads/2024/03/Outcome-of-the-Constitution-Review-Process-in-the-9th-National-Assembly-2019-2023-1.pdf). The factsheet gives 17 March 2023 for Nos. 1 to 34, but the gazetted Acts say they were signed and took effect on 3 March 2023.
+Fourth Alteration dates are from [LawPavilion](https://blog.lawpavilion.com/the-hydra-headed-fourth-alteration). Fifth Alteration dates are from the Acts, except No. 38, which is from the [PLAC factsheet](https://placng.org/i/wp-content/uploads/2024/03/Outcome-of-the-Constitution-Review-Process-in-the-9th-National-Assembly-2019-2023-1.pdf). The factsheet gives 17 March 2023 for Nos. 1 to 34, but the gazetted Acts say they were signed and took effect on 3 March 2023. The Sixth Alteration date is from [Naija News](https://www.naijanews.com/2026/12/08/full-text-tinubu-addresses-nigerians-after-signing-state-police-bill/).
 
 ## Index by section
 
@@ -65,6 +66,10 @@ Lists the Acts applied so far, oldest first.
 | [Section 6](../constitution/chapter-i.md#section-6) | [Third](./03-third-alteration-2010.md) |
 | [Section 16](../constitution/chapter-ii.md#section-16) | [Fifth (No. 34)](./05-fifth-alteration-2023/no-34-food-security.md) |
 | [Section 16A](../constitution/chapter-ii.md#section-16a) | [Fifth (No. 34)](./05-fifth-alteration-2023/no-34-food-security.md) |
+| [Section 34](../constitution/chapter-iv.md#section-34) | [Sixth](./06-sixth-alteration-2026.md) |
+| [Section 35](../constitution/chapter-iv.md#section-35) | [Sixth](./06-sixth-alteration-2026.md) |
+| [Section 39](../constitution/chapter-iv.md#section-39) | [Sixth](./06-sixth-alteration-2026.md) |
+| [Section 42](../constitution/chapter-iv.md#section-42) | [Sixth](./06-sixth-alteration-2026.md) |
 | [Section 54](../constitution/chapter-v.md#section-54) | [Fifth (No. 8)](./05-fifth-alteration-2023/no-08-first-sitting-of-legislatures.md) |
 | [Section 65](../constitution/chapter-v.md#section-65) | [Fourth (No. 27)](./04-fourth-alteration-2017/no-27-minimum-ages.md) |
 | [Section 66](../constitution/chapter-v.md#section-66) | [First](./01-first-alteration-2010.md) |
@@ -72,13 +77,16 @@ Lists the Acts applied so far, oldest first.
 | [Section 75](../constitution/chapter-v.md#section-75) | [First](./01-first-alteration-2010.md) |
 | [Section 76](../constitution/chapter-v.md#section-76) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
 | [Section 81](../constitution/chapter-v.md#section-81) | [First](./01-first-alteration-2010.md) |
-| [Section 84](../constitution/chapter-v.md#section-84) | [First](./01-first-alteration-2010.md), [Third](./03-third-alteration-2010.md) |
+| [Section 84](../constitution/chapter-v.md#section-84) | [First](./01-first-alteration-2010.md), [Third](./03-third-alteration-2010.md), [Sixth](./06-sixth-alteration-2026.md) |
+| [Section 89](../constitution/chapter-v.md#section-89) | [Sixth](./06-sixth-alteration-2026.md) |
 | [Section 96](../constitution/chapter-v.md#section-96) | [Fifth (No. 8)](./05-fifth-alteration-2023/no-08-first-sitting-of-legislatures.md) |
 | [Section 106](../constitution/chapter-v.md#section-106) | [Fourth (No. 27)](./04-fourth-alteration-2017/no-27-minimum-ages.md) |
 | [Section 107](../constitution/chapter-v.md#section-107) | [First](./01-first-alteration-2010.md) |
 | [Section 110](../constitution/chapter-v.md#section-110) | [First](./01-first-alteration-2010.md) |
 | [Section 116](../constitution/chapter-v.md#section-116) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
-| [Section 121](../constitution/chapter-v.md#section-121) | [Fourth (No. 4)](./04-fourth-alteration-2017/no-04-state-assembly-funding.md), [Fifth (No. 6)](./05-fifth-alteration-2023/no-06-state-legislature-and-judiciary-funds.md) |
+| [Section 121](../constitution/chapter-v.md#section-121) | [Fourth (No. 4)](./04-fourth-alteration-2017/no-04-state-assembly-funding.md), [Fifth (No. 6)](./05-fifth-alteration-2023/no-06-state-legislature-and-judiciary-funds.md), [Sixth](./06-sixth-alteration-2026.md) |
+| [Section 124](../constitution/chapter-v.md#section-124) | [Sixth](./06-sixth-alteration-2026.md) |
+| [Section 129](../constitution/chapter-v.md#section-129) | [Sixth](./06-sixth-alteration-2026.md) |
 | [Section 131](../constitution/chapter-vi.md#section-131) | [Fourth (No. 27)](./04-fourth-alteration-2017/no-27-minimum-ages.md) |
 | [Section 132](../constitution/chapter-vi.md#section-132) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
 | [Section 134](../constitution/chapter-vi.md#section-134) | [Fourth (No. 9)](./04-fourth-alteration-2017/no-09-elections-and-party-deregistration.md) |
@@ -86,15 +94,26 @@ Lists the Acts applied so far, oldest first.
 | [Section 137](../constitution/chapter-vi.md#section-137) | [First](./01-first-alteration-2010.md), [Fourth (No. 16)](./04-fourth-alteration-2017/no-16-completing-another-term.md) |
 | [Section 145](../constitution/chapter-vi.md#section-145) | [First](./01-first-alteration-2010.md) |
 | [Section 147](../constitution/chapter-vi.md#section-147) | [Fifth (No. 23)](./05-fifth-alteration-2023/no-23-ministers-and-commissioners.md) |
+| [Section 153](../constitution/chapter-vi.md#section-153) | [Sixth](./06-sixth-alteration-2026.md) |
 | [Section 156](../constitution/chapter-vi.md#section-156) | [First](./01-first-alteration-2010.md) |
-| [Section 160](../constitution/chapter-vi.md#section-160) | [First](./01-first-alteration-2010.md) |
+| [Section 157](../constitution/chapter-vi.md#section-157) | [Sixth](./06-sixth-alteration-2026.md) |
+| [Section 158](../constitution/chapter-vi.md#section-158) | [Sixth](./06-sixth-alteration-2026.md) |
+| [Section 160](../constitution/chapter-vi.md#section-160) | [First](./01-first-alteration-2010.md), [Sixth](./06-sixth-alteration-2026.md) |
+| [Section 162](../constitution/chapter-vi.md#section-162) | [Sixth](./06-sixth-alteration-2026.md) |
 | [Section 178](../constitution/chapter-vi.md#section-178) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
 | [Section 179](../constitution/chapter-vi.md#section-179) | [Fourth (No. 9)](./04-fourth-alteration-2017/no-09-elections-and-party-deregistration.md) |
 | [Section 180](../constitution/chapter-vi.md#section-180) | [First](./01-first-alteration-2010.md) |
 | [Section 182](../constitution/chapter-vi.md#section-182) | [First](./01-first-alteration-2010.md), [Fourth (No. 16)](./04-fourth-alteration-2017/no-16-completing-another-term.md) |
 | [Section 190](../constitution/chapter-vi.md#section-190) | [First](./01-first-alteration-2010.md) |
 | [Section 192](../constitution/chapter-vi.md#section-192) | [Fifth (No. 23)](./05-fifth-alteration-2023/no-23-ministers-and-commissioners.md) |
+| [Section 197](../constitution/chapter-vi.md#section-197) | [Sixth](./06-sixth-alteration-2026.md) |
 | [Section 200](../constitution/chapter-vi.md#section-200) | [First](./01-first-alteration-2010.md) |
+| [Section 201](../constitution/chapter-vi.md#section-201) | [Sixth](./06-sixth-alteration-2026.md) |
+| [Section 202](../constitution/chapter-vi.md#section-202) | [Sixth](./06-sixth-alteration-2026.md) |
+| [Section 204](../constitution/chapter-vi.md#section-204) | [Sixth](./06-sixth-alteration-2026.md) |
+| [Section 214](../constitution/chapter-vi.md#section-214) | [Sixth](./06-sixth-alteration-2026.md) |
+| [Section 215](../constitution/chapter-vi.md#section-215) | [Sixth](./06-sixth-alteration-2026.md) |
+| [Section 216](../constitution/chapter-vi.md#section-216) | [Sixth](./06-sixth-alteration-2026.md) |
 | [Section 225A](../constitution/chapter-vi.md#section-225a) | [Fourth (No. 9)](./04-fourth-alteration-2017/no-09-elections-and-party-deregistration.md) |
 | [Section 228](../constitution/chapter-vi.md#section-228) | [First](./01-first-alteration-2010.md) |
 | [Section 229](../constitution/chapter-vi.md#section-229) | [First](./01-first-alteration-2010.md) |
@@ -120,9 +139,11 @@ Lists the Acts applied so far, oldest first.
 | [Section 295](../constitution/chapter-vii.md#section-295) | [Third](./03-third-alteration-2010.md) |
 | [Section 311](../constitution/chapter-viii.md#section-311) | [Fifth (No. 8)](./05-fifth-alteration-2023/no-08-first-sitting-of-legislatures.md) |
 | [Section 316](../constitution/chapter-viii.md#section-316) | [Third](./03-third-alteration-2010.md) |
-| [Section 318](../constitution/chapter-viii.md#section-318) | [Third](./03-third-alteration-2010.md) |
+| [Section 317A](../constitution/chapter-viii.md#section-317a) | [Sixth](./06-sixth-alteration-2026.md) |
+| [Section 318](../constitution/chapter-viii.md#section-318) | [Third](./03-third-alteration-2010.md), [Sixth](./06-sixth-alteration-2026.md) |
 | [First Schedule](../constitution/schedules.md#first-schedule) | [Fifth (No. 1)](./05-fifth-alteration-2023/no-01-afikpo-and-edda.md), [Fifth (No. 2)](./05-fifth-alteration-2023/no-02-ghari.md), [Fifth (No. 3)](./05-fifth-alteration-2023/no-03-yewa-north-and-south.md), [Fifth (No. 4)](./05-fifth-alteration-2023/no-04-atisbo.md), [Fifth (No. 5)](./05-fifth-alteration-2023/no-05-obio-akpor.md), [Fifth (No. 32)](./05-fifth-alteration-2023/no-32-federal-capital-territory-boundary.md) |
-| [Second Schedule](../constitution/schedules.md#second-schedule---legislative-powers) | [First](./01-first-alteration-2010.md), [Fifth (No. 15)](./05-fifth-alteration-2023/no-15-correctional-services.md), [Fifth (No. 16)](./05-fifth-alteration-2023/no-16-railways.md), [Fifth (No. 17)](./05-fifth-alteration-2023/no-17-electricity.md) |
-| [Third Schedule](../constitution/schedules.md#third-schedule) | [First](./01-first-alteration-2010.md), [Third](./03-third-alteration-2010.md), [Fifth (No. 12)](./05-fifth-alteration-2023/no-12-judicial-council-secretary.md), [Fifth (No. 38)](./05-fifth-alteration-2023/no-38-national-security-council.md), [Fifth (No. 6)](./05-fifth-alteration-2023/no-06-state-legislature-and-judiciary-funds.md) |
+| [Second Schedule](../constitution/schedules.md#second-schedule---legislative-powers) | [First](./01-first-alteration-2010.md), [Fifth (No. 15)](./05-fifth-alteration-2023/no-15-correctional-services.md), [Fifth (No. 16)](./05-fifth-alteration-2023/no-16-railways.md), [Fifth (No. 17)](./05-fifth-alteration-2023/no-17-electricity.md), [Sixth](./06-sixth-alteration-2026.md) |
+| [Third Schedule](../constitution/schedules.md#third-schedule) | [First](./01-first-alteration-2010.md), [Third](./03-third-alteration-2010.md), [Fifth (No. 12)](./05-fifth-alteration-2023/no-12-judicial-council-secretary.md), [Fifth (No. 38)](./05-fifth-alteration-2023/no-38-national-security-council.md), [Fifth (No. 6)](./05-fifth-alteration-2023/no-06-state-legislature-and-judiciary-funds.md), [Sixth](./06-sixth-alteration-2026.md) |
+| [Fifth Schedule](../constitution/schedules.md#fifth-schedule) | [Sixth](./06-sixth-alteration-2026.md) |
 | [Sixth Schedule](../constitution/schedules.md#sixth-schedule---election-tribunals) | [First](./01-first-alteration-2010.md), [Second](./02-second-alteration-2010.md) |
 | [Seventh Schedule](../constitution/schedules.md#seventh-schedule---oaths) | [Third](./03-third-alteration-2010.md) |

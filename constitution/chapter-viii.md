@@ -238,6 +238,40 @@ Any debt of the Federation or of a State which immediately before the date when 
 
 - (b) references in this section to `"former authority of the Federation"` and `"former authority of a state"` include references to the former Government of the Federation and the former government of a state, a local government authority or any person who exercised any authority on its behalf.
 
+#### Section 317A
+
+1. Upon the commencement of this Bill, the Nigeria Police Force established under section 214 of the Constitution before its alteration by this Bill shall continue as the Federal Police Service until restructured in accordance with this Constitution and an Act of the National Assembly.
+
+2. The person holding office as Inspector-General of Police and every person serving as a member of the Nigeria Police Force immediately before the commencement of this Bill shall continue in office as the Inspector-General of Police or as a member of the Federal Police Service, as the case may be, subject to this Constitution and any Act of the National Assembly.
+
+3. The Police Service Commission and the Nigeria Police Council existing immediately before the commencement of this Bill shall continue as the Federal Police Service Commission and the National Police Council respectively, subject to this Constitution and any Act of the National Assembly.
+
+4. The Federal Police Service shall continue to police every State until a State Police Service for that State commences operational policing in accordance with this Constitution and an Act of the National Assembly and shall continue thereafter to perform federal policing functions in that State.
+
+5. No existing State, local, community, vigilante, neighbourhood, traffic or other security outfit shall, by reason only of this Bill, become a State Police Service or exercise police powers or bear firearms unless authorised in accordance with this Constitution and an Act of the National Assembly.
+
+6. Existing laws, regulations, instruments and proceedings referring to the Nigeria Police Force, the Nigeria Police Council or the Police Service Commission shall, with necessary modifications and until amended or repealed, be construed as referring to the Federal Police Service, the National Police Council or the Federal Police Service Commission respectively.
+
+7. Subject to the express alterations made by this Bill and unless the context otherwise requires, the Principal Act, as altered by this Bill, is further altered wherever the following expressions occur, including in any heading, marginal note, Schedule or Arrangement of Sections, by substituting the corresponding expressions -
+
+- (a) "Nigeria Police Force", where the reference is to the police institution of the Federation, with "Federal Police Service";
+
+- (b) "the Force", where the expression is used as a reference to the Nigeria Police Force or the Federal Police Service, with "the Federal Police Service";
+
+- (c) "member of the Nigeria Police Force", "members of the Nigeria Police Force", "officer of the Nigeria Police Force", "officers of the Nigeria Police Force", "member of the Force", "members of the Force", "officer of the Force" or "officers of the Force", where the provision is of general application to police personnel, with "member of a police service", "members of a police service", "officer of a police service" or "officers of a police service", as the context requires;
+
+- (d) "office in the Nigeria Police Force" or "offices in the Nigeria Police Force", with "office in the Federal Police Service" or "offices in the Federal Police Service", as the context requires;
+
+- (e) "Police Service Commission", with "Federal Police Service Commission";
+
+- (f) "Chairman of the Police Service Commission", with "Chairman of the Federal Police Service Commission";
+
+- (g) "Chairman and members of the Police Service Commission", with "Chairman and members of the Federal Police Service Commission"; and
+
+- (h) "the Commission", where the expression is used as a reference to the Police Service Commission, with "the Federal Police Service Commission."
+
+> **Inserted by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
+
 ### Part IV - Interpretation, Citation and Commencement
 
 #### Section 318
@@ -272,6 +306,8 @@ Any debt of the Federation or of a State which immediately before the date when 
 
 `"federal character of Nigeria"` refers to the distinctive desire of the peoples of Nigeria to promote national unity, foster national loyalty and give every citizen of Nigeria a sense of belonging to the nation as expressed in [section 14 (3) and (4)](./chapter-ii.md#section-14) of this constitution;
 
+`"Federal Police Service"` means the police service established for the Federation under [section 214](./chapter-vi.md#section-214) of this Constitution;
+
 `"Federation"` means the Federal Republic of Nigeria;
 
 `"financial year"` means any period of twelve months beginning on the first day of January in any year or such other date as the National Assembly may prescribe;
@@ -298,11 +334,17 @@ Any debt of the Federation or of a State which immediately before the date when 
 
 `"National Assembly"` means the Senate and the House of Representatives established by this Constitution;
 
+`"national minimum standards"` means the minimum policing standards prescribed by an Act of the National Assembly pursuant to sections 214-216 of this Constitution;
+
 `"oath"` includes affirmation;
 
 `"Oath of Allegiance"` means Oath of Allegiance prescribed in the Seventh Schedule to this Constitution;
 
 `"office"` when used with reference to the validity of an election, means any office the appointment to which is by election under this Constitution;
+
+`"police powers"` includes powers of arrest, detention, search, seizure, criminal investigation, use of force, public order management, custody of suspects and enforcement of criminal law;
+
+`"police service"` means the Federal Police Service or a State Police Service established pursuant to this Constitution;
 
 `"population quota"` -
 
@@ -334,7 +376,7 @@ Any debt of the Federation or of a State which immediately before the date when 
 
 - (g) staff of any company or enterprise in which the Government of the Federation or its agency owns controlling shares or interest; and
 
-- (h) members or officers of the armed forces of the Federation or the Nigeria Police Force or other government security agencies established by law;
+- (h) members or officers of the armed forces of the Federation or the Federal Police Service or other government security agencies established by law;
 
 `"public service of a State"` means the service of the State in any capacity in respect of the Government of the State and includes service as:
 
@@ -351,6 +393,8 @@ Any debt of the Federation or of a State which immediately before the date when 
 - (f) staff of any educational institution established or financed principally by a government of a State; and
 
 - (g) staff of any company or enterprise in which the government of a State or its agency holds controlling shares or interest;
+
+- (h) members and staff of a State Police Service and of a State Police Service Commission established for the State;
 
 `"School Certificate or its equivalent"` means -
 
@@ -378,13 +422,17 @@ Any debt of the Federation or of a State which immediately before the date when 
 
 `"State"` when used otherwise than in relation to one of the component parts of the Federation, includes government.
 
+`"State Police Service"` means a police service established for a State by a Law of the House of Assembly pursuant to [section 214](./chapter-vi.md#section-214) of this Constitution;
+
+`"State Police Service Commission"` means a body established for a State pursuant to section 197 and Part II of the Third Schedule to this Constitution.
+
 2. Wherever it is provided that any authority or person has power to make, recommend or approve an appointment to an office, such power shall be construed as including the power to make, recommend or approve a person for such appointment, whether on promotion or otherwise, or to act in any such office.
 
 3. In this Constitution, references to a person holding an office shall include references to a person acting in such office.
 
 4. The Interpretation Act shall apply for the purpose of interpreting the provisions of this Constitution.
 
-> **Altered by:** [Third Alteration, 2010](../amendments/03-third-alteration-2010.md)
+> **Altered by:** [Third Alteration, 2010](../amendments/03-third-alteration-2010.md), [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 #### Section 319
 

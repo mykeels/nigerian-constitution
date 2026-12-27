@@ -506,13 +506,13 @@ The Executive
 
 213. [National Population census](./constitution/chapter-vi.md#section-213)
 
-#### B - Nigeria Police Force
+#### B - Federal and State Police Services
 
-214. [Establishment of Nigeria Police Force](./constitution/chapter-vi.md#section-214)
+214. [Federal and State Police Services](./constitution/chapter-vi.md#section-214)
 
-215. [Appointment of Inspector-General and control of Nigeria Police Force](./constitution/chapter-vi.md#section-215)
+215. [Appointment, command, directions and tenure](./constitution/chapter-vi.md#section-215)
 
-216. [Delegation of powers to the Inspector-General of Police](./constitution/chapter-vi.md#section-216)
+216. [National policing standards, oversight and accountability](./constitution/chapter-vi.md#section-216)
 
 #### C - Armed Forces of the Federation
 
@@ -776,6 +776,8 @@ Federal Capital Territory, Abuja and General Supplementary Provisions
 
 317. [Succession to property, rights, liabilities and obligations.](./constitution/chapter-viii.md#section-317)
 
+317A. [Transitional and savings provisions](./constitution/chapter-viii.md#section-317a)
+
 ### Part IV - Interpretation, Citation and Commencement
 
 318. [Interpretation](./constitution/chapter-viii.md#section-318)
@@ -826,9 +828,9 @@ Part I - Federal Executive Bodies
 
 - National Security Council
 
-- Nigeria Police Council
+- National Police Council
 
-- Police Service Commission
+- Federal Police Service Commission
 
 - Revenue Mobilisation Allocation and Fiscal Commission.
 
@@ -840,7 +842,9 @@ Part II - State Bodies
 
 - State Independent Electoral Commission
 
-- State Judicial Service Commission.
+- State Judicial Service Commission
+
+- State Police Service Commission.
 
 Part III - Federal Capital Territory, Abuja Executive Body
 
