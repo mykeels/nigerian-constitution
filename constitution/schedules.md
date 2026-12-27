@@ -32,7 +32,7 @@
 | Lagos | Agege, Ajeromi-Ifelodun, Alimosho, Amuwo-Odofin, Apapa, Badagry, Epe, Eti-Osa, Ibeju/Lekki, Ifako-Ijaye, Ikeja, Ikorodu, Kosofe, Lagos Island, Lagos Mainland, Mushin, Ojo, Oshodi-Isolo, Shomolu, Surulere. | Ikeja |
 | Nasarawa | Akwanga, Awe, Doma, Karu, Keana, Keffi, Kokona, Lafia, Nasarawa, Nasarawa-Eggon, Obi, Toto, Wamba. | Lafia |
 | Niger | Agaie, Agwara, Bida, Borgu, Bosso, Chanchaga, Edati, Gbako, Gurara, Katcha, Kontagora, Lapai, Lavun, Magama, Mariga, Mashegu, Mokwa, Muya, Paikoro, Rafi, Rijau, Shiroro, Suleja, Tafa, Wushishi. | Minna |
-| Ogun | Abeokuta North, Abeokuta South, Ado-Odo/Ota, Egbado North, Egbado South, Ewekoro, Ifo, Ijebu East, Ijebu North, Ijebu North East, Ijebu Ode, Ikenne, Imeko-Afon, Ipokia, Obafemi-Owode, Ogun Waterside, Odeda, Odogbolu, Remo North, Shagamu. | Abeokuta |
+| Ogun | Abeokuta North, Abeokuta South, Ado-Odo/Ota, Yewa North, Yewa South, Ewekoro, Ifo, Ijebu East, Ijebu North, Ijebu North East, Ijebu Ode, Ikenne, Imeko-Afon, Ipokia, Obafemi-Owode, Ogun Waterside, Odeda, Odogbolu, Remo North, Shagamu. | Abeokuta |
 | Ondo | Akoko North East, Akoko North West, Akoko South East, Akoko South West, Akure North, Akure South, Ese-Odo, Idanre, Ifedore, Ilaje, Ile-Oluji-Okeigbo, Irele, Odigbo, Okitipupa, Ondo East, Ondo West, Ose, Owo. | Akure |
 | Osun | Aiyedade, Aiyedire, Atakumosa East, Atakumosa West, Boluwaduro, Boripe, Ede North, Ede South, Egbedore, Ejigbo, Ife Central, Ife East, Ife North, Ife South, Ifedayo, Ifelodun, Ila, Ilesha East, Ilesha West, Irepodun, Irewole, Isokan, Iwo, Obokun, Odo-Otin, Ola-Oluwa, Olorunda, Oriade, Orolu, Osogbo. | Oshogbo |
 | Oyo | Afijio, Akinyele, Atiba, Atigbo, Egbeda, Ibadan Central, Ibadan North, Ibadan North West, Ibadan South East, Ibadan South West, Ibarapa Central, Ibarapa East, Ibarapa North, Ido, Irepo, Iseyin, Itesiwaju, Iwajowa, Kajola, Lagelu Ogbomosho North, Ogbmosho South, Ogo Oluwa, Olorunsogo, Oluyole, Ona-Ara, Orelope, Ori Ire, Oyo East, Oyo West, Saki East, Saki West, Surulere. | Ibadan |
@@ -43,7 +43,7 @@
 | Yobe | Bade, Bursari, Damaturu, Fika, Fune, Geidam, Gujba, Gulani, Jakusko, Karasuwa, Karawa, Machina, Nangere, Nguru Potiskum, Tarmua, Yunusari, Yusufari. | Damaturu |
 | Zamfara | Anka, Bakura, Birnin Magaji, Bukkuyum, Bungudu, Gummi, Gusau, Kaura, Namoda, Maradun, Maru, Shinkafi, Talata Mafara. Tsafe, Zurmi. | Gusau |
 
-> **Altered by:** [Fifth Alteration (No. 1), 2023](../amendments/05-fifth-alteration-2023/no-01-afikpo-and-edda.md), [Fifth Alteration (No. 2), 2023](../amendments/05-fifth-alteration-2023/no-02-ghari.md)
+> **Altered by:** [Fifth Alteration (No. 1), 2023](../amendments/05-fifth-alteration-2023/no-01-afikpo-and-edda.md), [Fifth Alteration (No. 2), 2023](../amendments/05-fifth-alteration-2023/no-02-ghari.md), [Fifth Alteration (No. 3), 2023](../amendments/05-fifth-alteration-2023/no-03-yewa-north-and-south.md)
 
 ### Part II
 

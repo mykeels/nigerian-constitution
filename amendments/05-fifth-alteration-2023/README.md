@@ -6,5 +6,6 @@ The Fifth Alteration is a set of 18 separate Acts, each with its own number. The
 | --- | --- | --- | --- |
 | [No. 1](./no-01-afikpo-and-edda.md) | 3 March 2023 | Renames Afikpo North and Afikpo South | First Schedule |
 | [No. 2](./no-02-ghari.md) | 3 March 2023 | Renames Kunchi | First Schedule |
+| [No. 3](./no-03-yewa-north-and-south.md) | 3 March 2023 | Renames Egbado North and Egbado South | First Schedule |
 
 President Buhari signed Nos. 1 to 34. The gazetted Acts give 3 March 2023 as both the signing date and the date they took effect. The [PLAC factsheet](https://placng.org/i/wp-content/uploads/2024/03/Outcome-of-the-Constitution-Review-Process-in-the-9th-National-Assembly-2019-2023-1.pdf) says 17 March 2023; this repository follows the Acts. President Tinubu signed Nos. 37 and 38.
