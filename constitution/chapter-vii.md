@@ -436,9 +436,11 @@ Provided that nothing in this subsection shall preclude the National Industrial 
 
 1. Subject to the provisions of any Act of the National Assembly, the President of the National Industrial Court may make rules for regulating the practice and procedure of the National Industrial Court.
 
-2. For the purpose of exercising its criminal jurisdiction, the provisions of the Criminal Code, Penal Code, Criminal Procedure Act, Criminal Procedure Code or Evidence Act shall apply.
+2. *(deleted)*
 
 > **Inserted by:** [Third Alteration, 2010](../amendments/03-third-alteration-2010.md)
+>
+> **Altered by:** [Fifth Alteration (No. 9), 2023](../amendments/05-fifth-alteration-2023/no-09-industrial-court-criminal-codes.md)
 
 #### Section 255
 
