@@ -810,19 +810,21 @@ Subject to the provisions of any law made by the House of Assembly of the State,
 
 #### Section 291
 
-1. A judicial officer appointed to the Supreme Court or the Court of Appeal may retire when he attains the age of sixty-five years and he shall cease to hold office when he attains the age of seventy years.
+1. A judicial officer appointed to any of the superior courts of record specified in [section 6(5)](./chapter-i.md#section-6) of this Constitution may retire when he attains the age of sixty-five years and he shall cease to hold office when he attains the age of seventy years.
 
-2. A judicial officer appointed to any other court, other than those specified in subsection (1) of this section may retire when he attains the age of sixty years and he shall cease to hold office when he attains the age of sixty-five years.
+2. Any person who has held office as a judicial officer of a superior court of record -
 
-3. Any person who has held office as a judicial officer -
+- (a) for a period of not less than ten years shall, if he retires at or after the age of sixty-five years, be entitled to pension for life at a rate equivalent to his last annual salary and all allowances in addition to any other retirement benefit to which he may be entitled;
 
-- (a) for a period of not less than fifteen years shall, if he retires at or after the age of sixty-five years in the case of the Chief Justice of Nigeria, a Justice of the Supreme Court, the President of the court of Appeal or a Justice of the Court of Appeal or at or after the age of sixty years in any other case, be entitled to pension for life at a rate equivalent to his last annual salary and all his allowances in addition to any other retirement benefits to which he may be entitled;
+- (b) for a period of less than ten years shall, if he retires at or after the age of sixty-five years, be entitled for pension for life at a rate as in paragraph (a) of this subsection pro-rata the number of years he served as a judicial officer in relation to the period of ten years, and all allowances in addition to other retirement benefits to which he may be entitled under his terms and conditions of service; and
 
-- (b) for a period of less than fifteen years shall, if he retires at or after the age of sixty-five years or sixty years, as the case may be, be entitled to pension for life at a rate as in paragraph (a) of this subsection pro rata the number of years he served as a judicial officer in relation to the period of fifteen years, and all his allowances in addition to other retirement benefits to which he may be entitled under his terms and conditions of service; and
+- (c) in any other case, shall be entitled to such pension and other retirement benefits as may be regulated by an Act of the National Assembly.
 
-- (c) in any case, shall be entitled to such pension and other retirement benefits as may be regulated by an Act of the National Assembly or by a Law of a House of Assembly of a State.
+3. All pensions, allowances and other retirement benefits to which a judicial officer may be entitled, shall be a charge upon the Consolidated Revenue Fund of the Federation and shall be paid directly by the National Judicial Council.
 
-4. Nothing in this section or elsewhere in this Constitution shall preclude the application of the provisions of any other law that provides for pensions, gratuities and other retirement benefits for persons in the public service of the Federation or a State.
+4. Subject to the provisions of this section of the Constitution, the provisions of any other law that provides for pensions, gratuities and other retirement benefits for persons in the Public Service of the Federation or of a State shall apply.
+
+> **Substituted by:** [Fifth Alteration (No. 37), 2023](../amendments/05-fifth-alteration-2023/no-37-judges-retirement-age.md)
 
 #### Section 292
 
