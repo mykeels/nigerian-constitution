@@ -188,7 +188,9 @@ Area Councils
 
 54. Quarantine
 
-55. Railways
+55. *(deleted)*
+
+> **Altered by:** [Fifth Alteration (No. 16), 2023](../amendments/05-fifth-alteration-2023/no-16-railways.md)
 
 56. Formation and regulation of political parties
 
@@ -359,6 +361,20 @@ the National Assembly may, subject to such conditions as it may prescribe, provi
 20. For the purposes of the foregoing paragraphs of this item, the word
 
 "agricultural" includes fishery.
+
+20A. Railways
+
+(1) The National Assembly may make laws for the Federation or any part thereof with respect to -
+
+- (a) construction and maintenance of inter-state railway tracks and infrastructures;
+
+- (b) establishment of a national railway agency for the regulation of railway operations throughout the Federation; and
+
+- (c) establishment and maintenance of a national railway carrier for inter-state transportation throughout the Federation.
+
+(2) A House of Assembly of a State may make laws for the State with respect to the establishment, operation and maintenance of a State railway carrier within the State including the construction and maintenance of railway tracks and infrastructures within the State.
+
+> **Inserted by:** [Fifth Alteration (No. 16), 2023](../amendments/05-fifth-alteration-2023/no-16-railways.md)
 
 21. The National Assembly may make laws to regulate or co-ordinate scientific and technological research throughout the Federation.
 
