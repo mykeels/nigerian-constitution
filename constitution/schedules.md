@@ -670,9 +670,11 @@ Provided that the five members shall sit in the Council only for the purposes of
 
 - (i) deal with all other matters relating to broad issues of policy and administration.
 
-22. The Secretary of the Council shall be appointed by the National Judicial Council on the recommendation of the Federal Judicial Service Commission and shall be a legal practitioner.
+22. The Secretary of the Council shall be appointed by the National Judicial Council on the recommendation of the Federal Judicial Service Commission and shall be a legal practitioner of at least fifteen years post call experience.
 
 > **Altered by:** [Third Alteration, 2010](../amendments/03-third-alteration-2010.md)
+>
+> **Substituted by:** [Fifth Alteration (No. 12), 2023](../amendments/05-fifth-alteration-2023/no-12-judicial-council-secretary.md)
 
 ### J - National Population Commission
 
