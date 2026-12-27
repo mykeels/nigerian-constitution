@@ -774,7 +774,9 @@ Provided that any revenue formula which has been accepted by an Act of the Natio
 
 - (e) discharge such other functions as are conferred on the Commission by this Constitution or any Act of the National Assembly.
 
-## Part II - State's Executive Bodies (Established by section 197)
+## Part II - State Bodies
+
+> **Altered by:** [Fifth Alteration (No. 6), 2023](../amendments/05-fifth-alteration-2023/no-06-state-legislature-and-judiciary-funds.md)
 
 ### A - State Civil Service Commission
 
@@ -791,6 +793,12 @@ Provided that any revenue formula which has been accepted by an Act of the Natio
 - (b) dismiss and exercise disciplinary control over persons holding such offices.
 
 2. The Commission shall not exercise any of its powers under sub-paragraph (1) of this paragraph in respect of such offices of heads of divisions of Ministries or of departments of the Government of the State as may from time to time be designated by an order made by the Governor except after consultation with the Head of the Civil Service of the State.
+
+### AA - State House of Assembly Service Commission
+
+1A. The composition, tenure, structure, finance, functions, powers, and other proceedings of the Commission shall be as prescribed by a Law of the House of Assembly of the State.
+
+> **Inserted by:** [Fifth Alteration (No. 6), 2023](../amendments/05-fifth-alteration-2023/no-06-state-legislature-and-judiciary-funds.md)
 
 ### B - State Independent Electoral Commission
 
