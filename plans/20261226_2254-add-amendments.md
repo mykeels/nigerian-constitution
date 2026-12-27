@@ -97,7 +97,7 @@ Commit format: `amend: First Alteration Act, 2010`. Commits keep their real date
 
 **First Alteration, 2010** (tag `first-alteration`)
 
-- [ ] Sections 66, 69, 75, 76, 81, 84, 107, 110, 116, 132, 135, 137, 145, 156, 160, 178, 180, 182, 190, 200, 228, 229, 233, 239, 246, 251, 272, 285; Second, Third and Sixth Schedules
+- [x] Sections 66, 69, 75, 76, 81, 84, 107, 110, 116, 132, 135, 137, 145, 156, 160, 178, 180, 182, 190, 200, 228, 229, 233, 239, 246, 251, 272, 285; Second, Third and Sixth Schedules
 
 **Second Alteration, 2010** (tag `second-alteration`)
 

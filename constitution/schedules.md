@@ -186,7 +186,9 @@ Area Councils
 
 55. Railways
 
-56. Regulation of political parties
+56. Formation and regulation of political parties
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 57. Service and execution in a State of the civil and criminal processes, judgements, decrees, orders and other decisions of any court of law outside Nigeria or any court of law in Nigeria other than a court of law established by the House of Assembly of that State.
 
@@ -532,15 +534,23 @@ The terms and conditions of service of the staff of the Code of Conduct Bureau s
 
 - (a) a Chairman, who shall be the Chief Electoral Commissioner; and
 
-- (b) twelve other members to be known as National Electoral Commissioners, who shall be persons of unquestionable integrity and not less than fifty years and forty years of age, respectively.
+- (b) twelve other members to be known as National Electoral Commissioners.
 
-- (2) There shall be for each State of the Federation and the Federal Capital Territory, Abuja, a Resident Electoral Commissioner who shall -
+- (2) A member of the Commission shall -
 
-- (a) be appointed by the President;
+- (a) be non-partisan and a person of unquestionable integrity; and
 
-- (b) be persons of unquestionable integrity;
+- (b) be not less than 40 years of age in the case of the Chairman and not less than 35 years of age in the case of the National Commissioners.
 
-- (c) not be less than forty years of age.
+- (3) There shall be for each State of the Federation and the Federal Capital Territory, Abuja, a Resident Electoral Commissioner who shall -
+
+- (a) be appointed by the President subject to confirmation by the Senate;
+
+- (b) be a person of unquestionable integrity and shall not be a member of any political party; and
+
+- (c) not be less than 35 years of age.
+
+> **Substituted by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 15. The Commission shall have power to -
 
@@ -548,7 +558,7 @@ The terms and conditions of service of the staff of the Code of Conduct Bureau s
 
 - (b) register political parties in accordance with the provisions of this Constitution and an Act of the National Assembly;
 
-- (c) monitor the organisation and operation of the political parties, including their finances;
+- (c) monitor the organisation and operation of the political parties, including their finances, conventions, congresses and party primaries;
 
 - (d) arrange for the annual examination and auditing of the funds and accounts of political parties, and publish a report on such examination and audit for public information;
 
@@ -561,6 +571,8 @@ The terms and conditions of service of the staff of the Code of Conduct Bureau s
 - (h) delegate any of its powers to any Resident Electoral Commissioner; and
 
 - (i) carry out such other functions as may be conferred upon it by an Act of the National Assembly.
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 ### G - National Defence Council
 
@@ -1078,21 +1090,15 @@ Provided that the head of a public corporation or of a university or other paras
 
 ## Sixth Schedule - Election Tribunals
 
-### A-National Assembly Election Tribunal
+### A - National and State Houses of Assembly Election Tribunals
 
-1. (1) A National Assembly Election Tribunal shall consist of a Chairman and four other members.
+1. (1) A National and State Houses of Assembly Election Tribunal shall consist of a Chairman and four other members.
 
-- (2) The Chairman shall be a Judge of a High Court and the four other members shall be appointed from among Judges of a High Court, Kadis of a Sharia Court of Appeal, Judges of a Customary Court of Appeal or other members of the judiciary not below the rank of a Chief Magistrate.
-
-- (3) The Chairman and other members shall be appointed by the President of the Court of Appeal in consultation with the Chief Judge of the State, the Grand Kadi of the Sharia Court of Appeal of the State or the President of the Customary Court of Appeal of the State, as the case may be.
-
-### B - Governorship and Legislative House Election Tribunal
-
-2. (1) A Governorship and Legislative Houses Election Tribunal shall consist of a Chairman and four other members.
-
-- (2) The Chairman shall be a Judge of a High Court and the four other members shall be appointed from among Judges of a High Court, Kadis of a Sharia Court of Appeal, Judges of a Customary Court of Appeal or members of the judiciary not below the rank of a Chief Magistrate.
+- (2) The Chairman shall be a Judge of a High Court and the two other members shall be appointed from among Judges of a High Court, Kadis of a Sharia Court of Appeal, Judges of a Customary Court of Appeal or other members of the judiciary not below the rank of a Chief Magistrate.
 
 - (3) The Chairman and other members shall be appointed by the President of the Court of Appeal in consultation with the Chief Judge of the State, the Grand Kadi of the Sharia Court of Appeal of the State or the President of the Customary Court of Appeal of the State, as the case may be.
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 ## Seventh Schedule - Oaths
 

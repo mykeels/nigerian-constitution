@@ -24,15 +24,17 @@ A person shall be qualified for election to the office of the President if -
 
 #### Section 132
 
-1. An election to the office of President shall be held on a date to be appointed by the Independent National Electoral Commission
+1. An election to the office of President shall be held on a date to be appointed by the Independent National Electoral Commission in accordance with the Electoral Act
 
-2. An election to the said office shall be held on a date not earlier than sixty days and not later than thirty days before the expiration of the term of office of the last holder of that office
+2. An election to the said office shall be held on a date not earlier than one hundred and fifty days and not later than one hundred and twenty days before the expiration of the term of office of the last holder of that office
 
 3. Where in an election to the office of President one of the two or more candidates nominated for the election is the only candidate after the close of nomination, by reason of the disqualification, withdrawal, incapacitation, disappearance or death of the other candidates, the Independent National Electoral Commission shall extend the time for nomination
 
 4. For the purpose of an election to the office of President, the whole of the Federation shall be regarded as one constituency
 
 5. Every person who is registered to vote at an election of a member of a legislative house shall be entitled to vote at an election to the office of President
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 133
 
@@ -88,7 +90,11 @@ but where the only candidate fails to be elected in accordance with this section
 
 - (b) in any other case, the person last elected to that office under this Constitution took the Oath of Allegiance and oath of office or would, but for his death, have taken such Oaths
 
+2A. In the determination of the four year term, where a re-run election has taken place and the person earlier sworn in wins the re-run election, the time spent in the office before the date the election was annulled, shall be taken into account
+
 3. If the Federation is at war in which the territory of Nigeria is physically involved and the President considers that it is not practicable to hold elections, the National Assembly may by resolution extend the period of four years mentioned in subsection (2) of this section from time to time; but no such extension shall exceed a period of six months at any one time
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 136
 
@@ -114,7 +120,7 @@ but where the only candidate fails to be elected in accordance with this section
 
 - (h) he is a member of any secret society; or
 
-- (i) he has been indicted for embezzlement or fraud by a Judicial Commission of Inquiry or an Administrative Panel of Inquiry or a Tribunal set up under the Tribunals of Inquiry Act, a Tribunals of Inquiry Law or any other law by the Federal or State Government which indictment has been accepted by the Federal or State Government, respectively; or
+- (i) *(deleted)*
 
 - (j) he has presented a forged certificate to the Independent National Electoral Commission
 
@@ -127,6 +133,8 @@ but where the only candidate fails to be elected in accordance with this section
 - (c) sentenced to death or imprisonment; or
 
 - (d) adjudged or declared bankrupt, any appeal against the decision is pending in any court of law in accordance with any law in force in Nigeria, subsection (1) of this section shall not apply during a period beginning from the date when such appeal is lodged and ending on the date when the appeal is finally determined or, as the case may be, the appeal lapses or is abandoned, whichever is earlier
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 138
 
@@ -218,7 +226,11 @@ There shall be for the Federation a Vice-President
 
 #### Section 145
 
-Whenever the President transmits to the President of the Senate and the Speaker of the House of Representatives a written declaration that he is proceeding on vacation or that he is otherwise unable to discharge the functions of his office, until he transmits to them a written declaration to the contrary such functions shall be discharged by the Vice-President as Acting President
+1. Whenever the President is proceeding on vacation or is otherwise unable to discharge the functions of his office, he shall transmit a written declaration to the President of the Senate and the Speaker of the House of Representatives to that effect, and until he transmits to them a written declaration to the contrary, the Vice-President shall perform the functions of the President as Acting President
+
+2. In the event that the President is unable or fails to transmit the written declaration mentioned in subsection (1) of this section within 21 days, the National Assembly shall, by a resolution made by a simple majority of the vote of each House of the National Assembly, mandate the Vice-President to perform the functions of the office of the President as Acting President until the President transmits a letter to the President of the Senate and Speaker of the House of Representatives that he is now available to resume his functions as President
+
+> **Substituted by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 146
 
@@ -342,13 +354,15 @@ A person appointed as Special Adviser under [section 151](#section-151) of this 
 
 1. No person shall be qualified for appointment as a member of any of the bodies aforesaid if -
 
-- (a) he is not qualified or if he is disqualified for election as a member of the House of Representatives;
+- (a) he is not qualified or if he is disqualified for election as a member of the House of Representatives, provided that a member of any of these bodies shall not be required to belong to a political party, and in the case of the Independent National Electoral Commission, he shall not be a member of a political party;
 
 - (b) within the preceding ten years, he has been removed as a member of any of the bodies or as the holder of any other office on the ground of misconduct
 
 2. any person employed in the public service of the Federation shall not be disqualified for appointment as Chairman or member of any of such bodies: Provided that where such person has been duly appointed he shall, on his appointment, be deemed to have resigned his former office as from the date of the appointment
 
 3. No person shall be qualified for appointment to any of the bodies aforesaid if, having previously been appointed as a member otherwise than as an ex officio member of that body, he has been re-appointed for a further term as a member of the same body
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 157
 
@@ -384,9 +398,11 @@ A person appointed as Special Adviser under [section 151](#section-151) of this 
 
 #### Section 160
 
-1. Subject to subsection (2) of this section, any of the bodies may, with the approval of the President, by rules or otherwise regulate its own procedure or confer powers and impose duties on any officer or authority for the purpose of discharging its functions
+1. Subject to subsection (2) of this section, any of the bodies may, with the approval of the President, by rules or otherwise regulate its own procedure or confer powers and impose duties on any officer or authority for the purpose of discharging its functions, provided that in the case of the Independent National Electoral Commission, its powers to make its own rules or otherwise regulate its own procedure shall not be subject to the approval or control of the President
 
 2. In the exercise of any powers under subsection (1) of this section, any such body shall not confer powers or impose duties on any officer or authorities of a State except with the approval of the Governor of the State
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 161
 
@@ -550,15 +566,17 @@ A person shall be qualified for election to the office of Governor of a State if
 
 #### Section 178
 
-1. An election to the office of Governor of a State shall be held on a date to be appointed by the Independent National Electoral Commission
+1. An election to the office of Governor of a State shall be held on a date to be appointed by the Independent National Electoral Commission in accordance with the Electoral Act
 
-2. An election to the office of Governor of a State shall be held on a date not earlier than sixty days and not later than thirty days before the expiration of the term of office of the last holder of that office
+2. An election to the office of Governor of a State shall be held on a date not earlier than one hundred and fifty days and not later than one hundred and twenty days before the expiration of the term of office of the last holder of that office
 
 3. Where in an election to the office of Governor of a State one of the two or more candidates nominated for the election is the only candidate after the close of nomination, by reason of the disqualification, withdrawal, incapacitation, disappearance or death of the other candidates, the Independent National Electoral Commission shall extend the time for nomination
 
 4. For the purpose of an election under this section a State shall be regarded as one constituency
 
 5. Every person who is registered to vote at an election of a member of a legislative house shall be entitled to vote at an election to the office of Governor of a State
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 179
 
@@ -606,7 +624,11 @@ A person shall be qualified for election to the office of Governor of a State if
 
 - (b) the person last elected to that office took the Oath of Allegiance and oath of office or would, but for his death, have taken such oaths
 
+2A. In the determination of the four year term, where a re-run election has taken place and the person earlier sworn in wins the re-run election, the time spent in office before the date the election was annulled, shall be taken into account
+
 3. If the Federation is at war in which the territory of Nigeria is physically involved and the President considers that it is not practicable to hold elections, the National Assembly may by resolution extend the period of four years mentioned in subsection (2) of this section from time to time, but no such extension shall exceed a period of six months at any one time
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 181
 
@@ -634,7 +656,7 @@ A person shall be qualified for election to the office of Governor of a State if
 
 - (h) he is a member of any secret society; or
 
-- (i) he has been indicted for embezzlement or fraud by a Judicial Commission of Inquiry or an Administrative Panel of Inquiry or a Tribunal set up under the Tribunals of Inquiry Act, a Tribunals of Inquiry Law or any other law by the Federal or State Government which indictment has been accepted by the Federal or State Government; or
+- (i) *(deleted)*
 
 - (j) he has presented a forged certificate to the independent National Electoral Commission
 
@@ -647,6 +669,8 @@ A person shall be qualified for election to the office of Governor of a State if
 - (c) sentenced to death or imprisonment; or
 
 - (d) adjudged or declared bankrupt, an appeal against the decision is pending in any court of law in accordance with any law in force in Nigeria, subsection (1) of this section shall not apply during a period beginning from the date when such appeal is lodged and ending on the date when the appeal is finally determined or, as the case may be, the appeal lapses or is abandoned, whichever is earlier
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 183
 
@@ -736,7 +760,11 @@ the speaker of the House of Assembly shall, within seven days of the receipt of 
 
 #### Section 190
 
-Whenever the Governor transmits to the Speaker of the House of Assembly a written declaration that he is proceeding on vacation or that he is otherwise unable to discharge the functions of his office, until he transmits to the Speaker of the House of Assembly a written declaration to the contrary such functions shall be discharged by the Deputy Governor as Acting Governor
+1. Whenever the Governor is proceeding on vacation or is otherwise unable to discharge the functions of his office, he shall transmit a written declaration to the Speaker of the House of Assembly to that effect, and until he transmits to the Speaker of the House of Assembly a written declaration to the contrary, the Deputy Governor shall perform the functions of the Governor as Acting Governor
+
+2. In the event that the Governor is unable or fails to transmit the written declaration mentioned in subsection (1) of this section within 21 days, the House of Assembly shall, by a resolution made by a simple majority of the vote of the House, mandate the Deputy Governor to perform the functions of the office of the Governor as Acting Governor, until the Governor transmits a letter to the Speaker that he is now available to resume his functions as Governor
+
+> **Substituted by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 191
 
@@ -828,13 +856,15 @@ Except in the case of ex-officio members or where other provisions are made in t
 
 1. No person shall be qualified for appointment as a member of any of the bodies aforesaid if -
 
-- (a) he is not qualified or if he is disqualified for election as a member of a House of Assembly;
+- (a) he is not qualified or if he is disqualified for election as a member of a House of Assembly, provided that a member of any of the said bodies shall not be required to belong to a political party and, in the case of the State Independent Electoral Commission, he shall not be a member of a political party;
 
 - (b) he has within the preceding ten years, been removed as a member of any of the bodies or as the holder of any other office on the ground of misconduct
 
 2. Any person employed in the public service of a State shall not be disqualified for appointment as Chairman or member of any of such bodies provided that where such a person has been duly appointed, he shall on his appointment be deemed to have resigned his former office as from the date of the appointment
 
 3. No person shall be qualified for appointment to any of the bodies aforesaid, if, having previously been appointed as a member otherwise than as an ex officio member of that body, he has been re-appointed for a further term as a member of the same body
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 201
 
@@ -1112,14 +1142,18 @@ No person or association shall retain, organise, train or equip any person or gr
 
 The National Assembly may by law provide -
 
-- (a) for the punishment of any person involved in the management or control of any political party found after due inquiry to have contravened any of the provisions of [sections 221](#section-221), [225(3)](#section-225) and [227](#section-227) of this Constitution;
+- (a) guidelines and rules to ensure internal democracy within political parties, including making laws for the conduct of party primaries, party congresses and party conventions; and
 
-- (b) for the disqualification of any persons from holding public office on the ground that he knowingly aids or abets a political party in contravening [section 225(3)](#section-225) of this Constitution;
+- (b) the conferment on the Independent National Electoral Commission of powers as may appear to the National Assembly to be necessary or desirable for the purpose of enabling the Commission more effectively to ensure that political parties observe the practices of internal democracy, including the fair and transparent conduct of party primaries, party congresses and party conventions;
 
 - (c) for an annual grant to the Independent National Electoral Commission for disbursement to political parties on a fair and equitable basis to assist them in the discharge of their functions; and
 
 - (d) for the conferment on the Commission of other powers as may appear to the National Assembly to be necessary or desirable for the purpose of enabling the Commission more effectively to ensure that political parties observe the provisions of this part of this chapter
 
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
+
 #### Section 229
 
-In this Part of this chapter, unless the context otherwise requires - `"association"` means any body of persons corporate or unincorporate who agree to act together for any common purpose, and includes an association formed for any ethnic, social, cultural, occupational or religious purpose; and `"political party"` includes any association whose activities include canvassing for votes in support of a candidate for election to the office of President, Vice-President, Governor, Deputy Governor or membership of a legislative house or of a local government council.
+In this Part of this chapter, unless the context otherwise requires - `"political party"` includes any association whose activities include canvassing for votes in support of a candidate for election to the office of President, Vice-President, Governor, Deputy Governor or membership of a legislative house or of a local government council.
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)

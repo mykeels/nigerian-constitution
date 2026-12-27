@@ -846,9 +846,7 @@ Part II - Public Officers for the Purposes of the Code of Conduct
 
 - Election Tribunals
 
-- National Assembly Election Tribunal
-
-- Governorship and Legislative Houses Election tribunal
+- National and State Houses of Assembly Election Tribunals
 
 ### [Seventh Schedule](./constitution/schedules.md#seventh-schedule---oaths)
 

@@ -50,11 +50,11 @@ Provided that no original jurisdiction shall be conferred upon the Supreme Court
 
 - (e) decisions on any question -
 
-  - (i) whether any person has been validly elected to the office of President or Vice-President under this Constitution,
+  - (i) whether any person has been validly elected to the office of President, Vice-President, Governor or Deputy Governor under this Constitution,
 
-  - (ii) whether the term of office of President or Vice-President has ceased,
+  - (ii) whether the term of office of President, Vice-President, Governor or Deputy Governor has ceased,
 
-  - (iii) whether the office of President or Vice-President has become vacant; and
+  - (iii) whether the office of President, Vice-President, Governor or Deputy Governor has become vacant; and
 
 - (f) such other cases as may be prescribed by an Act of the National Assembly
 
@@ -65,6 +65,8 @@ Provided that no original jurisdiction shall be conferred upon the Supreme Court
 5. Any right of appeal to the supreme Court from the decisions of the Court of Appeal conferred by this section shall be exercisable in the Case of civil proceedings at the instance of a party thereto, or with the leave of the Court of Appeal or the Supreme Court at the instance of an person having an interest in the matter, and in the case of criminal proceedings at the instance of an accused person, or subject to the provisions of this Constitution and any powers conferred upon the Attorney-General of the Federation or the Attorney-General of a state to take over and continue or to discontinue such proceedings, at the instance of such other authorities or persons as may be prescribed
 
 6. Any right of appeal to the Supreme Court form the decisions of the Court of Appeal conferred by this section shall, subject to [section 236](#section-236) of this Constitution, be exercised in accordance with any Act of the National Assembly and rules of court for the time being in force regulating the powers, practice and procedure of the Supreme Court
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 234
 
@@ -104,13 +106,15 @@ Subject to the provisions of any Act of the National Assembly, the Chief Justice
 
 1. Subject to the provisions of this Constitution, the Court of Appeal shall, to the exclusion of any other court of Law in Nigeria, have original jurisdiction to hear and determine any question as to whether -
 
-- (a) any person has been validity elected to the office of President or Vice-President under this Constitution; or
+- (a) any person has been validity elected to the office of President, Vice-President, Governor or Deputy Governor under this Constitution; or
 
-- (b) the term of office of the President or Vice-President has ceased; or
+- (b) the term of office of the President, Vice-President, Governor or Deputy Governor has ceased; or
 
-- (c) the office of President or Vice-President has become vacant
+- (c) the office of President, Vice-President, Governor or Deputy Governor has become vacant
 
 2. In the hearing and determination of an election petition under paragraph (a) of subsection (1) of this section, the Court of Appeal shall be duly constituted if it consists of at least three Justices of the Court Appeal
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 240
 
@@ -190,17 +194,17 @@ Any right of appeal to the Court of Appeal from the decisions of the Federal Hig
 
 - (a) decisions of the Code of Conduct Tribunal established in the Fifth Schedule to this Constitution;
 
-- (b) decisions of the National Assembly Election Tribunals and Governorship and Legislative Houses Election Tribunals on any question as to whether
+- (b) decisions of the National and State Houses of Assembly Election Tribunals on any question as to whether
 
-  - (i) any person has been validly elected as a member of the National Assembly or of a House of Assembly of a State under this Constitution,
+  - (i) any person has been validly elected as a member of the National Assembly or of a House of Assembly of a State under this Constitution, or
 
-  - (ii) any person has been validly elected to the office of a Governor or Deputy Governor, or
-
-  - (iii) the term of office of any person has ceased or the seat of any such person has become vacant
+  - (ii) the term of office of any person has ceased or the seat of any such person has become vacant
 
 2. The National Assembly may confer jurisdiction upon the Court of Appeal to hear and determine appeals from any decision of any other court of law or tribunal established by the National Assembly
 
-3. The decisions of the Court of Appeal in respect of appeals arising from election petitions shall be final
+3. The decisions of the Court of Appeal in respect of appeals arising from election petitions shall be final, provided that an interlocutory application may be decided during the delivery of judgment
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 247
 
@@ -279,6 +283,10 @@ Subject to the provisions of any Act of the National Assembly, the president of 
 2. The Federal High Court shall have and exercise jurisdiction and powers in respect of treason, treasonable felony and allied offences
 
 3. The Federal High Court shall also have and exercise jurisdiction and powers in respect of criminal causes and matters in respect of which jurisdiction is conferred by subsection (1) of this section
+
+4. The Federal High Court shall have and exercise jurisdiction to determine any question as to whether the term of office or a seat of a member of the Senate or the House of Representatives has ceased or his seat has become vacant
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 252
 
@@ -452,6 +460,10 @@ Subject to the provisions of any Act of the National Assembly, the President of 
 
 2. The reference to civil or criminal proceedings in this section includes a reference to the proceedings which originate in the High Court of a State and those which are brought before the High Court to be dealt with by the court in the exercise of its appellate or supervisory jurisdiction
 
+3. Subject to the provisions of [section 251](#section-251) and other provisions of this Constitution, the Federal High Court shall have jurisdiction to hear and determine the question as to whether the term of office of a member of the House of Assembly of a State, a Governor or Deputy Governor has ceased or become vacant
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
+
 #### Section 273
 
 For the purpose of exercising any jurisdiction conferred upon it under this Constitution or any law, a High court of a State shall be duly constituted if it consists of at least one Judge of that Court
@@ -556,19 +568,27 @@ Subject to the provisions of any law made by the House of Assembly of the State,
 
 #### Section 285
 
-1. There shall be established for the Federation one or more election tribunals to be known as the National Assembly Election Tribunals which shall, to the exclusion of any or tribunal, have original jurisdiction to hear and determine petitions as to whether -
+1. There shall be established for each State of the Federation and the Federal Capital Territory one or more election tribunals to be known as the National and State Houses of Assembly Election Tribunals which shall, to the exclusion of any Court or Tribunal, have original jurisdiction to hear and determine petitions as to whether -
 
-- (a) any person has been validly elected as a member of the National Assembly;
+- (a) any person has been validly elected as a member of the National Assembly; and
 
-- (b) the term of office of any person under this Constitution has ceased;
+- (b) any person has been validly elected as member of the House of Assembly of a State
 
-- (c) the seat of a member of the Senate or a member of the House of Representatives has vacant; and (d) a question or petition brought before the election tribunal has been properly or improperly brought
+2. *(deleted)*
 
-2. There shall be established in each State of the Federation one or more election tribunals to be known as the Governorship and Legislative Houses Election Tribunals which shall, to the exclusion of any court or tribunal, have original jurisdiction to hear and determine petitions as to whether any person has been validly elected to the office of Governor or Deputy Governor or as a member of any legislative house
+3. The composition of the National and State Houses of Assembly Election Tribunals shall be as set out in the Sixth Schedule to this Constitution
 
-3. The composition of the National Assembly election Tribunals, Governorship and Legislative Houses Election Tribunals shall be as set out in the Sixth Schedule to this Constitution
+4. The quorum of an election tribunal established under this section shall be the Chairman and one other member.
 
-4. The quorum of an election tribunal established under this section shall be the Chairman and two other members.
+5. An election petition shall be filed within 21 days after the date of the declaration of result of the elections
+
+6. An election tribunal shall deliver its judgment in writing within 180 days from the date of the filing of the petition
+
+7. An appeal from a decision of an election tribunal or court shall be heard and disposed of within 60 days from the date of the delivery of judgment of the tribunal
+
+8. The Court in all appeals from election tribunal may adopt the practice of first giving its decision and reserving the reasons therefore to a later date
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 ### Part IV - Supplemental
 

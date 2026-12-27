@@ -180,7 +180,7 @@ The Senate and the House of Representatives shall each sit for a period of not l
 
 - (g) he is a member of a secret society;
 
-- (h) he has been indicted for embezzlement or fraud by a Judicial Commission of Inquiry or an Administrative Panel of Inquiry or a Tribunal set up under the Tribunals of Inquiry Act, a Tribunals of Inquiry Law or any other law by the Federal or State Government which indictment has been accepted by the Federal or State Governments respectively; or
+- (h) *(deleted)*
 
 - (i) he has presented a forged certificate to the Independent National Electoral Commission
 
@@ -195,6 +195,8 @@ The Senate and the House of Representatives shall each sit for a period of not l
 - (d) adjudged or declared bankrupt, any appeal against the decision is pending in any court of law in accordance with any law in force in Nigeria, subsection (1) of the section shall not apply during a period beginning from the date when such appeal is lodged and ending on the date when the appeal is finally determined or, as the case may be, the appeal lapses or is abandoned, whichever is earlier
 
 3. For the purposes of subsection (2) of this section `"appeal"` includes any application for an injunction or an order certiorari, mandamus, prohibition or habeas corpus, or any appeal from any such application
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 67
 
@@ -232,9 +234,11 @@ The Senate and the House of Representatives shall each sit for a period of not l
 
 A member of the Senate or of the House Representatives may be recalled as such a member if -
 
-- (a) there is presented to the Chairman of the Independent National Electoral Commission a petition in that behalf signed by more than one-half of the persons registered to vote in that member's constituency alleging their loss of confidence in that member; and
+- (a) there is presented to the Chairman of the Independent National Electoral Commission a petition in that behalf signed by more than one-half of the persons registered to vote in that member's constituency alleging their loss of confidence in that member and which signatures are duly verified by the Independent National Electoral Commission; and
 
 - (b) the petition is thereafter, in a referendum conducted by the Independent National Electoral Commission within ninety days of the date of receipt of the petition, approved by a simple majority of the votes of the persons registered to vote in that member's constituency
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 70
 
@@ -264,13 +268,17 @@ Where the boundaries of any Senatorial district or Federal constituency establis
 
 #### Section 75
 
-For the purposes of [section 72](#section-72) of this Constitution, the number of inhabitants of Nigeria or any part thereof shall be ascertained by reference to the 1991 census of the population of Nigeria or the latest census held in pursuance of an Act of the National Assembly after the coming into force of the provisions of this Part of this Chapter of this Constitution
+For the purposes of [section 72](#section-72) of this Constitution, the number of inhabitants of Nigeria or any part thereof shall be ascertained by reference to the latest census held in pursuance of an Act of the National Assembly
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 76
 
-1. Elections to each House of the National Assembly shall be held on a date to be appointed by the Independent National Electoral Commission
+1. Elections to each House of the National Assembly shall be held on a date to be appointed by the Independent National Electoral Commission in accordance with the Electoral Act
 
-2. The date mentioned in subsection (1) of this section shall not be earlier than sixty days before and not later than the date on which the House stands dissolved, or where the election is to fill a vacancy occurring more than three months before such date; not later than one month after the vacancy occurred
+2. The date mentioned in subsection (1) of this section shall not be earlier than one hundred and fifty days and not later than one hundred and twenty days before the date on which the House stands dissolved, or where the election is to fill a vacancy occurring more than ninety days before such date; not later than thirty days after the vacancy occurred
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 77
 
@@ -312,13 +320,23 @@ The National Assembly shall make provisions as respects -
 
 2. The heads of expenditure contained in the estimates (other than expenditure charged upon the Consolidated Revenue Fund of the Federation by this Constitution) shall be included in a bill, to be known as an Appropriation Bill, providing for the issue from the Consolidated Revenue Fund of the sums necessary to meet that expenditure and the appropriation of those sums for the purposes specified therein
 
-3. Any amount standing to the credit of the judiciary in the Consolidated Revenue Fund of the Federation shall be paid directly to the National Judicial Council for disbursement to the heads of the courts established for the Federation and the States under [section 6](./chapter-i.md#section-6) of this Constitution
+3. The amount standing to the credit of the -
+
+- (a) Independent National Electoral Commission,
+
+- (b) National Assembly, and
+
+- (c) Judiciary,
+
+in the Consolidated Revenue Fund of the Federation shall be paid directly to the said bodies respectively; in the case of the Judiciary, such amount shall be paid to the National Judicial Council for disbursement to the heads of the courts established for the Federation and the States under [section 6](./chapter-i.md#section-6) of this Constitution
 
 4. If in respect of any financial year it is found that -
 
 - (a) the amount appropriated by the Appropriation Act for any purpose is insufficient; or
 
 - (b) a need has arisen for expenditure for a purpose for which no amount has been appropriated by the Act, a supplementary estimate showing the sums required shall be laid before each House of the National Assembly and the heads of any such expenditure shall be included in a Supplementary Appropriation Bill
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 82
 
@@ -345,6 +363,10 @@ If the Appropriation Bill in respect of any financial year has not been passed i
 6. Any pension granted by virtue of subsection (5) of this section shall be a charge upon the Consolidated Revenue Fund of the Federation
 
 7. The recurrent expenditure of judicial offices in the Federation (in addition to salaries and allowances of the judicial officers mentioned in subsection (4) of this section) shall be charge upon the Consolidated Revenue Fund of the Federation
+
+8. The recurrent expenditure of the Independent National Electoral Commission, in addition to salaries and allowances of the Chairman and members, shall be a charge upon the Consolidated Revenue Fund of the Federation
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 85
 
@@ -528,7 +550,7 @@ A House of Assembly shall sit for a period of not less than one hundred and eigh
 
 - (g) he is a member of any secret society;
 
-- (h) he has been indicted for embezzlement or fraud by a Judicial Commission of Inquiry or an Administrative Panel of Inquiry or a Tribunal set up under the Tribunals of Inquiry Act, a Tribunals of Inquiry Law or any other law by the Federal and State Government which indictment has been accepted by the Federal or State Government, respectively; or
+- (h) *(deleted)*
 
 - (i) he has presented a forged certificate to the Independent National Electoral Commission
 
@@ -543,6 +565,8 @@ A House of Assembly shall sit for a period of not less than one hundred and eigh
 - (d) adjudged or declared bankrupt, any appeal against the decision is pending in any court of law in accordance with any law in force in Nigeria, subsection (1) of this section shall not apply during a period beginning from the date when such appeal is lodged and ending on the date when the appeal is finally determined or, as the case may be, the appeal lapses or is abandoned, whichever is earlier
 
 3. For the purposes of subsection (2) of this section, an "appeal" includes any application for an injunction or an order of certiorari, mandamus, prohibition or habeas corpus, or any appeal from any such application
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 108
 
@@ -580,9 +604,11 @@ A House of Assembly shall sit for a period of not less than one hundred and eigh
 
 A member of the House of Assembly may be recalled as such a member if -
 
-- (a) there is presented to the Chairman of the Independent National Electoral Commission a petition in that behalf signed by more than one-half of the persons registered to vote in that member's constituency alleging their loss of confidence in that member; and
+- (a) there is presented to the Chairman of the Independent National Electoral Commission a petition in that behalf signed by more than one-half of the persons registered to vote in that member's constituency alleging their loss of confidence in that member and which signatures are duly verified by the Independent National Electoral Commission; and
 
 - (b) the petition is thereafter, in a referendum conducted by the Independent National Electoral Commission within ninety days of the date of the receipt of the petition, approved by a simple majority of the votes of the persons registered to vote in that member's constituency
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 111
 
@@ -608,9 +634,11 @@ Where the boundaries of any State constituency established under [section 112](#
 
 #### Section 116
 
-1. Elections to a House of Assembly shall be held on a date to be appointed by the Independent National Electoral Commission
+1. Elections to a House of Assembly shall be held on a date to be appointed by the Independent National Electoral Commission in accordance with the Electoral Act
 
-2. The date mentioned in subsection (1) of this section shall not be earlier than sixty days before and not later than the date on which the House of Assembly stands dissolved, or where the election is to fill a vacancy occurring more than three months before such date, not later than one month after the vacancy occurred
+2. The date mentioned in subsection (1) of this section shall not be earlier than one hundred and fifty days and not later than one hundred and twenty days before the date on which the House of Assembly stands dissolved, or where the election is to fill a vacancy occurring more than ninety days before such date, not later than thirty days after the vacancy occurred
+
+> **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
 
 #### Section 117
 
