@@ -123,7 +123,7 @@ Commit format: `amend: First Alteration Act, 2010`. Commits keep their real date
 - [x] No. 9: section 254F(2)
 - [x] No. 10: section 285
 - [x] No. 12: Third Schedule (Secretary of the National Judicial Council)
-- [ ] No. 15: Second Schedule (correctional services)
+- [x] No. 15: Second Schedule (correctional services)
 - [ ] No. 16: Second Schedule (railways)
 - [ ] No. 17: Second Schedule (electricity)
 - [ ] No. 23: sections 147, 192

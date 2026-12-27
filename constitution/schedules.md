@@ -172,7 +172,9 @@ Area Councils
 
 47. Powers of the National Assembly, and the privileges and immunities of its members
 
-48. Prisons
+48. *(deleted)*
+
+> **Altered by:** [Fifth Alteration (No. 15), 2023](../amendments/05-fifth-alteration-2023/no-15-correctional-services.md)
 
 49. Professional occupations as may be designated by the National Assembly.
 
@@ -279,6 +281,22 @@ the National Assembly may, subject to such conditions as it may prescribe, provi
 9. A House of Assembly may, subject to such conditions as it may prescribe, make provisions for the collection of any tax, fee or rate or for the administration of the Law providing for such collection by a local government council.
 
 10. Where a Law of a House of Assembly provides for the collection of tax, fee or rate or for the administration of such Law by a local government council in accordance with the provisions hereof it shall regulate the liability of persons to the tax, fee or rate in such manner as to ensure that such tax, fee or rate is not levied on the same person in respect of the same liability by more than one local government council.
+
+10A. Correctional Services:
+
+(1) The National Assembly may make laws for the Federation or any part thereof with respect to -
+
+- (a) correctional service and the establishment in any part of the Federation of correctional centres and custodial facilities; and
+
+- (b) the establishment of any authority for the management of federal correctional centres and custodial facilities in any part of the Federation.
+
+(2) A House of Assembly may make laws for the State with respect to -
+
+- (a) correctional service and the establishment in that State of correctional centres and custodial facilities; and
+
+- (b) the establishment in that State of any authority for the management of State correctional centres and custodial facilities in any part of that State.
+
+> **Inserted by:** [Fifth Alteration (No. 15), 2023](../amendments/05-fifth-alteration-2023/no-15-correctional-services.md)
 
 11. The National Assembly may make laws for the Federation with respect to the registration of voters and the procedure regulating elections to a local government council.
 
