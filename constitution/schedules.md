@@ -322,9 +322,11 @@ the National Assembly may, subject to such conditions as it may prescribe, provi
 
 - (a) electricity and the establishment in that State of electric power stations;
 
-- (b) the generation, transmission and distribution of electricity to areas not covered by a national grid system within that State; and
+- (b) the generation, transmission and distribution of electricity to areas within that State; and
 
 - (c) the establishment within that State of any authority for the promotion and management of electric power stations established by the State.
+
+> **Altered by:** [Fifth Alteration (No. 17), 2023](../amendments/05-fifth-alteration-2023/no-17-electricity.md)
 
 15. In the foregoing provisions of this item, unless the context otherwise requires, the following expressions have the meanings respectively assigned to them -
 

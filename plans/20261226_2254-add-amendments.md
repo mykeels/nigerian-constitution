@@ -125,7 +125,7 @@ Commit format: `amend: First Alteration Act, 2010`. Commits keep their real date
 - [x] No. 12: Third Schedule (Secretary of the National Judicial Council)
 - [x] No. 15: Second Schedule (correctional services)
 - [x] No. 16: Second Schedule (railways)
-- [ ] No. 17: Second Schedule (electricity)
+- [x] No. 17: Second Schedule (electricity)
 - [ ] No. 23: sections 147, 192
 - [ ] No. 32: First Schedule (FCT boundary)
 - [ ] No. 34: section 16, new 16A
