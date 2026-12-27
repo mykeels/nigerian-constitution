@@ -117,7 +117,7 @@ Commit format: `amend: First Alteration Act, 2010`. Commits keep their real date
 
 **Fifth Alteration, 2023** (tag `fifth-alteration`)
 
-- [ ] Nos. 1 - 5: local government names, First Schedule
+- [x] Nos. 1 - 5: local government names, First Schedule
 - [ ] No. 6: section 121; Third Schedule
 - [ ] No. 8: sections 54, 96, 311
 - [ ] No. 9: section 254F(2)
