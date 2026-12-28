@@ -24,9 +24,9 @@
 
 2. Each state of Nigeria, named in the first column of Part I of the First Schedule to this Constitution, shall consist of the area shown opposite thereto in the second column of that Schedule
 
-3. The headquarters of the Governor of each State shall be known as the Capital City of that State as shown in the third column of the said Part I of the First Schedule opposite the State named in the first column thereof
+3. The headquarters of the Government of each State shall be known as the Capital City of that State as shown in the third column of the said Part I of the First Schedule opposite the State named in the first column thereof
 
-4. The Federal Capital Territory, Abuja, shall be as defined in Part II of the First Scheduled to this Constitution
+4. The Federal Capital Territory, Abuja, shall be as defined in Part II of the First Schedule to this Constitution
 
 5. The provisions of this Constitution in Part I of Chapter VIII hereof shall in relation to the Federal Capital Territory, Abuja, have effect in the manner set out thereunder
 
@@ -42,7 +42,11 @@
 
 3. The power of the National Assembly to make laws for the peace, order and good government of the Federation with respect to any matter included in the Exclusive Legislative List shall, save as otherwise provided in this Constitution, be to the exclusion of the Houses of Assembly of States
 
-4. In addition and without prejudice to the powers conferred by subsection (2) of this section, the National Assembly shall have power to make laws with respect to the following matters, that is to say:- (a) any matter in the Concurrent Legislative List set out in the first column of Part II of the Second Schedule to this Constitution to the extent prescribed in the second column opposite thereto; and (b) any other matter with respect to which it is empowered to make laws in accordance with the provisions of this Constitution
+4. In addition and without prejudice to the powers conferred by subsection (2) of this section, the National Assembly shall have power to make laws with respect to the following matters, that is to say:-
+
+- (a) any matter in the Concurrent Legislative List set out in the first column of Part II of the Second Schedule to this Constitution to the extent prescribed in the second column opposite thereto; and
+
+- (b) any other matter with respect to which it is empowered to make laws in accordance with the provisions of this Constitution
 
 5. If any Law enacted by the House of Assembly of a State is inconsistent with any law validly made by the National Assembly, the law made by the National Assembly shall prevail, and that other Law shall, to the extent of the inconsistency, be void
 
@@ -112,6 +116,8 @@
 
 - (c) the Federal High Court;
 
+- (cc) the National Industrial Court;
+
 - (d) the High Court of the Federal Capital Territory, Abuja;
 
 - (e) a High Court of a State
@@ -126,17 +132,19 @@
 
 - (j) such other courts as may be authorised by law to exercise jurisdiction on matters with respect to which the National Assembly may make laws; and
 
-- (k) such other court as may be authorised by law to exercise jurisdiction at first instance or on appeal on matters with respect to which a House of Assembly may make laws
+- (k) such other courts as may be authorised by law to exercise jurisdiction at first instance or on appeal on matters with respect to which a House of Assembly may make laws
 
 6. The judicial powers vested in accordance with the foregoing provisions of this section -
 
 - (a) shall extend, notwithstanding anything to the contrary in this constitution, to all inherent powers and sanctions of a court of law
 
-- (b) shall extend, to all matters between persons, or between government or authority and to any persons in Nigeria, and to all actions and proceedings relating thereto, for the determination of any question as to the civil rights and obligations of that person;
+- (b) shall extend, to all matters between persons, or between government or authority and to any person in Nigeria, and to all actions and proceedings relating thereto, for the determination of any question as to the civil rights and obligations of that person;
 
-- (c) shall not except as otherwise provided by this Constitution, extend to any issue or question as to whether any act of omission by any authority or person or as to whether any law or any judicial decision is in conformity with the Fundamental Objectives and Directive Principles of State Policy set out in Chapter II of this Constitution;
+- (c) shall not except as otherwise provided by this Constitution, extend to any issue or question as to whether any act or omission by any authority or person or as to whether any law or any judicial decision is in conformity with the Fundamental Objectives and Directive Principles of State Policy set out in Chapter II of this Constitution;
 
 - (d) shall not, as from the date when this section comes into force, extend to any action or proceedings relating to any existing law made on or after 15th January, 1966 for determining any issue or question as to the competence of any authority or person to make any such law
+
+> **Altered by:** [Third Alteration, 2010](../amendments/03-third-alteration-2010.md)
 
 #### Section 7
 
@@ -150,7 +158,9 @@
 
   - (i) the common interest of the community in the area;
 
-  - (ii) traditional association of the community; and (iii) administrative convenience
+  - (ii) traditional association of the community; and
+
+  - (iii) administrative convenience
 
 3. it shall be the duty of a local government council within the State to participate in economic planning and development of the area referred to in subsection (2) of this section and to this end an economic planning board shall be established by a Law enacted by the House of Assembly of the State
 
@@ -158,7 +168,11 @@
 
 5. The functions to be conferred by Law upon local government council shall include those set out in the Fourth Schedule to this Constitution
 
-6. Subject to the provisions of this Constitution - (a) the National Assembly shall make provisions for statutory allocation of public revenue to local government councils in the Federation; and (b) the House of Assembly of a State shall make provisions for statutory allocation of public revenue to local government councils within the State
+6. Subject to the provisions of this Constitution -
+
+- (a) the National Assembly shall make provisions for statutory allocation of public revenue to local government councils in the Federation; and
+
+- (b) the House of Assembly of a State shall make provisions for statutory allocation of public revenue to local government councils within the State
 
 #### Section 8
 
@@ -208,13 +222,15 @@
 
 - (d) the result of the referendum is approved by a resolution passed by two-thirds majority of members of the House of Assembly
 
-4. A bill for a Law of House of Assembly for the purpose of boundary adjustment of any existing local government area shall only be passed if-
+4. A bill for a Law of a House of Assembly for the purpose of boundary adjustment of any existing local government area shall only be passed if-
 
 - (a) a request for the boundary adjustment is supported by two-thirds majority of members (representing the area demanding and the area affected by the boundary adjustment) in each of the following, namely -
 
   - (i) the House of Assembly in respect of the area, and
 
-  - (ii) the local government council in respect of the area, is received by the House of Assembly; and (b) a proposal for the boundary adjustment is approved by a simple majority of members of the House of Assembly in respect of the area concerned
+  - (ii) the local government council in respect of the area, is received by the House of Assembly; and
+
+- (b) a proposal for the boundary adjustment is approved by a simple majority of members of the House of Assembly in respect of the area concerned
 
 5. An Act of the National Assembly passed in accordance with this section shall make consequential provisions with respect to the names and headquarters of State or Local government areas as provided in [section 3](#section-3) of this Constitution and in Parts I and II of the First Schedule to this Constitution
 
@@ -222,11 +238,11 @@
 
 #### Section 9
 
-1. The National Assembly may, subject to the provision of this section, alter any of the provisions of this Constitution
+1. The National Assembly may, subject to the provisions of this section, alter any of the provisions of this Constitution
 
-2. An Act of the National Assembly for the altertion of this Constitution, not being an Act to which [section 8](#section-8) of this Constitution applies, shall not be passed in either House of the National Assembly unless the proposal is supported by the votes of not less than two-thirds majority of all the members of that House and approved by resolution of the Houses of Assembly of not less than two-thirds of all the States
+2. An Act of the National Assembly for the alteration of this Constitution, not being an Act to which [section 8](#section-8) of this Constitution applies, shall not be passed in either House of the National Assembly unless the proposal is supported by the votes of not less than two-thirds majority of all the members of that House and approved by resolution of the Houses of Assembly of not less than two-thirds of all the States
 
-3. An Act of the National Assembly for the purpose of altering the provisions of this section, [section 8](#section-8) or [Chapter IV](./chapter-iv.md) of this Constitution shall not be passed by either House of the National Assembly unless the proposal is approved by the votes of not less than four-fifths majority of all the members of each House, and also approved by resolution of the House of Assembly of not less than two-third of all States
+3. An Act of the National Assembly for the purpose of altering the provisions of this section, [section 8](#section-8) or [Chapter IV](./chapter-iv.md) of this Constitution shall not be passed by either House of the National Assembly unless the proposal is approved by the votes of not less than four-fifths majority of all the members of each House, and also approved by resolution of the House of Assembly of not less than two-thirds of all States
 
 4. For the purposes of [section 8](#section-8) of this Constitution and of subsections (2) and (3) of this section, the number of members of each House of the National Assembly shall, notwithstanding any vacancy, be deemed to be the number of members specified in [sections 48](./chapter-v.md#section-48) and [49](./chapter-v.md#section-48) of this Constitution
 
@@ -236,11 +252,11 @@ The Government of the Federation or of a State shall not adopt any religion as S
 
 #### Section 11
 
-1. The National Assembly may make laws for the Federation or any part therefore with respect to the maintenance and securing of public safety and public order and providing, maintaining and securing of such supplies and service as may be designed by the National Assembly as essential supplies and services
+1. The National Assembly may make laws for the Federation or any part thereof with respect to the maintenance and securing of public safety and public order and providing, maintaining and securing of such supplies and services as may be designated by the National Assembly as essential supplies and services
 
-2. Nothing in this section shall preclude a House of Assembly from making laws with respect to the matter referred to in this section, including the provision for maintenance and securing of such supplies and services as may be designated by the National Assembly as essential supplies and services
+2. Nothing in this section shall preclude a House of Assembly from making laws with respect to the matters referred to in this section, including the provision for maintenance and securing of such supplies and services as may be designated by the National Assembly as essential supplies and services
 
-3. During any period when the Federation is at war the National Assembly may make such laws for the peace, order and good government of the Federation or any part therefore with respect to matters not included in the Exclusive Legislative List as may appear to it to be necessary or expedient for the defence of the Federation
+3. During any period when the Federation is at war the National Assembly may make such laws for the peace, order and good government of the Federation or any part thereof with respect to matters not included in the Exclusive Legislative List as may appear to it to be necessary or expedient for the defence of the Federation
 
 4. At any time when any House of Assembly of a State is unable to perform its functions by reason of the situation prevailing in that State, the National Assembly may make such laws for the peace, order and good government of that State with respect to matters on which a House of Assembly may make laws as may appear to the National Assembly to be necessary or expedient until such time as the House of Assembly is able to resume its functions; and any such laws enacted by the National Assembly pursuant to this section shall have effect as if they were laws enacted by the House of Assembly of the State: Provided that nothing in this section shall be construed as conferring on the National Assembly power to remove the Governor or the Deputy Governor of the State from office
 
@@ -248,8 +264,8 @@ The Government of the Federation or of a State shall not adopt any religion as S
 
 #### Section 12
 
-1. No treaty between the Federation and any other country shall have the force of law to the extent to which any such treaty has been enacted into law by the National Assembly
+1. No treaty between the Federation and any other country shall have the force of law except to the extent to which any such treaty has been enacted into law by the National Assembly
 
-2. The National Assembly may make laws for the Federation or any part thereof with respect to matters not included in the he Exclusive Legislative List for the purpose of implementing a treaty
+2. The National Assembly may make laws for the Federation or any part thereof with respect to matters not included in the Exclusive Legislative List for the purpose of implementing a treaty
 
 3. A bill for an Act of the National Assembly passed pursuant to the provisions of subsection (2) of this section shall not be presented to the President for assent, and shall not be enacted unless it is ratified by a majority of all the House of Assembly in the Federation.

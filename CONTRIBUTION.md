@@ -33,3 +33,21 @@ Please follow these conventions.
     "Nigerian Constitution.md" ❌
 
     "Nigerian-Constitution.md" ❌
+
+## Amendments and Sources
+
+- Give a source for everything: each Act's text, its dates, and any correction to the constitution text. Prefer official copies, and say so when only an unofficial copy was found.
+
+- Each Act has its own file in `amendments/`, with its number, dates, a summary, the sections affected, the text of the Act and its sources.
+
+- Make one commit per Act, named like `amend: First Alteration Act, 2010`, with the source link in the commit message.
+
+- Add a note at the end of each section an Act changes. Use "Altered by", "Substituted by" for a section that was replaced, or "Inserted by" for a new one:
+
+    ```markdown
+    > **Altered by:** [First Alteration, 2010](../amendments/01-first-alteration-2010.md)
+    ```
+
+- Keep the numbering when something is removed, and mark it `*(deleted)*`.
+
+- Update the timeline and the index in `amendments/README.md`. After each round of alterations, add a git tag and list it under "Read the constitution as it stood".

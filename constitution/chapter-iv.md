@@ -28,7 +28,7 @@
 
 - (a) any labour required in consequence of the sentence or order of a court;
 
-- (b) any labour required of members of the armed forces of the Federation or the Nigeria Police Force in pursuance of their duties as such;
+- (b) any labour required of members of the armed forces of the Federation or a police service in pursuance of their duties as such;
 
 - (c) in the case of persons who have conscientious objections to service in the armed forces of the Federation, any labour required instead of such service;
 
@@ -41,6 +41,8 @@
   - (ii) such compulsory national service in the armed forces of the Federation as may be prescribed by an Act of the National Assembly, or
 
   - (iii) such compulsory national service which forms part of the education and training of citizens of Nigeria as may be prescribed by an Act of the National Assembly
+
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 ### Section 35
 
@@ -80,7 +82,9 @@
 
 - (a) in relation to subsection (4) of this section, as applying in the case of a person arrested or detained upon reasonable suspicion of having committed a capital offence; and
 
-- (b) as invalidating any law by reason only that it authorises the detention for a period not exceeding three months of a member of the armed forces of the federation or a member of the Nigeria Police Force in execution of a sentence imposed by an officer of the armed forces of the Federation or of the Nigeria police force, in respect of an offence punishable by such detention of which he has been found guilty
+- (b) as invalidating any law by reason only that it authorises the detention for a period not exceeding three months of a member of the armed forces of the federation or a member of a police service in execution of a sentence imposed by an officer of the armed forces of the Federation or of a police service, in respect of an offence punishable by such detention of which he has been found guilty
+
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 ### Section 36
 
@@ -150,21 +154,13 @@ The privacy of citizens, their homes, correspondence, telephone conversations an
 
 - (a) for the purpose of preventing the disclosure of information received in confidence, maintaining the authority and independence of courts or regulating telephony, wireless broadcasting, television or the exhibition of cinematograph films; or
 
-- (b) imposing restrictions upon persons holding office under the Government of the Federation or of a State, members of the armed forces of the Federation or members of the Nigeria Police Force or other Government security services or agencies established by law
+- (b) imposing restrictions upon persons holding office under the Government of the Federation or of a State, members of the armed forces of the Federation or members of a police service or other Government security services or agencies established by law
+
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 ### Section 40
 
 Every person shall be entitled to assemble freely and associate with other persons, and in particular he may form or belong to any political party, trade union or any other association for the protection of his interests:   Provided that the provisions of this section shall not derogate from the powers conferred by this Constitution on the Independent National Electoral Commission with respect to political parties to which that Commission does not accord recognition
-
-1. Every person shall be entitled to freedom of expression, including freedom to hold opinions and to receive and impart ideas and information without interference.
-
-2. Without prejudice to the generality of subsection (1) of this section, every person shall be entitled to own, establish and operate any medium for the dissemination of information, ideas and opinions: Provided that no person, other than the Government of the Federation or of a State or any other person or body authorised by the President on the fulfilment of conditions laid down by an Act of the National Assembly, shall own, establish or operate a television or wireless broadcasting station for, any purpose whatsoever.
-
-3. Nothing in this section shall invalidate any law that is reasonably justifiable in a democratic society -
-
-- (a) for the purpose of preventing the disclosure. of information received in confidence, maintaining the authority and independence of courts or regulating telephony, wireless broadcasting, television or the exhibition of cinematograph films; or
-
-- (b) imposing restrictions upon persons holding office under the Government of the Federation or of a State, members of the armed forces of the Federation or members of the Nigeria Police Force or other Government security services or agencies established by law.
 
 ### Section 41
 
@@ -190,7 +186,9 @@ Every person shall be entitled to assemble freely and associate with other perso
 
 2. No citizen of Nigeria shall be subjected to any disability or deprivation merely by reason of the circumstances of his birth
 
-3. Nothing in subsection (1) of this section shall invalidate any law by reason only that the law imposes restrictions with respect to the appointment of any person to any office under the State or as a member of the armed forces of the Federation or member of the Nigeria Police Forces or to an office in the service of a body, corporate established directly by any law in force in Nigeria
+3. Nothing in subsection (1) of this section shall invalidate any law by reason only that the law imposes restrictions with respect to the appointment of any person to any office under the State or as a member of the armed forces of the Federation or member of a police service or to an office in the service of a body, corporate established directly by any law in force in Nigeria
+
+> **Altered by:** [Sixth Alteration, 2026](../amendments/06-sixth-alteration-2026.md)
 
 ### Section 43
 
@@ -244,9 +242,7 @@ Subject to the provisions of this Constitution, every citizen of Nigeria shall h
 
 2. An act of the National Assembly shall not be invalidated by reason only that it provides for the taking, during periods of emergency, of measures that derogate from the provisions of [section 33](#section-33) or [35](#section-35) of this Constitution; but no such measures shall be taken in pursuance of any such act during any period of emergency save to the extent that those measures are reasonably justifiable for the purpose of dealing with the situation that exists during that period of emergency: Provided that nothing in this section shall authorise any derogation from the provisions of [section 33](#section-33) of this Constitution, except in respect of death resulting from acts of war or authorise any derogation from the provisions of [section 36(8)](#section-36) of this Constitution
 
-3. In this section, a `"period of emergency"` means any period during which there is in force a Proclamation of a state of emergency declared by the President in exercise of the powers conferred on him under [section 305](./chapter-viii#section-305) of this Constitution
-
-1. Nothing in [sections 37](#section-37), [38](#section-38), [39](#section-39), [40](#section-40) and [41](#section-41) of this Constitution shall invalidate any law that is reasonably justifiable in a democratic society
+3. In this section, a `"period of emergency"` means any period during which there is in force a Proclamation of a state of emergency declared by the President in exercise of the powers conferred on him under [section 305](./chapter-viii.md#section-305) of this Constitution
 
 ### Section 46
 

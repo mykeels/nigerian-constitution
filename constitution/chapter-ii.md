@@ -30,7 +30,7 @@
 
 3. For the purpose of promoting national integration, it shall be the duty of the State to:
 
-- (a) provide adequate facilities for and encourage free mobility of people, goods and services throughtout the Federation
+- (a) provide adequate facilities for and encourage free mobility of people, goods and services throughout the Federation
 
 - (b) secure full residence rights for every citizen in all parts of the Federation
 
@@ -52,7 +52,7 @@
 
 - (c) without prejudice to its right to operate or participate in areas of the economy, other than the major sectors of the economy, manage and operate the major sectors of the economy;
 
-- (d) without prejudice to the right of any person to participate in areas of the economy within the major sector of the economy, protect the right of every citizen to engage in any economic activities outside the major sectors of the economy
+- (d) without prejudice to the right of any person to participate in areas of the economy within the major sectors of the economy, protect the right of every citizen to engage in any economic activities outside the major sectors of the economy
 
 2. The State shall direct its policy towards ensuring:
 
@@ -62,7 +62,7 @@
 
 - (c) that the economic system is not operated in such a manner as to permit the concentration of wealth or the means of production and exchange in the hands of few individuals or of a group; and
 
-- (d) that suitable and adequate shelter, suitable and adequate food, reasonable national minimum living wage, old age care and pensions, and unemployment, sick benefits and welfare of the disabled are provided for all citizens
+- (d) that suitable and adequate shelter, right to food and food security, reasonable national minimum living wage, old age care and pensions, and unemployment, sick benefits and welfare of the disabled are provided for all citizens
 
 3. A body shall be set up by an Act of the National Assembly which shall have power;
 
@@ -74,9 +74,25 @@
 
 - (a) the reference to the "major sectors of the economy" shall be construed as a reference to such economic activities as may, from time to time, be declared by a resolution of each House of the National Assembly to be managed and operated exclusively by the Government of the Federation, and until a resolution to the contrary is made by the National Assembly, economic activities being operated exclusively by the Government of the Federation on the date immediately preceding the day when this section comes into force, whether directly or through the agencies of a statutory or other corporation or company, shall be deemed to be major sectors of the economy;
 
-- (b) "economic activities" includes activities directly concerned with the production, distribution and exchange of weather or of goods and services; and
+- (b) "economic activities" includes activities directly concerned with the production, distribution and exchange of wealth or of goods and services; and
 
 - (c) "participate" includes the rendering of services and supplying of goods
+
+> **Altered by:** [Fifth Alteration (No. 34), 2023](../amendments/05-fifth-alteration-2023/no-34-food-security.md)
+
+### Section 16A
+
+1. The State shall direct its policy towards ensuring that -
+
+- (a) strategies that guarantee food security of the nation regarding availability, accessibility, and affordability of food to the citizens are initiated, undertaken, and implemented;
+
+- (b) the means of production, conservation and distribution of food are upgraded and improved upon on a continuous basis; and
+
+- (c) adequate measures are provided to ensure that food security of the nation is not compromised by any individual, group, or institution.
+
+2. The State shall promote and sustain activities that enhance food security.
+
+> **Inserted by:** [Fifth Alteration (No. 34), 2023](../amendments/05-fifth-alteration-2023/no-34-food-security.md)
 
 ### Section 17
 
@@ -138,7 +154,9 @@ The foreign policy objectives shall be -
 
 - (c) promotion of international co-operation for the consolidation of universal peace and mutual respect among all nations and elimination of discrimination in all its manifestations;
 
-- (d) respect for international law and treaty obligations as well as the seeking of settlement of international disputes by negotiation, mediation, conciliation, arbitration and adjudication; and (e) promotion of a just world economic order
+- (d) respect for international law and treaty obligations as well as the seeking of settlement of international disputes by negotiation, mediation, conciliation, arbitration and adjudication; and
+
+- (e) promotion of a just world economic order
 
 ### Section 20
 

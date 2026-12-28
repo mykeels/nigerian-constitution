@@ -1,5 +1,7 @@
 # Nigerian Constitution
 
+**Current as of 27 December 2026.** The text includes every amendment found since 1999, up to the [Sixth Alteration](./amendments/06-sixth-alteration-2026.md), signed on 8 December 2026. No signed copy of that Act was found, so its text here is from the bill. See [Amendments](./amendments/README.md) for the full list and sources. You can also [read the constitution as it stood](./amendments/README.md#read-the-constitution-as-it-stood) at earlier dates, including the original 1999 text.
+
 Arrangement of sections
 
 ## [Chapter I](./constitution/chapter-i.md)
@@ -45,6 +47,8 @@ Fundamental Objectives and Directive Principles of State Policy
 15. [Political objectives](./constitution/chapter-ii.md#section-15)
 
 16. [Economic objectives](./constitution/chapter-ii.md#section-16)
+
+16A. [Food security](./constitution/chapter-ii.md#section-16a)
 
 17. [Social objectives](./constitution/chapter-ii.md#section-17)
 
@@ -502,13 +506,13 @@ The Executive
 
 213. [National Population census](./constitution/chapter-vi.md#section-213)
 
-#### B - Nigeria Police Force
+#### B - Federal and State Police Services
 
-214. [Establishment of Nigeria Police Force](./constitution/chapter-vi.md#section-214)
+214. [Federal and State Police Services](./constitution/chapter-vi.md#section-214)
 
-215. [Appointment of Inspector-General and control of Nigeria Police Force](./constitution/chapter-vi.md#section-215)
+215. [Appointment, command, directions and tenure](./constitution/chapter-vi.md#section-215)
 
-216. [Delegation of powers to the Inspector-General of Police](./constitution/chapter-vi.md#section-216)
+216. [National policing standards, oversight and accountability](./constitution/chapter-vi.md#section-216)
 
 #### C - Armed Forces of the Federation
 
@@ -531,6 +535,8 @@ The Executive
 224. [Aims and objectives](./constitution/chapter-vi.md#section-224)
 
 225. [Finances of political parties](./constitution/chapter-vi.md#section-225)
+
+225A. [De-registration of political party](./constitution/chapter-vi.md#section-225a)
 
 226. [Annual reports on finances](./constitution/chapter-vi.md#section-226)
 
@@ -576,7 +582,7 @@ The Judicature
 
 242. [Appeals with leave](./constitution/chapter-vii.md#section-242)
 
-243. [Exercise of the rights of appeal from the Federal High Court of a High Court in civil and criminal matters](./constitution/chapter-vii.md#section-243)
+243. [Exercise of the rights of appeal from the Federal High Court, National Industrial Court or a High Court in civil and criminal matters](./constitution/chapter-vii.md#section-243)
 
 244. [Appeals from Sharia court of Appeal](./constitution/chapter-vii.md#section-244)
 
@@ -601,6 +607,20 @@ The Judicature
 253. [Constitution](./constitution/chapter-vii.md#section-253)
 
 254. [Practice and procedure](./constitution/chapter-vii.md#section-254)
+
+#### CC - The National Industrial Court of Nigeria
+
+254A. [Establishment and composition of the National Industrial Court](./constitution/chapter-vii.md#section-254a)
+
+254B. [Appointment of President and Judges of the National Industrial Court](./constitution/chapter-vii.md#section-254b)
+
+254C. [Jurisdiction](./constitution/chapter-vii.md#section-254c)
+
+254D. [Powers](./constitution/chapter-vii.md#section-254d)
+
+254E. [Constitution of the Court](./constitution/chapter-vii.md#section-254e)
+
+254F. [Practice and procedure](./constitution/chapter-vii.md#section-254f)
 
 #### D - The High Court of the Federal Capital Territory, Abuja
 
@@ -678,7 +698,7 @@ The Judicature
 
 ### Part III - Election Tribunals
 
-285. [Establishment and jurisdiction of election tribunals](./constitution/chapter-vii.md#section-285)
+285. [Time for determination of pre-election matters, establishment of election tribunals and time for determination of election petitions](./constitution/chapter-vii.md#section-285)
 
 ### Part IV - Supplemental
 
@@ -756,6 +776,8 @@ Federal Capital Territory, Abuja and General Supplementary Provisions
 
 317. [Succession to property, rights, liabilities and obligations.](./constitution/chapter-viii.md#section-317)
 
+317A. [Transitional and savings provisions](./constitution/chapter-viii.md#section-317a)
+
 ### Part IV - Interpretation, Citation and Commencement
 
 318. [Interpretation](./constitution/chapter-viii.md#section-318)
@@ -806,19 +828,23 @@ Part I - Federal Executive Bodies
 
 - National Security Council
 
-- Nigeria Police Council
+- National Police Council
 
-- Police Service Commission
+- Federal Police Service Commission
 
 - Revenue Mobilisation Allocation and Fiscal Commission.
 
-Part II - State Executive Bodies
+Part II - State Bodies
 
 - State Civil Service Commission
 
+- State House of Assembly Service Commission
+
 - State Independent Electoral Commission
 
-- State Judicial Service Commission.
+- State Judicial Service Commission
+
+- State Police Service Commission.
 
 Part III - Federal Capital Territory, Abuja Executive Body
 
@@ -844,9 +870,9 @@ Part II - Public Officers for the Purposes of the Code of Conduct
 
 - Election Tribunals
 
-- National Assembly Election Tribunal
+- National and State Houses of Assembly Election Tribunal
 
-- Governorship and Legislative Houses Election tribunal
+- Governorship Election Tribunal
 
 ### [Seventh Schedule](./constitution/schedules.md#seventh-schedule---oaths)
 
